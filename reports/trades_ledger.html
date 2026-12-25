@@ -358,7 +358,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
   font-size: 0.78rem;
 }
 </style>
-<nav class="rnav" aria-label="รายงาน"><div class="rnav-top-row"><div class="rnav-links"><a href="portfolio_master.html" class="rnav-link" data-icon="👑">ภาพรวม</a><a href="portfolio_review.html" class="rnav-link" data-icon="🩺">สุขภาพพอร์ต</a><a href="portfolio_recovery.html" class="rnav-link" data-icon="🧗">แก้ดอย</a><a href="trades_ledger.html" class="rnav-link active" aria-current="page" data-icon="📜">รายการซื้อขายทั้งหมด</a><a href="stock_chart.html" class="rnav-link" data-icon="📈">กราฟ</a><a href="watchlist.html" class="rnav-link" data-icon="📋">หุ้นที่สนใจ</a></div></div><div class="rnav-live-bar"><div class="rnav-live-left"><button id="rnav-btn-refresh" class="rnav-refresh-btn" onclick="triggerGlobalRefresh()" title="กดเพื่อดึงราคาตลาดสดทันที"><span id="rnav-refresh-icon" style="display:inline-block; transition:transform 0.6s ease;">🔄</span> <span id="rnav-refresh-text">รีเฟรชราคา</span> <span class="rnav-live-badge">Live</span></button><div class="rnav-int-group" title="อัปเดตราคาหุ้นอัตโนมัติ (5วิ - 60วิ)"><span class="rnav-int-label">⏱️<span class="rnav-int-word"> อัปเดตสด:</span></span><button id="rnav-live-0" class="rnav-int-btn active" onclick="setGlobalLiveInterval(0)">ปิด</button><button id="rnav-live-5" class="rnav-int-btn" onclick="setGlobalLiveInterval(5)">5s</button><button id="rnav-live-15" class="rnav-int-btn" onclick="setGlobalLiveInterval(15)">15s</button><button id="rnav-live-30" class="rnav-int-btn" onclick="setGlobalLiveInterval(30)">30s</button><button id="rnav-live-60" class="rnav-int-btn" onclick="setGlobalLiveInterval(60)">60s</button></div></div><div class="rnav-live-right"><span id="rnav-live-status" class="rnav-status">⚪ อัปเดตด้วยตนเอง</span><span class="rnav-time">อัปเดต: 2026-12-25 13:09</span></div></div></nav>
+<nav class="rnav" aria-label="รายงาน"><div class="rnav-top-row"><div class="rnav-links"><a href="portfolio_master.html" class="rnav-link" data-icon="👑">ภาพรวม</a><a href="portfolio_review.html" class="rnav-link" data-icon="🩺">สุขภาพพอร์ต</a><a href="portfolio_recovery.html" class="rnav-link" data-icon="🧗">แก้ดอย</a><a href="trades_ledger.html" class="rnav-link active" aria-current="page" data-icon="📜">รายการซื้อขายทั้งหมด</a><a href="stock_chart.html" class="rnav-link" data-icon="📈">กราฟ</a><a href="watchlist.html" class="rnav-link" data-icon="📋">หุ้นที่สนใจ</a></div></div><div class="rnav-live-bar"><div class="rnav-live-left"><button id="rnav-btn-refresh" class="rnav-refresh-btn" onclick="triggerGlobalRefresh()" title="กดเพื่อดึงราคาตลาดสดทันที"><span id="rnav-refresh-icon" style="display:inline-block; transition:transform 0.6s ease;">🔄</span> <span id="rnav-refresh-text">รีเฟรชราคา</span> <span class="rnav-live-badge">Live</span></button><div class="rnav-int-group" title="อัปเดตราคาหุ้นอัตโนมัติ (5วิ - 60วิ)"><span class="rnav-int-label">⏱️<span class="rnav-int-word"> อัปเดตสด:</span></span><button id="rnav-live-0" class="rnav-int-btn active" onclick="setGlobalLiveInterval(0)">ปิด</button><button id="rnav-live-5" class="rnav-int-btn" onclick="setGlobalLiveInterval(5)">5s</button><button id="rnav-live-15" class="rnav-int-btn" onclick="setGlobalLiveInterval(15)">15s</button><button id="rnav-live-30" class="rnav-int-btn" onclick="setGlobalLiveInterval(30)">30s</button><button id="rnav-live-60" class="rnav-int-btn" onclick="setGlobalLiveInterval(60)">60s</button></div></div><div class="rnav-live-right"><span id="rnav-live-status" class="rnav-status">⚪ อัปเดตด้วยตนเอง</span><span class="rnav-time">อัปเดต: 2026-12-25 13:26</span></div></div></nav>
 <button id="scroll-to-top" class="scroll-to-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="เลื่อนขึ้นบนสุด" title="เลื่อนขึ้นบนสุด"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
 <script>
 (function() {
@@ -660,8 +660,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <button onclick="toggleAllTranches()" style="background: rgba(139, 92, 246, 0.15); border: 1px solid rgba(139, 92, 246, 0.4); color: #c084fc; padding: 8px 16px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px;">
                     <span>🔍</span> <span id="toggleAllBtnText">คลี่ดูรายละเอียดทุกไม้ (Expand All)</span>
                 </button>
-                <span class="meta-pill">⚡ 1 USD = 33.99 THB</span>
-                <span class="meta-pill">🕒 ข้อมูล ณ: 2026-12-25 13:09:49</span>
+                <span class="meta-pill">⚡ 1 USD = 33.95 THB</span>
+                <span class="meta-pill">🕒 ข้อมูล ณ: 2026-12-25 13:26:59</span>
             </div>
         </div>
 
@@ -684,8 +684,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div class="card">
                 <div class="kpi-label" title="Dividends">เงินปันผลรับสะสม</div>
-                <div class="kpi-value" style="color: #10b981; white-space: nowrap;">+฿6,946.22</div>
-                <div class="kpi-subtext">+$205.05 USD (17 ครั้ง)</div>
+                <div class="kpi-value" style="color: #10b981; white-space: nowrap;">+฿6,643.02</div>
+                <div class="kpi-subtext">รับสุทธิ +$196.20 USD (17 ครั้ง) • หักภาษี $8.85</div>
             </div>
         </div>
 
@@ -7011,7 +7011,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
         <div id="section-divs" class="sub-section" style="margin-bottom: 36px;">
             <div class="section-title">
                 <span>💵</span> 3. ประวัติเงินปันผลรับสะสม (Dividends Received: 17 ครั้ง)
-                <span class="badge badge-success">รวม +$205.05 (~฿6,946.22)</span>
+                <span class="badge badge-success">รับสุทธิ +$196.20 (~฿6,643.02) หลังหักภาษี $8.85</span>
             </div>
             <div class="desktop-view card" style="padding: 0; overflow-x: auto;">
                 <table>
@@ -7020,8 +7020,10 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                             <th style="text-align: center;">วันที่รับเงิน</th>
                             <th>Ticker</th>
                             <th>อัตราปันผลต่อหุ้น</th>
-                            <th style="text-align: right;">ยอดรับ ($)</th>
-                            <th style="text-align: right;">ยอดรับ (฿)</th>
+                            <th style="text-align: right;">ก่อนภาษี ($)</th>
+                            <th style="text-align: right;">ภาษีหัก ณ ที่จ่าย ($)</th>
+                            <th style="text-align: right;">รับสุทธิ ($)</th>
+                            <th style="text-align: right;">รับสุทธิ (฿)</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -7030,30 +7032,38 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">24 ธ.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">BAC</td>
             <td>0.32/หุ้น</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$8.76</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿294.51</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$8.76</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-$1.31</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$7.45</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿250.47</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">14 ธ.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">GOOGL</td>
             <td>0.22/หุ้น</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$2.46</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿82.71</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$2.46</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-$0.37</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$2.09</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿70.27</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">10 ธ.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">LLY</td>
             <td>1.73/หุ้น</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$47.83</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿1,608.04</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$47.83</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-$7.17</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$40.66</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿1,366.99</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">10 พ.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">NOK</td>
             <td>0.020372/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$4.26</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$4.26</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿143.22</td>
         </tr>
@@ -7062,104 +7072,130 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">1 ต.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">VOO</td>
             <td>1.8226/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$0.90</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$0.90</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿30.59</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿30.56</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">14 ก.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">GOOGL</td>
             <td>0.22/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$1.95</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$1.95</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿66.28</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿66.20</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">10 ก.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">LLY</td>
             <td>1.73/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$47.83</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$47.83</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿1,625.74</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿1,623.83</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">12 ส.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">NOK</td>
             <td>0.0285/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$2.69</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$2.69</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿91.43</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿91.33</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">1 ก.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">VOO</td>
             <td>1.9622/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$0.97</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$0.97</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿32.97</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿32.93</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">19 มิ.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">QQQI</td>
             <td>0.6572/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$3.84</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$3.84</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿130.52</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿130.37</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">11 มิ.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">LLY</td>
             <td>1.73/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$46.24</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$46.24</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿1,571.70</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿1,569.85</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">23 พ.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">QQQI</td>
             <td>0.6589/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$3.85</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$3.85</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿130.86</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿130.71</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">25 เม.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">QQQI</td>
             <td>0.6297/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$3.68</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$3.68</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿125.08</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿124.94</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">1 เม.ย. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">VOO</td>
             <td>1.8724/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$0.93</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$0.93</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿31.61</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿31.57</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">21 มี.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">QQQI</td>
             <td>0.6089/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$3.55</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$3.55</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿120.66</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿120.52</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">10 มี.ค. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">LLY</td>
             <td>1.73/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$21.73</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$21.73</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿738.60</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿737.73</td>
         </tr>
         
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">21 ก.พ. 69</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">QQQI</td>
             <td>0.6140/หุ้น</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">$3.58</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">-</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">+$3.58</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿121.68</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">+฿121.54</td>
         </tr>
         
                     </tbody>
@@ -7173,8 +7209,9 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.76rem; color: var(--text-muted);">24 ธ.ค. 69 • 0.32/หุ้น</div>
             </div>
             <div style="text-align: right;">
-                <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$8.76</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿294.51</div>
+                <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$7.45</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿250.47</div>
+                <div style="font-size: 0.7rem; color: var(--text-muted);">ก่อนภาษี $8.76 • ภาษี $1.31</div>
             </div>
         </div>
         
@@ -7184,8 +7221,9 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.76rem; color: var(--text-muted);">14 ธ.ค. 69 • 0.22/หุ้น</div>
             </div>
             <div style="text-align: right;">
-                <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$2.46</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿82.71</div>
+                <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$2.09</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿70.27</div>
+                <div style="font-size: 0.7rem; color: var(--text-muted);">ก่อนภาษี $2.46 • ภาษี $0.37</div>
             </div>
         </div>
         
@@ -7195,8 +7233,9 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.76rem; color: var(--text-muted);">10 ธ.ค. 69 • 1.73/หุ้น</div>
             </div>
             <div style="text-align: right;">
-                <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$47.83</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿1,608.04</div>
+                <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$40.66</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿1,366.99</div>
+                <div style="font-size: 0.7rem; color: var(--text-muted);">ก่อนภาษี $47.83 • ภาษี $7.17</div>
             </div>
         </div>
         
@@ -7208,6 +7247,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$4.26</div>
                 <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿143.22</div>
+                
             </div>
         </div>
         
@@ -7218,7 +7258,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$0.90</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿30.59</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿30.56</div>
+                
             </div>
         </div>
         
@@ -7229,7 +7270,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$1.95</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿66.28</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿66.20</div>
+                
             </div>
         </div>
         
@@ -7240,7 +7282,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$47.83</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿1,625.74</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿1,623.83</div>
+                
             </div>
         </div>
         
@@ -7251,7 +7294,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$2.69</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿91.43</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿91.33</div>
+                
             </div>
         </div>
         
@@ -7262,7 +7306,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$0.97</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿32.97</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿32.93</div>
+                
             </div>
         </div>
         
@@ -7273,7 +7318,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$3.84</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿130.52</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿130.37</div>
+                
             </div>
         </div>
         
@@ -7284,7 +7330,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$46.24</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿1,571.70</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿1,569.85</div>
+                
             </div>
         </div>
         
@@ -7295,7 +7342,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$3.85</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿130.86</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿130.71</div>
+                
             </div>
         </div>
         
@@ -7306,7 +7354,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$3.68</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿125.08</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿124.94</div>
+                
             </div>
         </div>
         
@@ -7317,7 +7366,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$0.93</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿31.61</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿31.57</div>
+                
             </div>
         </div>
         
@@ -7328,7 +7378,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$3.55</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿120.66</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿120.52</div>
+                
             </div>
         </div>
         
@@ -7339,7 +7390,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$21.73</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿738.60</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿737.73</div>
+                
             </div>
         </div>
         
@@ -7350,7 +7402,8 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+$3.58</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿121.68</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+฿121.54</div>
+                
             </div>
         </div>
         
@@ -7369,12 +7422,12 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดโอนเข้าจากต่างธนาคารรวม (PromptPay):</div>
                         <div style="font-size: 1.25rem; font-weight: 700; color: #fff;">฿1,385,000.00</div>
-                        <div style="color: var(--text-muted); font-size: 0.85rem;">(19 รายการ: Statement 18 ครั้ง + 14 ต.ค. 1 ครั้ง)</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">(22 รายการ จาก Statement 18 ครั้ง และสลิป 4 ครั้ง)</div>
                     </div>
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดโอนเงินกลับออกไปต่างธนาคาร:</div>
                         <div style="font-size: 1.25rem; font-weight: 700; color: var(--rose);">-฿50,000.00</div>
-                        <div style="color: var(--text-muted); font-size: 0.85rem;">(เมื่อวันที่ 03/02/2026 ผ่านช่องทาง DIME)</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">(1 ครั้ง เมื่อวันที่ 03/02/2026)</div>
                     </div>
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดเงินต้นสุทธิที่คงอยู่ใน Dime!:</div>
@@ -7384,7 +7437,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">เงินสดคงเหลือในบัญชี Dime! Save:</div>
                         <div style="font-size: 1.25rem; font-weight: 700; color: var(--emerald);">฿40,000.59</div>
-                        <div style="color: var(--text-muted); font-size: 0.85rem;">(หักซื้อหุ้นชุดล่าสุด 4 ไม้ ฿35,001.63 เมื่อ 13-14 ต.ค. 69)</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">(รายการล่าสุด ฝากเงิน (โอนเข้า Dime! Save) ฿40,000.00 เมื่อ 23/11/2026)</div>
                     </div>
                 </div>
             </div>

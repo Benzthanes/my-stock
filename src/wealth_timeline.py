@@ -154,7 +154,17 @@ def calculate_daily_wealth_timeline(
     for dv in divs:
         dv_dt = parse_wealth_datetime(dv.get("date", ""))
         if dv_dt[0] > 0:
-            div_by_date[dt_tuple_to_ymd(dv_dt)] += float(dv.get("amount_usd", 0.0))
+            div_by_date[dt_tuple_to_ymd(dv_dt)] += float(dv.get("amount_usd", 0.0)) - float(dv.get("withholding_tax_usd", 0.0))
+
+    # 5b. Personal card spending paid from Dime! USD: leaves cash and capital, like a withdrawal
+    card_usd_by_date: Dict[str, float] = defaultdict(float)
+    card_thb_by_date: Dict[str, float] = defaultdict(float)
+    for cs in summary_data.get("card_spending", []):
+        cs_dt = parse_wealth_datetime(cs.get("date_str", ""))
+        if cs_dt[0] > 0:
+            ymd = dt_tuple_to_ymd(cs_dt)
+            card_usd_by_date[ymd] += float(cs.get("amount_usd", 0.0))
+            card_thb_by_date[ymd] += float(cs.get("amount_thb", 0.0))
 
     # 6. Determine date bounds
     start_y, start_m, start_d = [int(x) for x in first_deposit_ymd.split("-")]
@@ -196,6 +206,11 @@ def calculate_daily_wealth_timeline(
         # Dividends
         if d_str in div_by_date:
             current_usd_cash += div_by_date[d_str]
+
+        # Card spending
+        if d_str in card_usd_by_date:
+            current_usd_cash = max(0.0, current_usd_cash - card_usd_by_date[d_str])
+            cumulative_capital -= card_thb_by_date[d_str]
 
         # Buys
         for b in buy_by_date[d_str]:

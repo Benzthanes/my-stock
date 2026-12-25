@@ -425,6 +425,7 @@ def generate_master_dashboard_data(ledger_path=None):
         "buy_orders": buy_orders,
         "all_orders": build_all_orders(buy_orders, trades_data.get("trades", [])),
         "cash_movements": cash_movements,
+        "card_spending": ledger.get("card_spending", []),
     }
 
     try:
@@ -2958,6 +2959,52 @@ def generate_master_ledger_html(data):
         </div>
         """
 
+    # 5. Personal card spending (Dime! USD debit card), shown in its own tab and not in "all"
+    card_spending = data.get("card_spending", [])
+    card_total_usd = round(sum(float(c.get("amount_usd", 0)) for c in card_spending), 2)
+    card_total_thb = round(sum(float(c.get("amount_thb", 0)) for c in card_spending), 2)
+    card_total_foreign = {}
+    card_rows = ""
+    card_mobile_cards = ""
+    for idx, c in enumerate(reversed(card_spending)):
+        cur = escape(str(c.get("currency", "")))
+        if c.get("amount_foreign") is not None:
+            card_total_foreign[cur] = card_total_foreign.get(cur, 0.0) + float(c["amount_foreign"])
+            foreign_str = f"{float(c['amount_foreign']):,.0f} {cur}"
+        else:
+            foreign_str = "-"
+        rate_str = f"{float(c['fx_foreign_per_usd']):,.3f}" if c.get("fx_foreign_per_usd") is not None else "-"
+        merchant = escape(str(c.get("merchant", "-")))
+        date_str = escape(str(c.get("date_str", "-")))
+        card_rows += f"""
+        <tr>
+            <td style="text-align: center; color: var(--text-muted); font-family: 'Inter', sans-serif;">{idx+1:02d}</td>
+            <td style="white-space: nowrap; font-size: 0.88rem; color: var(--text-secondary);">{date_str}</td>
+            <td style="font-weight: 600; color: #fff;">{merchant}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">{foreign_str}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-muted); white-space: nowrap;">{rate_str}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #f43f5e; white-space: nowrap;">{money(-float(c.get('amount_usd', 0)), signed=True)}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: #fb7185; white-space: nowrap;">{money(-float(c.get('amount_thb', 0)), 'THB', signed=True)}</td>
+            <td style="text-align: center; font-size: 0.82rem; color: var(--text-muted); white-space: nowrap;">{escape(str(c.get('account', 'Dime! USD')))}</td>
+        </tr>
+        """
+        card_mobile_cards += f"""
+        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+            <div style="min-width: 0;">
+                <div style="font-size: 0.95rem; font-weight: 700; color: #fff; overflow-wrap: anywhere;">{merchant}</div>
+                <div style="font-size: 0.76rem; color: var(--text-muted);">{date_str} • {foreign_str}</div>
+            </div>
+            <div style="text-align: right; flex-shrink: 0;">
+                <div style="font-size: 1.02rem; font-weight: 700; color: #f43f5e; font-family: 'Inter';">{money(-float(c.get('amount_usd', 0)), signed=True)}</div>
+                <div style="font-size: 0.74rem; color: #fb7185; font-family: 'Inter';">{money(-float(c.get('amount_thb', 0)), 'THB', signed=True)}</div>
+            </div>
+        </div>
+        """
+    card_foreign_str = " + ".join(f"{v:,.0f} {k}" for k, v in card_total_foreign.items()) or "-"
+    card_fx_label = f"{float(card_spending[0].get('fx_rate', 0)):.2f}" if card_spending else "-"
+    if not card_spending:
+        card_rows = '<tr><td colspan="8" style="text-align: center; color: var(--text-muted); padding: 24px;">ยังไม่มีรายการใช้จ่ายผ่านบัตร</td></tr>'
+
     total_records = len(all_orders) + len(closed_trades) + len(dividends_list) + len(cash_movements)
     gross_deposits = data.get('gross_deposits_thb', data.get('gross_promptpay_deposits_thb', 0.0))
     transfer_out = data.get('transfer_out_thb', 0.0)
@@ -3221,6 +3268,7 @@ def generate_master_ledger_html(data):
             <button id="btn-sub-sells" class="sub-tab-btn" onclick="switchSubTab('sells')">🏆 กำไรปิดรอบ ({len(closed_trades)})</button>
             <button id="btn-sub-divs" class="sub-tab-btn" onclick="switchSubTab('divs')">💵 เงินปันผล ({len(dividends_list)})</button>
             <button id="btn-sub-cash" class="sub-tab-btn" onclick="switchSubTab('cash')">🏦 เติมเงิน & เดินบัญชี ({len(cash_movements)})</button>
+            <button id="btn-sub-card" class="sub-tab-btn" onclick="switchSubTab('card')">💳 FCD / บัตรไดม์เนิน ({len(card_spending)})</button>
         </div>
 
         <!-- SECTION 1: UNIFIED COMPLETE ORDERS HISTORY -->
@@ -3392,6 +3440,53 @@ def generate_master_ledger_html(data):
             </div>
         </div>
 
+        <!-- SECTION 5: PERSONAL CARD SPENDING (separate tab, not part of "all") -->
+        <div id="section-card" class="sub-section" style="margin-bottom: 36px; display: none;">
+            <div class="section-title">
+                <span>💳</span> 5. ค่าใช้จ่ายส่วนตัวผ่านบัตรไดม์เนิน (FCD / Card Spending: {len(card_spending)} รายการ)
+                <span class="badge badge-rose">ตัดจาก Dime! USD และหักออกจากเงินต้นสุทธิ ไม่นับเป็นขาดทุนของพอร์ต</span>
+            </div>
+            <div class="card" style="margin-bottom: 20px;">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; font-size: 0.95rem;">
+                    <div>
+                        <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดใช้จ่ายรวม (USD):</div>
+                        <div style="font-size: 1.25rem; font-weight: 700; color: var(--rose);">{money(-card_total_usd, signed=True)}</div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดสกุลเงินต่างประเทศ:</div>
+                        <div style="font-size: 1.25rem; font-weight: 700; color: #fff;">{card_foreign_str}</div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-secondary); margin-bottom: 4px;">หักออกจากเงินต้นสุทธิ (บาท):</div>
+                        <div style="font-size: 1.25rem; font-weight: 700; color: #fb7185;">{money(-card_total_thb, 'THB', signed=True)}</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">(คิดที่เรท {card_fx_label} บาท/USD)</div>
+                    </div>
+                </div>
+            </div>
+            <div class="desktop-view table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="text-align: center; width: 45px;">#</th>
+                            <th>วัน-เวลา</th>
+                            <th>ร้านค้า</th>
+                            <th style="text-align: right;">ยอดสกุลท้องถิ่น</th>
+                            <th style="text-align: right;" title="สกุลท้องถิ่นต่อ 1 USD ตามหน้าบัตร">เรทต่อ 1 USD</th>
+                            <th style="text-align: right;">ตัดเงิน ($)</th>
+                            <th style="text-align: right;">เทียบบาท (฿)</th>
+                            <th style="text-align: center;">บัญชีที่ตัด</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {card_rows}
+                    </tbody>
+                </table>
+            </div>
+            <div class="mobile-view">
+                {card_mobile_cards}
+            </div>
+        </div>
+
     </div>
     <script>
     function toggleTranche(id) {{
@@ -3471,11 +3566,12 @@ def generate_master_ledger_html(data):
         document.querySelectorAll('.sub-tab-btn').forEach(function(b) {{ b.classList.remove('active'); }});
         var btn = document.getElementById('btn-sub-' + subName);
         if (btn) btn.classList.add('active');
-        var sections = ['orders', 'sells', 'divs', 'cash'];
+        var sections = ['orders', 'sells', 'divs', 'cash', 'card'];
         sections.forEach(function(s) {{
             var el = document.getElementById('section-' + s);
             if (el) {{
-                el.style.display = (subName === 'all' || subName === s || (subName === 'buys' && s === 'orders')) ? 'block' : 'none';
+                var inAll = subName === 'all' && s !== 'card';
+                el.style.display = (inAll || subName === s || (subName === 'buys' && s === 'orders')) ? 'block' : 'none';
             }}
         }});
         if (window.history && window.history.replaceState) {{
@@ -3485,7 +3581,7 @@ def generate_master_ledger_html(data):
 
     window.addEventListener('DOMContentLoaded', function() {{
         var hash = (window.location.hash || '').replace('#', '');
-        if (['orders', 'buys', 'sells', 'divs', 'cash', 'all'].indexOf(hash) !== -1) {{
+        if (['orders', 'buys', 'sells', 'divs', 'cash', 'card', 'all'].indexOf(hash) !== -1) {{
             switchSubTab(hash === 'buys' ? 'orders' : hash);
         }}
     }});

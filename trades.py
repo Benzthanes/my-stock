@@ -20,6 +20,7 @@ from src.trades import (
     record_deposit,
     record_withdraw,
     record_dividend,
+    record_card_spends,
     calculate_trades_summary,
     generate_trades_markdown,
     generate_trades_html,
@@ -92,11 +93,19 @@ def main():
     # dividend command
     div_parser = subparsers.add_parser("dividend", help="Record a dividend paid into Dime! USD")
     div_parser.add_argument("--ticker", "-t", required=True, type=str, help="Stock ticker symbol")
-    div_parser.add_argument("--usd", required=True, type=float, help="Net dividend received in USD")
+    div_parser.add_argument("--usd", required=True, type=float, help="Gross dividend in USD (before withholding tax)")
+    div_parser.add_argument("--tax", type=float, default=0.0, help="Withholding tax deducted from Dime! USD (default: 0)")
     div_parser.add_argument("--rate", type=str, default="-", help="Per-share rate label (e.g. 0.22/หุ้น)")
     div_parser.add_argument("--fx", type=float, default=None, help="USD/THB exchange rate (default: from portfolio.json)")
     div_parser.add_argument("--date", "-d", type=str, default=None, help="Payment date (YYYY-MM-DD, default: today)")
     div_parser.add_argument("--dry-run", action="store_true", help="Preview without modifying files")
+
+    # card spending command
+    card_parser = subparsers.add_parser("card", help="Record personal debit-card spending paid from Dime! USD")
+    card_parser.add_argument("--file", "-f", required=True, type=str,
+                             help="JSON list of {date, merchant, amount_usd, amount_foreign, currency, fx_foreign_per_usd}")
+    card_parser.add_argument("--fx", type=float, default=None, help="THB/USD used to lower net capital (default: 33.62)")
+    card_parser.add_argument("--dry-run", action="store_true", help="Preview without modifying files")
 
     # list command
     list_parser = subparsers.add_parser("list", help="List all closed trades and show realized P&L summary")
@@ -177,11 +186,22 @@ def main():
             return
         if args.command == "dividend":
             r = record_dividend(args.ticker, args.usd, fx_rate=args.fx, rate=args.rate,
-                                trade_date=args.date, dry_run=args.dry_run)
+                                trade_date=args.date, dry_run=args.dry_run, tax_usd=args.tax)
             d = r["dividend"]
             print_ledger_result(r, [
                 f"Recorded dividend from {d['ticker']}:",
                 f"Dividend        : ${d['amount_usd']:,.2f} (฿{d['amount_thb']:,.2f} @ {d['fx_rate']}) on {d['date']}",
+                f"Withholding tax : ${d.get('withholding_tax_usd', 0.0):,.2f}",
+            ])
+            return
+        if args.command == "card":
+            items = json.loads(Path(args.file).read_text(encoding="utf-8"))
+            r = record_card_spends(items, fx_rate=args.fx, dry_run=args.dry_run)
+            r.setdefault("warnings", [])
+            print_ledger_result(r, [
+                f"Recorded {len(r['added'])} card spends:",
+                f"Total           : ${r['total_usd']:,.2f} (฿{r['total_thb']:,.2f})",
+                f"Net Capital     : ฿{r['net_injected_capital_thb']:,.2f}",
             ])
             return
     except Exception as e:

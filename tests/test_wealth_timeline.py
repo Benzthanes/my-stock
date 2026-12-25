@@ -118,6 +118,24 @@ class TestWealthTimeline(unittest.TestCase):
         self.assertEqual(p2["profit_thb"], 3000.0)
         self.assertEqual(p2["roi_pct"], 3.0)
 
+    def test_card_spending_and_dividend_tax_leave_cash_and_capital(self):
+        summary = {
+            "fx_rate": 30.0,
+            "buy_orders": [],
+            "closed_trades": [{"ticker": "X", "date": "2026-02-02", "shares": 0.0, "net_revenue_usd": 1000.0}],
+            "cash_movements": [{"date_str": "01/02/2026", "type": "ฝากเงิน (โอนเข้า Dime! Save)",
+                                "amount_thb": 30000.0, "balance_thb": 0.0}],
+            "dividends_list": [{"date": "3 ก.พ. 69", "amount_usd": 10.0, "withholding_tax_usd": 1.5}],
+            "card_spending": [{"date_str": "4 ก.พ. 69 - 18:11 น.", "amount_usd": 200.0, "amount_thb": 6000.0}],
+        }
+        res = calculate_daily_wealth_timeline(summary, candles_cache={}, live_override=False)
+        by_day = {p["time"]: p for p in res["timeline"]}
+        self.assertEqual(by_day["2026-02-03"]["cash_usd"], 1008.5)
+        self.assertEqual(by_day["2026-02-03"]["capital_thb"], 30000.0)
+        self.assertEqual(by_day["2026-02-04"]["cash_usd"], 808.5)
+        self.assertEqual(by_day["2026-02-04"]["capital_thb"], 24000.0)
+        self.assertEqual(by_day["2026-02-04"]["profit_thb"], 255.0)
+
     def test_real_account_data_timeline(self):
         import json
         from pathlib import Path

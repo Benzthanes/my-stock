@@ -681,9 +681,13 @@ def record_withdraw(amount_thb: float, trade_date: Optional[str] = None,
 
 def record_dividend(ticker: str, amount_usd: float, fx_rate: Optional[float] = None, rate: str = "-",
                     trade_date: Optional[str] = None, portfolio_path: Optional[str] = None,
-                    ledger_path: Optional[str] = None, dry_run: bool = False) -> Dict[str, Any]:
+                    ledger_path: Optional[str] = None, dry_run: bool = False,
+                    tax_usd: float = 0.0) -> Dict[str, Any]:
+    """amount_usd is the gross dividend. tax_usd is the withholding tax Dime! deducts from Dime! USD."""
     if amount_usd <= 0:
         raise ValueError(f"Dividend amount must be greater than 0 (got {amount_usd}).")
+    if not 0 <= tax_usd < amount_usd:
+        raise ValueError(f"Withholding tax must be 0 or more and below the dividend (got {tax_usd}).")
     current_fx = fx_rate if fx_rate is not None else _portfolio_fx(portfolio_path)
     ledger = load_ledger(ledger_path)
     entry = {
@@ -694,11 +698,76 @@ def record_dividend(ticker: str, amount_usd: float, fx_rate: Optional[float] = N
         "amount_thb": round(amount_usd * current_fx, 2),
         "fx_rate": current_fx,
     }
+    if tax_usd:
+        entry["withholding_tax_usd"] = round(float(tax_usd), 2)
     ledger["dividends"].insert(0, entry)
-    ledger["cash"]["dime_usd"] = round(ledger["cash"]["dime_usd"] + amount_usd, 2)
+    ledger["cash"]["dime_usd"] = round(ledger["cash"]["dime_usd"] + amount_usd - tax_usd, 2)
     if not dry_run:
         save_ledger(ledger, ledger_path)
     return {"dividend": entry, "cash": dict(ledger["cash"]), "dry_run": dry_run}
+
+
+CARD_SPEND_CATEGORY = "FCD / ค่าใช้จ่ายส่วนตัว (บัตรไดม์เนิน)"
+
+
+def record_card_spends(items: Sequence[Dict[str, Any]], fx_rate: Optional[float] = None,
+                       category: str = CARD_SPEND_CATEGORY, ledger_path: Optional[str] = None,
+                       dry_run: bool = False) -> Dict[str, Any]:
+    """Record personal debit-card spending paid from Dime! USD.
+
+    Each item needs date (Thai or ISO, with time), merchant and amount_usd. amount_foreign, currency and
+    fx_foreign_per_usd are optional and come from the card screen. The spending leaves the investment
+    account, so it lowers Dime! USD cash and net injected capital (at fx_rate THB/USD), the same way a
+    withdrawal does. It is kept in ledger["card_spending"], apart from the stock ledger.
+    """
+    if not items:
+        raise ValueError("No card spending items given.")
+    thb_fx = float(fx_rate) if fx_rate is not None else FALLBACK_USDTHB
+    if not thb_fx > 0:
+        raise ValueError(f"FX rate must be greater than 0 (got {fx_rate}).")
+    ledger = load_ledger(ledger_path)
+    book: List[Dict[str, Any]] = ledger.setdefault("card_spending", [])
+    seen = {(e["date_str"], e["merchant"], e["amount_usd"]) for e in book}
+    added = []
+    for item in items:
+        amount_usd = round(float(item["amount_usd"]), 2)
+        if not amount_usd > 0:
+            raise ValueError(f"Card spend must be greater than 0 (got {item['amount_usd']}).")
+        merchant = str(item["merchant"]).strip()
+        if not merchant:
+            raise ValueError("Card spend needs a merchant name.")
+        when = _when(item["date"])
+        date_str = f"{_thai_date_str(when)} - {when.strftime('%H:%M')} น."
+        key = (date_str, merchant, amount_usd)
+        if key in seen:
+            raise ValueError(f"Duplicate card spend: {merchant} ${amount_usd:,.2f} on {date_str}.")
+        seen.add(key)
+        entry = {
+            "date_str": date_str,
+            "merchant": merchant,
+            "amount_usd": amount_usd,
+            "amount_thb": round(amount_usd * thb_fx, 2),
+            "fx_rate": thb_fx,
+            "account": "Dime! USD",
+            "category": category,
+        }
+        if item.get("amount_foreign") is not None:
+            entry["amount_foreign"] = float(item["amount_foreign"])
+            entry["currency"] = str(item.get("currency", "JPY")).upper()
+        if item.get("fx_foreign_per_usd") is not None:
+            entry["fx_foreign_per_usd"] = float(item["fx_foreign_per_usd"])
+        added.append(entry)
+    book.extend(added)
+    book.sort(key=lambda e: (parse_trade_date(e["date_str"]) or date.min, e["date_str"][-8:]))
+    total_usd = round(sum(e["amount_usd"] for e in added), 2)
+    total_thb = round(sum(e["amount_thb"] for e in added), 2)
+    ledger["cash"]["dime_usd"] = round(ledger["cash"]["dime_usd"] - total_usd, 2)
+    ledger["net_injected_capital_thb"] = round(ledger["net_injected_capital_thb"] - total_thb, 2)
+    if not dry_run:
+        save_ledger(ledger, ledger_path)
+    return {"added": added, "total_usd": total_usd, "total_thb": total_thb, "cash": dict(ledger["cash"]),
+            "net_injected_capital_thb": ledger["net_injected_capital_thb"],
+            "warnings": _cash_warnings(ledger), "dry_run": dry_run}
 
 
 def format_profit_factor(value: Optional[float]) -> str:

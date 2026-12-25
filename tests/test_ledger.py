@@ -116,17 +116,106 @@ class CashTest(LedgerCase):
         self.assertEqual(ledger["cash_movements"][-1]["amount_thb"], -500.0)
 
     def test_dividend_raises_dime_usd(self):
+        base_count = len(load_ledger(str(self.ledger))["dividends"])
         record_dividend("VOO", 1.5, fx_rate=34.0, rate="1.8/หุ้น", trade_date="2026-10-15", ledger_path=str(self.ledger))
         ledger = load_ledger(str(self.ledger))
         self.assertEqual(ledger["cash"]["dime_usd"], 1.5)
         self.assertEqual(ledger["dividends"][0], {"date": "15 ต.ค. 69", "ticker": "VOO", "amount_usd": 1.5,
                                                   "rate": "1.8/หุ้น", "amount_thb": 51.0, "fx_rate": 34.0})
-        self.assertEqual(len(ledger["dividends"]), 14)
+        self.assertEqual(len(ledger["dividends"]), base_count + 1)
+
+    def test_dividend_withholding_tax_lowers_cash_but_keeps_gross(self):
+        record_dividend("LLY", 47.83, fx_rate=33.62, rate="1.73/หุ้น", trade_date="10 ธ.ค. 69",
+                        ledger_path=str(self.ledger), tax_usd=7.17)
+        ledger = load_ledger(str(self.ledger))
+        self.assertEqual(ledger["cash"]["dime_usd"], 40.66)
+        self.assertEqual(ledger["dividends"][0]["amount_usd"], 47.83)
+        self.assertEqual(ledger["dividends"][0]["withholding_tax_usd"], 7.17)
+        self.assertEqual(ledger["dividends"][0]["date"], "10 ธ.ค. 69")
+        with self.assertRaises(ValueError):
+            record_dividend("LLY", 5.0, tax_usd=5.0, fx_rate=33.62, ledger_path=str(self.ledger))
+        with self.assertRaises(ValueError):
+            record_dividend("LLY", 5.0, tax_usd=-1.0, fx_rate=33.62, ledger_path=str(self.ledger))
 
     def test_sell_credits_proceeds_to_dime_usd(self):
         record_sell("AAA", 50.0, shares=4, fees=1.0, fx_rate=34.0, trade_date="2026-10-15",
                     portfolio_path=str(self.portfolio), trades_path=str(self.trades), ledger_path=str(self.ledger))
         self.assertEqual(load_ledger(str(self.ledger))["cash"]["dime_usd"], 199.0)
+
+
+class CardSpendTest(LedgerCase):
+    ITEMS = [
+        {"date": "29 พ.ย. 69 - 21:31 น.", "merchant": "Booking.com", "amount_usd": 250.94,
+         "amount_foreign": 40000, "currency": "JPY", "fx_foreign_per_usd": 159.398},
+        {"date": "21 พ.ย. 69 - 18:11 น.", "merchant": "HIGHWAYBUS.COM", "amount_usd": 27.78,
+         "amount_foreign": 4400, "currency": "jpy", "fx_foreign_per_usd": 158.378},
+    ]
+
+    def setUp(self):
+        super().setUp()
+        from src.trades import save_ledger
+        ledger = load_ledger(str(self.ledger))
+        ledger["cash"]["dime_usd"] = 1000.0
+        ledger.pop("card_spending", None)
+        save_ledger(ledger, str(self.ledger))
+
+    def test_card_spend_lowers_usd_cash_and_capital_and_sorts_by_date(self):
+        from src.trades import record_card_spends
+        res = record_card_spends(self.ITEMS, fx_rate=33.62, ledger_path=str(self.ledger))
+        self.assertEqual((res["total_usd"], res["total_thb"]), (278.72, 9370.56))
+        ledger = load_ledger(str(self.ledger))
+        self.assertEqual(ledger["cash"]["dime_usd"], 721.28)
+        self.assertEqual(ledger["net_injected_capital_thb"], round(self.base_capital - 9370.56, 2))
+        self.assertEqual([e["merchant"] for e in ledger["card_spending"]], ["HIGHWAYBUS.COM", "Booking.com"])
+        self.assertEqual(ledger["card_spending"][0], {
+            "date_str": "21 พ.ย. 69 - 18:11 น.", "merchant": "HIGHWAYBUS.COM", "amount_usd": 27.78,
+            "amount_thb": 933.96, "fx_rate": 33.62, "account": "Dime! USD",
+            "category": "FCD / ค่าใช้จ่ายส่วนตัว (บัตรไดม์เนิน)",
+            "amount_foreign": 4400.0, "currency": "JPY", "fx_foreign_per_usd": 158.378})
+
+    def test_card_spend_rejects_duplicates_and_bad_amounts(self):
+        from src.trades import record_card_spends
+        record_card_spends(self.ITEMS[:1], fx_rate=33.62, ledger_path=str(self.ledger))
+        before = self.ledger.read_text(encoding="utf-8")
+        with self.assertRaises(ValueError):
+            record_card_spends(self.ITEMS[:1], fx_rate=33.62, ledger_path=str(self.ledger))
+        with self.assertRaises(ValueError):
+            record_card_spends([dict(self.ITEMS[1], amount_usd=0)], fx_rate=33.62, ledger_path=str(self.ledger))
+        with self.assertRaises(ValueError):
+            record_card_spends([], ledger_path=str(self.ledger))
+        self.assertEqual(before, self.ledger.read_text(encoding="utf-8"))
+
+    def test_card_spend_dry_run_writes_nothing(self):
+        from src.trades import record_card_spends
+        before = self.ledger.read_text(encoding="utf-8")
+        res = record_card_spends(self.ITEMS, ledger_path=str(self.ledger), dry_run=True)
+        self.assertEqual(res["cash"]["dime_usd"], 721.28)
+        self.assertEqual(res["added"][0]["fx_rate"], 33.62)
+        self.assertEqual(before, self.ledger.read_text(encoding="utf-8"))
+
+    def test_ledger_page_shows_card_tab_outside_all(self):
+        data = {
+            "closed_trades": [], "buy_orders": [], "dividends_list": [], "cash_movements": [],
+            "trades_summary": {"total_trades": 0}, "fx_rate": 33.62,
+            "card_spending": [
+                {"date_str": "21 พ.ย. 69 - 18:11 น.", "merchant": "HIGHWAYBUS.COM", "amount_usd": 27.78,
+                 "amount_thb": 933.96, "fx_rate": 33.62, "account": "Dime! USD",
+                 "amount_foreign": 4400.0, "currency": "JPY", "fx_foreign_per_usd": 158.378},
+                {"date_str": "29 พ.ย. 69 - 21:31 น.", "merchant": "<Booking.com>", "amount_usd": 250.94,
+                 "amount_thb": 8436.6, "fx_rate": 33.62, "account": "Dime! USD",
+                 "amount_foreign": 40000.0, "currency": "JPY", "fx_foreign_per_usd": 159.398},
+            ],
+        }
+        html = generate_master_ledger_html(data)
+        self.assertIn("💳 FCD / บัตรไดม์เนิน (2)", html)
+        self.assertIn('id="section-card"', html)
+        self.assertIn("-$278.72", html)
+        self.assertIn("-฿9,370.56", html)
+        self.assertIn("44,400 JPY", html)
+        self.assertIn("&lt;Booking.com&gt;", html)
+        self.assertNotIn("<Booking.com>", html)
+        self.assertIn("var inAll = subName === 'all' && s !== 'card';", html)
+        self.assertIn("ทั้งหมด (0)", html)
 
 
 from src.trades import resolve_slip_relative_path, get_slip_modal_component

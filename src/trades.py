@@ -113,8 +113,9 @@ def _atomic_write_many(files: Sequence[Tuple[Path, str]]) -> None:
                 os.unlink(tmp)
 
 
-def _unique_trade_id(trades_data: Dict[str, Any], ticker: str) -> str:
-    base = f"TRD-{datetime.now().strftime('%Y%m%d%H%M%S')}-{ticker}"
+def _unique_trade_id(trades_data: Dict[str, Any], ticker: str, on: Optional[date] = None) -> str:
+    """TRD-YYYYMMDD-TICKER from the trade date (same shape as the hand-entered rows), -2, -3 on clashes."""
+    base = f"TRD-{(on or date.today()).strftime('%Y%m%d')}-{ticker}"
     taken = {t.get("id") for t in trades_data.get("trades", [])}
     trade_id, n = base, 1
     while trade_id in taken:
@@ -560,10 +561,15 @@ def record_buy(
     ledger_path: Optional[str] = None,
     dry_run: bool = False,
     exchange_resolver=resolve_exchange,
+    order_type: str = "Market",
+    slip: Optional[str] = None,
+    note: Optional[str] = None,
 ) -> Dict[str, Any]:
     _validate_trade(shares, price_usd, fees)
     if pay not in ("thb", "usd"):
         raise ValueError(f"--pay must be thb or usd (got {pay}).")
+    if order_type not in ("Market", "Limit"):
+        raise ValueError(f"order_type must be Market or Limit (got {order_type}).")
 
     p_path = Path(portfolio_path) if portfolio_path else data_path("portfolio.json")
     if not p_path.exists():
@@ -614,7 +620,7 @@ def record_buy(
 
     ledger = load_ledger(ledger_path)
     buy_order = {
-        "fn": "CLI",
+        "fn": slip or "CLI",
         "ticker": target_ticker,
         "shares": float(shares),
         "price_usd": float(price_usd),
@@ -622,11 +628,13 @@ def record_buy(
         "amt_thb": amt_thb if pay == "thb" else 0.0,
         "fx_rate": buy_fx,
         "date": f"{_thai_date_str(when)} - {when.strftime('%H:%M')} น.",
-        "order_type": "Market",
+        "order_type": order_type,
         "account": "Dime! Save (THB)" if pay == "thb" else "Dime! USD",
     }
     if fees:
         buy_order["fees_usd"] = float(fees)
+    if note:
+        buy_order["note"] = note
     ledger["buy_orders"].append(buy_order)
     if pay == "thb":
         _move_save_cash(ledger, -amt_thb, f"ชำระค่าซื้อหุ้น {target_ticker}", "Dime! Save", when, trade_date, "trades.py buy")
@@ -719,6 +727,8 @@ def record_card_spends(items: Sequence[Dict[str, Any]], fx_rate: Optional[float]
     fx_foreign_per_usd are optional and come from the card screen. The spending leaves the investment
     account, so it lowers Dime! USD cash and net injected capital (at fx_rate THB/USD), the same way a
     withdrawal does. It is kept in ledger["card_spending"], apart from the stock ledger.
+    An item may carry its own fx_rate (THB/USD) when the real rate for that day is known; it overrides
+    the batch fx_rate for that item only.
     """
     if not items:
         raise ValueError("No card spending items given.")
@@ -742,12 +752,15 @@ def record_card_spends(items: Sequence[Dict[str, Any]], fx_rate: Optional[float]
         if key in seen:
             raise ValueError(f"Duplicate card spend: {merchant} ${amount_usd:,.2f} on {date_str}.")
         seen.add(key)
+        item_fx = float(item["fx_rate"]) if item.get("fx_rate") is not None else thb_fx
+        if not item_fx > 0:
+            raise ValueError(f"FX rate must be greater than 0 (got {item['fx_rate']} for {merchant}).")
         entry = {
             "date_str": date_str,
             "merchant": merchant,
             "amount_usd": amount_usd,
-            "amount_thb": round(amount_usd * thb_fx, 2),
-            "fx_rate": thb_fx,
+            "amount_thb": round(amount_usd * item_fx, 2),
+            "fx_rate": item_fx,
             "account": "Dime! USD",
             "category": category,
         }
@@ -859,7 +872,11 @@ def record_sell(
     trades_path: Optional[str] = None,
     dry_run: bool = False,
     ledger_path: Optional[str] = None,
+    order_type: str = "Market",
+    sell_slip: Optional[str] = None,
 ) -> Dict[str, Any]:
+    if order_type not in ("Market", "Limit"):
+        raise ValueError(f"order_type must be Market or Limit (got {order_type}).")
     p_path = Path(portfolio_path) if portfolio_path else data_path("portfolio.json")
     if not p_path.exists():
         raise FileNotFoundError(f"Portfolio file not found at {p_path}")
@@ -895,13 +912,12 @@ def record_sell(
         sell_shares = float(shares)
 
     current_fx = _run_fx(portfolio_data, fx_rate)
-    if trade_date:
-        parsed_exec = parse_trade_date(trade_date)
-        if parsed_exec is None:
-            raise ValueError(f"รูปแบบวันที่ไม่ถูกต้อง / Unrecognised trade date: {trade_date!r}.")
-        exec_date = parsed_exec.isoformat()
-    else:
-        exec_date = datetime.now().strftime("%Y-%m-%d")
+    if trade_date and parse_trade_date(trade_date) is None:
+        raise ValueError(f"รูปแบบวันที่ไม่ถูกต้อง / Unrecognised trade date: {trade_date!r}.")
+    when = _when(trade_date)
+    exec_date = when.strftime("%Y-%m-%d")
+    has_time = trade_date is None or re.search(r"\d{1,2}:\d{2}", trade_date) is not None
+    sell_date = f"{_thai_date_str(when)} - {when.strftime('%H:%M')} น." if has_time else _thai_date_str(when)
 
     held_cost_usd = float(holding_match.get("total_cost_usd") or current_shares * avg_cost)
     cost_usd = round(held_cost_usd * sell_shares / current_shares, 2)
@@ -920,7 +936,7 @@ def record_sell(
     realized_pl_pct = round((realized_pl_usd / cost_usd * 100.0) if cost_usd > 0 else 0.0, 2)
 
     trades_data = load_trades(trades_path)
-    trade_id = _unique_trade_id(trades_data, target_ticker)
+    trade_id = _unique_trade_id(trades_data, target_ticker, when.date())
 
     trade_entry = {
         "id": trade_id,
@@ -944,7 +960,11 @@ def record_sell(
         "fx_rate": current_fx,
         "notes": notes,
         "remaining_shares": round(current_shares - sell_shares, 7),
+        "sell_date": sell_date,
+        "order_type": order_type,
     }
+    if sell_slip:
+        trade_entry["sell_slip"] = sell_slip
 
     buy_date = holding_match.get("buy_date")
     if buy_date:

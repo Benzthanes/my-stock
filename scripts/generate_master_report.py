@@ -202,18 +202,24 @@ def sort_buy_orders(buy_orders):
     )
 
 
+# Sell-slip details for hand-entered trades that predate sell_date/order_type in trades.json.
+# Keyed by trade id, not ticker: a ticker can be sold again later and must not inherit an old slip.
 OCR_SELL_SLIPS = {
-    "SPCX": {"fn": "IMG_5562.webp", "date": "17 มิ.ย. 69 - 20:37 น.", "order_type": "Market"},
-    "QQQI": {"fn": "IMG_5561.webp", "date": "25 มิ.ย. 69 - 22:37 น.", "order_type": "Market"},
-    "SKHY": {"fn": "IMG_5560.webp", "date": "10 ก.ค. 69 - 22:52 น.", "order_type": "Limit"},
-    "NOW": {"fn": "IMG_5567.webp", "date": "28 ก.ค. 69 - 21:24 น.", "order_type": "Market"},
-    "MNST": {"fn": "IMG_5568.webp", "date": "28 ก.ค. 69 - 21:28 น.", "order_type": "Market"},
-    "PLTR": {"fn": "IMG_5570.webp", "date": "28 ก.ค. 69", "order_type": "Market"},
-    "VST": {"fn": "IMG_5581.webp", "date": "6 ต.ค. 69 - 23:12 น.", "order_type": "Market"},
-    "VRT": {"fn": "IMG_5873.webp", "date": "4 พ.ย. 69 - 21:31 น.", "order_type": "Market"},
-    "VOO": {"fn": "IMG_5876.webp", "date": "6 พ.ย. 69 - 00:42 น.", "order_type": "Market"},
-    "ABNB": {"fn": "IMG_5877.webp", "date": "6 พ.ย. 69 - 21:34 น.", "order_type": "Market"},
+    "TRD-20260617-SPCX": {"fn": "IMG_5562.webp", "date": "17 มิ.ย. 69 - 20:37 น.", "order_type": "Market"},
+    "TRD-20260625-QQQI": {"fn": "IMG_5561.webp", "date": "25 มิ.ย. 69 - 22:37 น.", "order_type": "Market"},
+    "TRD-20260710-SKHY": {"fn": "IMG_5560.webp", "date": "10 ก.ค. 69 - 22:52 น.", "order_type": "Limit"},
+    "TRD-20260728-NOW": {"fn": "IMG_5567.webp", "date": "28 ก.ค. 69 - 21:24 น.", "order_type": "Market"},
+    "TRD-20260728-MNST": {"fn": "IMG_5568.webp", "date": "28 ก.ค. 69 - 21:28 น.", "order_type": "Market"},
+    "TRD-20260728-PLTR": {"fn": "IMG_5570.webp", "date": "28 ก.ค. 69", "order_type": "Market"},
+    "TRD-20261006-VST": {"fn": "IMG_5581.webp", "date": "6 ต.ค. 69 - 23:12 น.", "order_type": "Market"},
+    "TRD-20261104-VRT": {"fn": "IMG_5873.webp", "date": "4 พ.ย. 69 - 21:31 น.", "order_type": "Market"},
+    "TRD-20261106-VOO": {"fn": "IMG_5876.webp", "date": "6 พ.ย. 69 - 00:42 น.", "order_type": "Market"},
+    "TRD-20261106-ABNB": {"fn": "IMG_5877.webp", "date": "6 พ.ย. 69 - 21:34 น.", "order_type": "Market"},
 }
+
+
+def legacy_sell_slip(trade):
+    return OCR_SELL_SLIPS.get(trade.get("id", ""), {})
 
 
 def build_all_orders(buy_orders, closed_trades):
@@ -241,7 +247,7 @@ def build_all_orders(buy_orders, closed_trades):
                     "fn": sl.get("file", "")
                 })
         else:
-            info = OCR_SELL_SLIPS.get(tk, {})
+            info = legacy_sell_slip(t)
             fn = t.get("sell_slip") or info.get("fn", "")
             dt = t.get("sell_date") or info.get("date") or t.get("date", "")
             ot = t.get("order_type") or info.get("order_type") or "Market"
@@ -315,27 +321,67 @@ def load_statement_cash_flow(manual_movements):
         })
 
     all_records = list(manual_movements) + records
-
-    def parse_dt(d_str):
-        m = re.search(r"(\d{2})/(\d{2})/(\d{4})", d_str)
-        if m:
-            tm = re.search(r"(\d{2}):(\d{2})", d_str)
-            hr = int(tm.group(1)) if tm else 12
-            mn = int(tm.group(2)) if tm else 0
-            return (int(m.group(3)), int(m.group(2)), int(m.group(1)), hr, mn)
-        return (0, 0, 0, 0, 0)
-
-    all_records.sort(key=lambda x: parse_dt(x["date_str"]), reverse=True)
+    all_records.sort(key=lambda x: _cash_dt_key(x["date_str"]), reverse=True)
     return all_records
+
+
+def _cash_dt_key(d_str):
+    m = re.search(r"(\d{2})/(\d{2})/(\d{4})", d_str or "")
+    if m:
+        tm = re.search(r"(\d{2}):(\d{2})", d_str)
+        hr = int(tm.group(1)) if tm else 12
+        mn = int(tm.group(2)) if tm else 0
+        return (int(m.group(3)), int(m.group(2)), int(m.group(1)), hr, mn)
+    return (0, 0, 0, 0, 0)
+
+
+def summarize_cash_movements(movements):
+    """Counts and dates for the cash-flow captions, so they follow the ledger instead of hard-coded text."""
+    deposits = [m for m in movements
+                if m.get("channel") == "PROMPTPAY" and float(m.get("amount_thb", 0) or 0) > 0]
+    from_statement = sum(1 for m in deposits if "Statement" in str(m.get("ref", "")))
+    withdrawals = [m for m in movements if "โอนเงินออก" in str(m.get("type", ""))]
+    latest = max(movements, key=lambda m: _cash_dt_key(m.get("date_str", "")), default=None)
+    return {
+        "deposit_count": len(deposits),
+        "deposit_from_statement": from_statement,
+        "deposit_from_slips": len(deposits) - from_statement,
+        "withdrawal_count": len(withdrawals),
+        "withdrawal_dates": sorted({m.get("date_str", "")[:10] for m in withdrawals},
+                                   key=_cash_dt_key),
+        "latest": latest,
+    }
+
+
+def cash_flow_captions(movements):
+    s = summarize_cash_movements(movements)
+    deposits = f"({s['deposit_count']} รายการ จาก Statement {s['deposit_from_statement']} ครั้ง และสลิป {s['deposit_from_slips']} ครั้ง)"
+    if s["withdrawal_dates"]:
+        withdrawals = f"({s['withdrawal_count']} ครั้ง เมื่อวันที่ {', '.join(s['withdrawal_dates'])})"
+    else:
+        withdrawals = "(ยังไม่มีรายการโอนออก)"
+    latest = s["latest"]
+    if latest:
+        save_note = (f"(รายการล่าสุด {latest.get('type', '-')} "
+                     f"{money(float(latest.get('amount_thb', 0) or 0), 'THB')} เมื่อ {latest.get('date_str', '-')})")
+    else:
+        save_note = "(ยังไม่มีรายการเคลื่อนไหว)"
+    kpi = f"PromptPay {s['deposit_count']} ครั้ง และถอนออก {s['withdrawal_count']} ครั้ง"
+    return {"deposits": deposits, "withdrawals": withdrawals, "save_note": save_note, "kpi": kpi}
 
 
 def _slip_onclick(*args):
     return escape(f"openSlipModal({', '.join(json.dumps(str(a), ensure_ascii=False) for a in args)})", quote=True)
 
 
+def dividend_net_usd(d):
+    """Cash received for one dividend: gross amount_usd minus withholding tax."""
+    return d.get("amount_usd", 0.0) - d.get("withholding_tax_usd", 0.0)
+
+
 def dividend_thb(d, fx_rate):
-    """THB value of one dividend at the FX recorded with it, else at the current rate."""
-    return d["amount_usd"] * (d.get("fx_rate") or fx_rate)
+    """THB value of the net cash from one dividend at the FX recorded with it, else at the current rate."""
+    return dividend_net_usd(d) * (d.get("fx_rate") or fx_rate)
 
 
 def generate_master_dashboard_data(ledger_path=None):
@@ -381,7 +427,10 @@ def generate_master_dashboard_data(ledger_path=None):
     total_realized_pl_usd = trades_summary["total_realized_pl_usd"]
     total_realized_pl_thb = trades_summary["total_realized_pl_thb"]
     dividends_list = ledger["dividends"]
-    total_dividends_usd = round(sum(d["amount_usd"] for d in dividends_list), 2)
+    # amount_usd is gross; the cash actually received is gross minus withholding tax.
+    total_dividends_gross_usd = round(sum(d["amount_usd"] for d in dividends_list), 2)
+    total_dividends_tax_usd = round(sum(d.get("withholding_tax_usd", 0.0) for d in dividends_list), 2)
+    total_dividends_usd = round(sum(dividend_net_usd(d) for d in dividends_list), 2)
     total_dividends_thb = round(sum(dividend_thb(d, fx_rate) for d in dividends_list), 2)
     total_realized_and_div_thb = round(total_realized_pl_thb + total_dividends_thb + dime_save_interest_thb, 2)
 
@@ -419,6 +468,8 @@ def generate_master_dashboard_data(ledger_path=None):
         "closed_trades": trades_data.get("trades", []),
         "dividends_list": dividends_list,
         "total_dividends_usd": total_dividends_usd,
+        "total_dividends_gross_usd": total_dividends_gross_usd,
+        "total_dividends_tax_usd": total_dividends_tax_usd,
         "total_dividends_thb": total_dividends_thb,
         "total_realized_and_div_thb": total_realized_and_div_thb,
         "positions": live_summary.get("positions", []),
@@ -1665,6 +1716,7 @@ def generate_master_dashboard_html(data):
     un_color = "#10b981" if data["stock_unrealized_pl_thb"] >= 0 else "#f43f5e"
     rz_color = "#10b981" if data["trades_summary"]["total_realized_pl_thb"] >= 0 else "#f43f5e"
     rd_color = "#10b981" if data["total_realized_and_div_thb"] >= 0 else "#f43f5e"
+    cash_caps = cash_flow_captions(data.get("cash_movements", []))
 
     # Concentration risk check
     heavy_positions = [
@@ -2350,7 +2402,7 @@ def generate_master_dashboard_html(data):
             <div class="card" style="border-left: 4px solid var(--purple);">
                 <div class="kpi-label" title="Net Deposited Capital">เงินต้นทุนเติมสุทธิ</div>
                 <div class="kpi-value" style="white-space: nowrap;">{money(data['net_injected_capital_thb'], 'THB')}</div>
-                <div class="kpi-subtext">จาก KKP Statement ทางการ 100% (PromptPay 19 ครั้ง - ถอนออก 1 ครั้ง)</div>
+                <div class="kpi-subtext">จาก KKP Statement ทางการ 100% ({cash_caps['kpi']})</div>
             </div>
             <div class="card" style="border-left: 4px solid {at_color};">
                 <div class="kpi-label" title="All-Time Net Profit">กำไรรวมสุทธิของพอร์ต</div>
@@ -2389,6 +2441,7 @@ def generate_master_dashboard_html(data):
                 <div style="font-size: 1.45rem; font-weight: 700; color: #10b981; white-space: nowrap;">{money(data['total_dividends_usd'], signed=True)}</div>
                 <div style="margin-top: 8px; font-size: 0.9rem; color: var(--text-secondary);">
                     คิดเป็นเงินไทย: <strong style="color: #10b981; white-space: nowrap;">{money(data['total_dividends_thb'], 'THB', signed=True)}</strong> (รับรวม {len(data['dividends_list'])} ครั้ง)<br>
+                    ก่อนภาษี {money(data.get('total_dividends_gross_usd', data['total_dividends_usd']))} • หักภาษี ณ ที่จ่าย {money(data.get('total_dividends_tax_usd', 0))}<br>
                     รวมกำไรปิดไม้ + ปันผล: <strong style="color: {rd_color}; white-space: nowrap;">{money(data['total_realized_and_div_thb'], 'THB', signed=True)}</strong>
                 </div>
             </div>
@@ -2627,11 +2680,7 @@ def generate_master_ledger_html(data):
             if slips and isinstance(slips, list) and len(slips) > 0 and slips[0].get("date"):
                 s_date = slips[0].get("date")
         if not s_date:
-            s_fn = t.get("sell_slip") or ""
-            for ocr_k, ocr_v in OCR_SELL_SLIPS.items():
-                if ocr_v.get("fn") == s_fn:
-                    s_date = ocr_v.get("date")
-                    break
+            s_date = legacy_sell_slip(t).get("date")
         if not s_date:
             s_date = t.get("date", "")
 
@@ -2663,11 +2712,7 @@ def generate_master_ledger_html(data):
             if slips and isinstance(slips, list) and len(slips) > 0 and slips[0].get("date"):
                 display_sell_date = slips[0].get("date")
         if not display_sell_date:
-            s_fn = t.get("sell_slip") or ""
-            for ocr_k, ocr_v in OCR_SELL_SLIPS.items():
-                if ocr_v.get("fn") == s_fn:
-                    display_sell_date = ocr_v.get("date")
-                    break
+            display_sell_date = legacy_sell_slip(t).get("date")
         if not display_sell_date:
             display_sell_date = t.get("date", "-")
 
@@ -2686,8 +2731,8 @@ def generate_master_ledger_html(data):
                     s_label = f"สลิป {s_sh:.2f} หุ้น" if s_sh else f"สลิปขาย #{s_idx+1}"
                     s_info = f"ขาย {s_sh:.4f} หุ้น @ {money(s_pr)} • รับเงิน {money(s_net)}" if s_sh else f"ขาย @ {money(s_pr)}"
                     sell_btns.append(f'<button type="button" onclick="{_slip_onclick(sl_path, sl_fn, s_tk, s_dt, s_info)}" class="slip-badge-btn" style="padding: 2px 7px; font-size: 0.74rem;" title="คลิกดูภาพสลิปคำสั่งขาย">🧾 {s_label}</button>')
-        elif t.get('sell_slip') or OCR_SELL_SLIPS.get(t.get('ticker', ''), {}).get('fn'):
-            sell_fn = t.get('sell_slip') or OCR_SELL_SLIPS.get(t.get('ticker', ''), {}).get('fn')
+        elif t.get('sell_slip') or legacy_sell_slip(t).get('fn'):
+            sell_fn = t.get('sell_slip') or legacy_sell_slip(t).get('fn')
             sell_path = resolve_slip_relative_path(sell_fn) if sell_fn else ""
             if sell_path:
                 s_tk = t.get("ticker", "")
@@ -2886,14 +2931,21 @@ def generate_master_ledger_html(data):
     div_rows = ""
     div_mobile_cards = ""
     for d in dividends_list:
-        div_amt_usd = d.get('amount_usd', 0)
+        div_gross_usd = d.get('amount_usd', 0)
+        div_tax_usd = d.get('withholding_tax_usd', 0.0)
+        div_amt_usd = dividend_net_usd(d)
+        div_tax_cell = f"-{money(div_tax_usd)}" if div_tax_usd else "-"
+        div_tax_mobile = (f'<div style="font-size: 0.7rem; color: var(--text-muted);">ก่อนภาษี {money(div_gross_usd)} • ภาษี {money(div_tax_usd)}</div>'
+                          if div_tax_usd else "")
         div_rows += f"""
         <tr>
             <td style="text-align: center; color: var(--text-secondary); white-space: nowrap;">{escape(str(d.get('date', '-')))}</td>
             <td style="font-weight: 700; font-family: 'Inter', sans-serif; white-space: nowrap;">{escape(str(d.get('ticker', '-')))}</td>
             <td>{escape(str(d.get('rate', '-')))}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--text-secondary); white-space: nowrap;">{money(div_gross_usd)}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; color: var(--rose); white-space: nowrap;">{div_tax_cell}</td>
             <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 700; color: #10b981; white-space: nowrap;">{money(div_amt_usd, signed=True)}</td>
-            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">{money(dividend_thb({**d, "amount_usd": div_amt_usd}, fx_rate), 'THB', signed=True)}</td>
+            <td style="text-align: right; font-family: 'Inter', sans-serif; font-weight: 600; color: #10b981; white-space: nowrap;">{money(dividend_thb(d, fx_rate), 'THB', signed=True)}</td>
         </tr>
         """
         div_mobile_cards += f"""
@@ -2904,7 +2956,8 @@ def generate_master_ledger_html(data):
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.02rem; font-weight: 700; color: #10b981; font-family: 'Inter';">+{money(div_amt_usd, signed=False)}</div>
-                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+{money(dividend_thb({**d, "amount_usd": div_amt_usd}, fx_rate), 'THB', signed=False)}</div>
+                <div style="font-size: 0.74rem; color: #6ee7b7; font-family: 'Inter';">+{money(dividend_thb(d, fx_rate), 'THB', signed=False)}</div>
+                {div_tax_mobile}
             </div>
         </div>
         """
@@ -3006,6 +3059,7 @@ def generate_master_ledger_html(data):
         card_rows = '<tr><td colspan="8" style="text-align: center; color: var(--text-muted); padding: 24px;">ยังไม่มีรายการใช้จ่ายผ่านบัตร</td></tr>'
 
     total_records = len(all_orders) + len(closed_trades) + len(dividends_list) + len(cash_movements)
+    cash_caps = cash_flow_captions(cash_movements)
     gross_deposits = data.get('gross_deposits_thb', data.get('gross_promptpay_deposits_thb', 0.0))
     transfer_out = data.get('transfer_out_thb', 0.0)
     dime_save_cash = data.get('dime_save_cash_thb', 0.0)
@@ -3257,7 +3311,7 @@ def generate_master_ledger_html(data):
             <div class="card">
                 <div class="kpi-label" title="Dividends">เงินปันผลรับสะสม</div>
                 <div class="kpi-value" style="color: #10b981; white-space: nowrap;">{money(data.get('total_dividends_thb', 0), 'THB', signed=True)}</div>
-                <div class="kpi-subtext">{money(data.get('total_dividends_usd', 0), signed=True)} USD ({len(dividends_list)} ครั้ง)</div>
+                <div class="kpi-subtext">รับสุทธิ {money(data.get('total_dividends_usd', 0), signed=True)} USD ({len(dividends_list)} ครั้ง) • หักภาษี {money(data.get('total_dividends_tax_usd', 0))}</div>
             </div>
         </div>
 
@@ -3361,7 +3415,7 @@ def generate_master_ledger_html(data):
         <div id="section-divs" class="sub-section" style="margin-bottom: 36px;">
             <div class="section-title">
                 <span>💵</span> 3. ประวัติเงินปันผลรับสะสม (Dividends Received: {len(dividends_list)} ครั้ง)
-                <span class="badge badge-success">รวม {money(data.get('total_dividends_usd', 0), signed=True)} (~{money(data.get('total_dividends_thb', 0), 'THB')})</span>
+                <span class="badge badge-success">รับสุทธิ {money(data.get('total_dividends_usd', 0), signed=True)} (~{money(data.get('total_dividends_thb', 0), 'THB')}) หลังหักภาษี {money(data.get('total_dividends_tax_usd', 0))}</span>
             </div>
             <div class="desktop-view card" style="padding: 0; overflow-x: auto;">
                 <table>
@@ -3370,8 +3424,10 @@ def generate_master_ledger_html(data):
                             <th style="text-align: center;">วันที่รับเงิน</th>
                             <th>Ticker</th>
                             <th>อัตราปันผลต่อหุ้น</th>
-                            <th style="text-align: right;">ยอดรับ ($)</th>
-                            <th style="text-align: right;">ยอดรับ (฿)</th>
+                            <th style="text-align: right;">ก่อนภาษี ($)</th>
+                            <th style="text-align: right;">ภาษีหัก ณ ที่จ่าย ($)</th>
+                            <th style="text-align: right;">รับสุทธิ ($)</th>
+                            <th style="text-align: right;">รับสุทธิ (฿)</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -3396,12 +3452,12 @@ def generate_master_ledger_html(data):
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดโอนเข้าจากต่างธนาคารรวม (PromptPay):</div>
                         <div style="font-size: 1.25rem; font-weight: 700; color: #fff;">{money(gross_deposits, 'THB')}</div>
-                        <div style="color: var(--text-muted); font-size: 0.85rem;">(19 รายการ: Statement 18 ครั้ง + 14 ต.ค. 1 ครั้ง)</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">{escape(cash_caps['deposits'])}</div>
                     </div>
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดโอนเงินกลับออกไปต่างธนาคาร:</div>
                         <div style="font-size: 1.25rem; font-weight: 700; color: var(--rose);">{money(-abs(transfer_out), 'THB')}</div>
-                        <div style="color: var(--text-muted); font-size: 0.85rem;">(เมื่อวันที่ 03/02/2026 ผ่านช่องทาง DIME)</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">{escape(cash_caps['withdrawals'])}</div>
                     </div>
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">ยอดเงินต้นสุทธิที่คงอยู่ใน Dime!:</div>
@@ -3411,7 +3467,7 @@ def generate_master_ledger_html(data):
                     <div>
                         <div style="color: var(--text-secondary); margin-bottom: 4px;">เงินสดคงเหลือในบัญชี Dime! Save:</div>
                         <div style="font-size: 1.25rem; font-weight: 700; color: var(--emerald);">{money(dime_save_cash, 'THB')}</div>
-                        <div style="color: var(--text-muted); font-size: 0.85rem;">(หักซื้อหุ้นชุดล่าสุด 4 ไม้ ฿35,001.63 เมื่อ 13-14 ต.ค. 69)</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">{escape(cash_caps['save_note'])}</div>
                     </div>
                 </div>
             </div>

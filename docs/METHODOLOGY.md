@@ -202,7 +202,7 @@ for m in ['fwd60','fwd20','mdd60']:
 
 1. รันเทสต์ให้ผ่านก่อน.
    ```bash
-   /usr/bin/python3 -m unittest discover -s tests
+   /usr/bin/python3 -m unittest discover -s tests -t .
    ```
 2. สร้างรายงานทั้ง 8 หน้า. ต้องจบด้วย exit 0 และขึ้นข้อความ "อัปเดตรายงานทั้งหมด 8 รายการเรียบร้อยสมบูรณ์".
    ```bash
@@ -212,17 +212,14 @@ for m in ['fwd60','fwd20','mdd60']:
    ```bash
    /usr/bin/python3 -c "from pathlib import Path;import portfolio as p;p._chart_page(Path('reports'))"
    ```
-4. เปิดทุกหน้าด้วย Chrome แบบ headless เพื่อถ่าย screenshot และเก็บ console log.
+4. เปิดทุกหน้าด้วย Chrome แบบ headless เพื่อนับ JS error และถ่าย screenshot. ใช้ได้ทั้ง macOS, Windows และ Linux.
    ```bash
-   C="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-   for f in portfolio_master portfolio_review portfolio_recovery portfolio_dip_sim trades_ledger stock_chart watchlist advisor; do
-     "$C" --headless=new --disable-gpu --enable-logging=stderr --v=0 --virtual-time-budget=8000 \
-       --window-size=1440,2400 --screenshot=/tmp/$f.png "file://$PWD/reports/$f.html" 2>/tmp/$f.console.log >/dev/null
-     echo "$f js_errors=$(grep -c 'Uncaught' /tmp/$f.console.log)"
-   done
+   /usr/bin/python3 scripts/check_js_errors.py --screenshots /tmp/shots
    ```
-   * `js_errors` ต้องเป็น 0 ทุกหน้า.
-   * บรรทัด `CVDisplayLinkCreateWithCGDisplay failed` เป็น noise ของ Chrome บน macOS ไม่ใช่ error ของหน้าเว็บ.
+   * สคริปต์ฝัง error trap ไว้ต้น `<head>` ของแต่ละหน้า แล้วอ่านผลจาก `--dump-dom`. วิธีนี้แทนการ grep `Uncaught` จาก console log เพราะ Chrome บน Windows ไม่เขียน console log ออก stderr.
+   * ฝัง trap ลงไฟล์ใน `reports/` ตรงๆ เพราะ `stock_chart.html` เรียก `replaceState` ด้วยชื่อไฟล์ของตัวเอง ถ้าใช้ชื่ออื่นจะ error เสมอ. สคริปต์คืนไฟล์เดิมใน `finally` และเทียบ hash หลังคืน.
+   * ก่อนตรวจจริงสคริปต์เปิดหน้า probe ที่ throw error โดยตั้งใจ. ถ้า probe ไม่ถูกจับ ผลของหน้าอื่นเชื่อไม่ได้.
+   * `js_errors` ต้องเป็น 0 ทุกหน้า และสคริปต์ต้องจบด้วย exit 0. หา Chrome ไม่เจอให้ใส่ `--chrome <path>` หรือตั้ง `CHROME`.
 5. เปิดดู screenshot เอง. หน้า Review ต้องมี badge "เกรด X · N/100" ใต้ดาว. หน้า Chart ต้องมีการ์ด "คะแนนรวม (Unified Score)".
 6. ตรวจว่าเกรดออกมาครบด้วย grep.
    ```bash

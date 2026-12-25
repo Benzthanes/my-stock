@@ -142,6 +142,38 @@ class CashTest(LedgerCase):
                     portfolio_path=str(self.portfolio), trades_path=str(self.trades), ledger_path=str(self.ledger))
         self.assertEqual(load_ledger(str(self.ledger))["cash"]["dime_usd"], 199.0)
 
+    def _sell(self, *args, **kw):
+        return record_sell(*args, portfolio_path=str(self.portfolio), trades_path=str(self.trades),
+                           ledger_path=str(self.ledger), **kw)
+
+    def test_sell_records_time_order_type_slip_and_id_from_trade_date(self):
+        res = self._sell("AAA", 111.42, shares=1, fees=0.19, fx_rate=33.62, trade_date="23 พ.ย. 69 - 20:02 น.",
+                         order_type="Limit", sell_slip="IMG_9001.webp")
+        t = res["trade"]
+        self.assertEqual((t["id"], t["date"], t["sell_date"], t["order_type"], t["sell_slip"], t["net_revenue_usd"]),
+                         ("TRD-20261123-AAA", "2026-11-23", "23 พ.ย. 69 - 20:02 น.", "Limit", "IMG_9001.webp", 111.23))
+        second = self._sell("AAA", 122.75, shares=0.5, fx_rate=33.62, trade_date="23 พ.ย. 69 - 21:35 น.")["trade"]
+        self.assertEqual((second["id"], second["order_type"], second["sell_date"]),
+                         ("TRD-20261123-AAA-2", "Market", "23 พ.ย. 69 - 21:35 น."))
+        self.assertNotIn("sell_slip", second)
+
+    def test_sell_without_time_keeps_date_only_and_rejects_bad_order_type(self):
+        t = self._sell("AAA", 50.0, shares=1, fx_rate=34.0, trade_date="2026-10-15")["trade"]
+        self.assertEqual(t["sell_date"], "15 ต.ค. 69")
+        with self.assertRaises(ValueError):
+            self._sell("AAA", 50.0, shares=1, fx_rate=34.0, order_type="Stop")
+
+    def test_buy_records_order_type_slip_and_note(self):
+        from src.trades import save_ledger
+        ledger = load_ledger(str(self.ledger))
+        ledger["cash"]["dime_usd"] = 1000.0
+        save_ledger(ledger, str(self.ledger))
+        self.buy("AAA", 6.4575912, 137.0, pay="usd", trade_date="5 ธ.ค. 69 - 04:45 น.", order_type="Limit",
+                 slip="IMG_9002.webp", note="coupon")
+        order = load_ledger(str(self.ledger))["buy_orders"][-1]
+        self.assertEqual((order["fn"], order["order_type"], order["note"], order["amt_usd"], order["date"]),
+                         ("IMG_9002.webp", "Limit", "coupon", 884.69, "5 ธ.ค. 69 - 04:45 น."))
+
 
 class CardSpendTest(LedgerCase):
     ITEMS = [
@@ -192,6 +224,17 @@ class CardSpendTest(LedgerCase):
         self.assertEqual(res["cash"]["dime_usd"], 721.28)
         self.assertEqual(res["added"][0]["fx_rate"], 33.62)
         self.assertEqual(before, self.ledger.read_text(encoding="utf-8"))
+
+    def test_card_spend_item_fx_overrides_batch_rate(self):
+        from src.trades import record_card_spends
+        items = [dict(self.ITEMS[0], fx_rate=33.95), self.ITEMS[1]]
+        res = record_card_spends(items, fx_rate=33.62, ledger_path=str(self.ledger))
+        self.assertEqual([(e["merchant"], e["fx_rate"], e["amount_thb"]) for e in res["added"]],
+                         [("Booking.com", 33.95, 8519.41), ("HIGHWAYBUS.COM", 33.62, 933.96)])
+        self.assertEqual(res["total_thb"], 9453.37)
+        with self.assertRaises(ValueError):
+            record_card_spends([dict(self.ITEMS[0], date="1 ธ.ค. 69 - 10:00 น.", fx_rate=0)],
+                               ledger_path=str(self.ledger))
 
     def test_ledger_page_shows_card_tab_outside_all(self):
         data = {

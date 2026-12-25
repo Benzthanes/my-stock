@@ -75,7 +75,7 @@ class RecordSellTest(TempDirCase):
         self.write_portfolio([dict(LLY)])
         for shares, msg in [("0", "must be greater than 0"), ("-1", "must be greater than 0"), ("30", "only 27.6477631 held")]:
             r = subprocess.run([sys.executable, str(ROOT / "trades.py"), "sell", "-t", "LLY", "-p", "1100", "-s", shares],
-                               capture_output=True, text=True)
+                               capture_output=True, text=True, encoding="utf-8")
             self.assertEqual(r.returncode, 1, shares)
             self.assertIn(msg, r.stderr)
         self.assertEqual(self.read_holdings()[0]["shares"], 27.6477631)
@@ -84,7 +84,7 @@ class RecordSellTest(TempDirCase):
     def test_cli_omitted_shares_sells_all(self):
         self.write_portfolio([dict(LLY)])
         r = subprocess.run([sys.executable, str(ROOT / "trades.py"), "sell", "-t", "LLY", "-p", "1100", "-d", "2026-10-15"],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertEqual(self.read_holdings(), [])
 

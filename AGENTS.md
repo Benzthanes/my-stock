@@ -16,12 +16,21 @@ AI agent ทุกตัว (Gemini, Claude, Codex และตัวอื่�
 
 | งาน | คำสั่ง |
 | :--- | :--- |
-| เทสต์ทั้งหมด | `/usr/bin/python3 -m unittest discover -s tests` |
+| เทสต์ทั้งหมด | `/usr/bin/python3 -m unittest discover -s tests -t .` |
 | สร้างรายงานทั้ง 8 หน้า | `/usr/bin/python3 portfolio.py --all` |
 | Backtest ตัวชี้วัด | `/usr/bin/python3 -m scripts.backtest_scoring` (ใช้เวลาราว 6 นาที ให้รันแบบ background) |
 | ปรับต้นทุนบาทตาม slip | `/usr/bin/python3 -m scripts.reconcile_cost_thb` (dry-run). ใส่ `--apply` เมื่อผู้ใช้อนุมัติแล้ว |
 | ข่าวที่รอวิเคราะห์ | `/usr/bin/python3 -m src.ai_news --pending` |
 | ตรวจข้อมูลในรายงาน | `/usr/bin/python3 scripts/check_reports.py` (stop กลับด้าน, guard วันงบ, วันแท่งเทียน) |
+| ตรวจ JS error ทั้ง 8 หน้า | `/usr/bin/python3 scripts/check_js_errors.py --screenshots /tmp/shots` |
+| เทียบยอดในแอปกับ ledger (อ่านอย่างเดียว) | `/usr/bin/python3 scripts/reconcile_cash.py --save <บาท> --usd <USD> [--holding TICKER=หุ้น ...]` |
+
+### เครื่อง Windows
+
+* ใช้ `python` แทน `/usr/bin/python3`. Python ตัวนี้มีไฟล์ `python311._pth` ทำให้ `python -m scripts.xxx` หา module ไม่เจอ. ให้รันสคริปต์ด้วย path เช่น `python scripts/reconcile_cash.py` แทน. เทสต์ต้องมี `-t .` เสมอ.
+* PowerShell 5.1 ไม่มี `md5`. ใช้ `(Get-FileHash data/ledger.json,data/portfolio.json,data/trades.json -Algorithm MD5).Hash`.
+* Chrome บน Windows เก็บ console log ด้วย `--enable-logging=stderr` ไม่ได้. ให้ใช้ `scripts/check_js_errors.py` ซึ่งฝัง error trap ในหน้าแล้วอ่านผลจาก DOM.
+* Headless Chrome บน Windows กว้างได้ไม่ต่ำกว่าราว 500px. screenshot ที่สั่งกว้าง 420px จะถูกตัด.
 
 * ใช้ `/usr/bin/python3` และห้ามใช้ `uv run` เพราะจะสร้างไฟล์ `uv.lock` ที่ไม่ต้องการ. โค้ดใช้แค่ standard library.
 * ห้ามเรียก `--help` กับสคริปต์ที่ไม่มี argparse เช่น `scripts/generate_master_report.py` (หรือ `python3 -m scripts.generate_master_report`). สคริปต์แบบนี้จะรันจริงและเขียนทับ `data/account_summary.json` กับ `reports/`.
@@ -63,10 +72,10 @@ AI agent ทุกตัว (Gemini, Claude, Codex และตัวอื่�
 ## 5. วิธีพิสูจน์ว่างานเสร็จ
 
 1. เทสต์ผ่านครบ. เทสต์ใหม่ต้อง assert ค่าตัวเลขจริง ไม่ใช่แค่เช็กว่าไม่ crash.
-2. เช็กว่าเทสต์ไม่แตะ data จริง ด้วยการเทียบ `md5 -q data/ledger.json data/portfolio.json data/trades.json` ก่อนและหลังรัน.
+2. เช็กว่าเทสต์ไม่แตะ data จริง ด้วยการเทียบ `md5 -q data/ledger.json data/portfolio.json data/trades.json` ก่อนและหลังรัน (Windows ใช้ `Get-FileHash` ตามหัวข้อ 2).
 3. `portfolio.py --all` จบด้วย exit 0 และขึ้นข้อความ "อัปเดตรายงานทั้งหมด 8 รายการเรียบร้อยสมบูรณ์".
    ต่อด้วย `scripts/check_reports.py` ที่ต้องจบด้วย exit 0.
-4. เปิดทั้ง 8 หน้าด้วย Chrome แบบ headless ตามคำสั่งใน `docs/METHODOLOGY.md` หัวข้อ 5. จำนวน `Uncaught` ต้องเป็น 0. ให้เปิดดู screenshot เองด้วย.
+4. รัน `scripts/check_js_errors.py --screenshots <โฟลเดอร์>` ตาม `docs/METHODOLOGY.md` หัวข้อ 5. probe ต้องถูกจับได้ และ `js_errors` ต้องเป็น 0 ทุกหน้า. ให้เปิดดู screenshot เองด้วย.
 5. บั๊กที่รายงานต้องทำให้เกิดซ้ำได้ก่อนแก้. ถ้าทำซ้ำไม่ได้ให้บอกว่ายังไม่ยืนยัน ห้ามแก้ตามการเดา.
 
 กับดักที่เคยเจอ:

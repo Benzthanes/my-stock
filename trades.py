@@ -48,7 +48,15 @@ def print_ledger_result(result, lines):
         print(f"Updated ledger: {DEFAULT_LEDGER_PATH}")
 
 
+def _utf8_console():
+    """Windows consoles and pipes default to cp1252, which cannot print Thai messages."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
+
+
 def main():
+    _utf8_console()
     parser = argparse.ArgumentParser(
         description="US Stock Realized Trade Ledger & Profit/Loss Tracker"
     )
@@ -63,6 +71,8 @@ def main():
     sell_parser.add_argument("--fx", type=float, default=None, help="USD/THB exchange rate (default: from portfolio.json)")
     sell_parser.add_argument("--date", "-d", type=str, default=None, help="Trade execution date (YYYY-MM-DD)")
     sell_parser.add_argument("--notes", type=str, default="", help="Trade notes or rationale")
+    sell_parser.add_argument("--order-type", choices=["Market", "Limit"], default="Market", help="Order type on the slip")
+    sell_parser.add_argument("--slip", type=str, default=None, help="Sell slip file name in data/screenshots (e.g. IMG_6039.webp)")
     sell_parser.add_argument("--dry-run", action="store_true", help="Calculate realized P&L without modifying files")
     sell_parser.add_argument("--save-report", type=str, nargs="?", const="reports/trades_ledger.html", help="Save HTML report")
 
@@ -76,6 +86,9 @@ def main():
     buy_parser.add_argument("--pay", choices=["thb", "usd"], default="thb", help="Pay from Dime! Save THB (default) or Dime! USD")
     buy_parser.add_argument("--exchange", type=str, default=None, help="Exchange for a new ticker (default: auto lookup)")
     buy_parser.add_argument("--date", "-d", type=str, default=None, help="Trade date (YYYY-MM-DD, default: today)")
+    buy_parser.add_argument("--order-type", choices=["Market", "Limit"], default="Market", help="Order type on the slip")
+    buy_parser.add_argument("--slip", type=str, default=None, help="Buy slip file name in data/screenshots")
+    buy_parser.add_argument("--note", type=str, default=None, help="Free-text note (e.g. coupon used)")
     buy_parser.add_argument("--dry-run", action="store_true", help="Preview without modifying files")
 
     # deposit / withdraw commands
@@ -103,8 +116,10 @@ def main():
     # card spending command
     card_parser = subparsers.add_parser("card", help="Record personal debit-card spending paid from Dime! USD")
     card_parser.add_argument("--file", "-f", required=True, type=str,
-                             help="JSON list of {date, merchant, amount_usd, amount_foreign, currency, fx_foreign_per_usd}")
-    card_parser.add_argument("--fx", type=float, default=None, help="THB/USD used to lower net capital (default: 33.62)")
+                             help="JSON list of {date, merchant, amount_usd, amount_foreign, currency, "
+                                  "fx_foreign_per_usd, fx_rate}; fx_rate (THB/USD) is optional per item")
+    card_parser.add_argument("--fx", type=float, default=None,
+                             help="THB/USD for items without their own fx_rate (default: 33.62)")
     card_parser.add_argument("--dry-run", action="store_true", help="Preview without modifying files")
 
     # list command
@@ -161,7 +176,8 @@ def main():
     try:
         if args.command == "buy":
             r = record_buy(args.ticker, args.shares, args.price, fx_rate=args.fx, pay=args.pay, fees=args.fees,
-                           trade_date=args.date, exchange=args.exchange, dry_run=args.dry_run)
+                           trade_date=args.date, exchange=args.exchange, dry_run=args.dry_run,
+                           order_type=args.order_type, slip=args.slip, note=args.note)
             h, b = r["holding"], r["buy_order"]
             print_ledger_result(r, [
                 f"Recorded buy of {b['ticker']}:",
@@ -219,6 +235,8 @@ def main():
                 trade_date=args.date,
                 notes=args.notes,
                 dry_run=args.dry_run,
+                order_type=args.order_type,
+                sell_slip=args.slip,
             )
         except Exception as e:
             print(f"Error processing sell transaction: {e}", file=sys.stderr)

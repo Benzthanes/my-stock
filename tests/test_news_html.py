@@ -49,7 +49,7 @@ class NewsCacheTest(unittest.TestCase):
                 self.assertEqual(len(news.fetch_stock_news("ZZZ", max_items=4)), 4)
                 self.assertEqual(len(news.fetch_stock_news("ZZZ", max_items=3)), 3)
                 self.assertEqual(urlopen.call_count, 2)
-                cached = json.loads((Path(d) / "cache.json").read_text())
+                cached = json.loads((Path(d) / "cache.json").read_text(encoding="utf-8"))
                 self.assertEqual(cached["ZZZ"]["max_items"], 4)
 
 

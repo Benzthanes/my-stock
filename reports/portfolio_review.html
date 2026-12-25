@@ -173,9 +173,9 @@
             font-size: 2rem;
             font-weight: 800;
             font-family: 'Inter', sans-serif;
-            background: var(--emerald-glow);
-            border: 3px solid var(--emerald);
-            box-shadow: 0 0 20px var(--emerald-glow);
+            background: var(--amber-glow);
+            border: 3px solid var(--amber);
+            box-shadow: 0 0 20px var(--amber-glow);
         }
 
         /* Layman Hero Card */
@@ -712,7 +712,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
   font-size: 0.78rem;
 }
 </style>
-<nav class="rnav" aria-label="รายงาน"><div class="rnav-top-row"><div class="rnav-links"><a href="portfolio_master.html" class="rnav-link" data-icon="👑">ภาพรวม</a><a href="portfolio_review.html" class="rnav-link active" aria-current="page" data-icon="🩺">สุขภาพพอร์ต</a><a href="portfolio_recovery.html" class="rnav-link" data-icon="🧗">แก้ดอย</a><a href="trades_ledger.html" class="rnav-link" data-icon="📜">รายการซื้อขายทั้งหมด</a><a href="stock_chart.html" class="rnav-link" data-icon="📈">กราฟ</a><a href="watchlist.html" class="rnav-link" data-icon="📋">หุ้นที่สนใจ</a></div></div><div class="rnav-live-bar"><div class="rnav-live-left"><button id="rnav-btn-refresh" class="rnav-refresh-btn" onclick="triggerGlobalRefresh()" title="กดเพื่อดึงราคาตลาดสดทันที"><span id="rnav-refresh-icon" style="display:inline-block; transition:transform 0.6s ease;">🔄</span> <span id="rnav-refresh-text">รีเฟรชราคา</span> <span class="rnav-live-badge">Live</span></button><div class="rnav-int-group" title="อัปเดตราคาหุ้นอัตโนมัติ (5วิ - 60วิ)"><span class="rnav-int-label">⏱️<span class="rnav-int-word"> อัปเดตสด:</span></span><button id="rnav-live-0" class="rnav-int-btn active" onclick="setGlobalLiveInterval(0)">ปิด</button><button id="rnav-live-5" class="rnav-int-btn" onclick="setGlobalLiveInterval(5)">5s</button><button id="rnav-live-15" class="rnav-int-btn" onclick="setGlobalLiveInterval(15)">15s</button><button id="rnav-live-30" class="rnav-int-btn" onclick="setGlobalLiveInterval(30)">30s</button><button id="rnav-live-60" class="rnav-int-btn" onclick="setGlobalLiveInterval(60)">60s</button></div></div><div class="rnav-live-right"><span id="rnav-live-status" class="rnav-status">⚪ อัปเดตด้วยตนเอง</span><span class="rnav-time">อัปเดต: 2026-12-25 06:27</span></div></div></nav>
+<nav class="rnav" aria-label="รายงาน"><div class="rnav-top-row"><div class="rnav-links"><a href="portfolio_master.html" class="rnav-link" data-icon="👑">ภาพรวม</a><a href="portfolio_review.html" class="rnav-link active" aria-current="page" data-icon="🩺">สุขภาพพอร์ต</a><a href="portfolio_recovery.html" class="rnav-link" data-icon="🧗">แก้ดอย</a><a href="trades_ledger.html" class="rnav-link" data-icon="📜">รายการซื้อขายทั้งหมด</a><a href="stock_chart.html" class="rnav-link" data-icon="📈">กราฟ</a><a href="watchlist.html" class="rnav-link" data-icon="📋">หุ้นที่สนใจ</a></div></div><div class="rnav-live-bar"><div class="rnav-live-left"><button id="rnav-btn-refresh" class="rnav-refresh-btn" onclick="triggerGlobalRefresh()" title="กดเพื่อดึงราคาตลาดสดทันที"><span id="rnav-refresh-icon" style="display:inline-block; transition:transform 0.6s ease;">🔄</span> <span id="rnav-refresh-text">รีเฟรชราคา</span> <span class="rnav-live-badge">Live</span></button><div class="rnav-int-group" title="อัปเดตราคาหุ้นอัตโนมัติ (5วิ - 60วิ)"><span class="rnav-int-label">⏱️<span class="rnav-int-word"> อัปเดตสด:</span></span><button id="rnav-live-0" class="rnav-int-btn active" onclick="setGlobalLiveInterval(0)">ปิด</button><button id="rnav-live-5" class="rnav-int-btn" onclick="setGlobalLiveInterval(5)">5s</button><button id="rnav-live-15" class="rnav-int-btn" onclick="setGlobalLiveInterval(15)">15s</button><button id="rnav-live-30" class="rnav-int-btn" onclick="setGlobalLiveInterval(30)">30s</button><button id="rnav-live-60" class="rnav-int-btn" onclick="setGlobalLiveInterval(60)">60s</button></div></div><div class="rnav-live-right"><span id="rnav-live-status" class="rnav-status">⚪ อัปเดตด้วยตนเอง</span><span class="rnav-time">อัปเดต: 2026-12-25 13:09</span></div></div></nav>
 <button id="scroll-to-top" class="scroll-to-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="เลื่อนขึ้นบนสุด" title="เลื่อนขึ้นบนสุด"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
 <script>
 (function() {
@@ -1006,7 +1006,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
             <div class="header-meta">
                 <span class="meta-pill">🏦 <strong>Broker:</strong> Dime! (KKP Securities)</span>
-                <span class="meta-pill">💱 <strong>FX Rate:</strong> 33.88 THB/USD</span>
+                <span class="meta-pill">💱 <strong>FX Rate:</strong> 33.99 THB/USD</span>
             </div>
         </header>
 
@@ -1015,44 +1015,44 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <div class="card kpi-card">
                 <div class="kpi-label">🏥 เกรดสุขภาพพอร์ต</div>
                 <div class="grade-box">
-                    <div class="grade-badge">ดี</div>
+                    <div class="grade-badge">พอใช้</div>
                     <div>
-                        <div class="fw-bold" style="font-size: 1.1rem;">71/100 คะแนน</div>
-                        <div class="kpi-subtext">⚠️ ระวังการกระจุกตัวสูง (LLY 83.9%)</div>
+                        <div class="fw-bold" style="font-size: 1.1rem;">61/100 คะแนน</div>
+                        <div class="kpi-subtext">⚠️ ระวังการกระจุกตัวสูง (LLY 85.2%)</div>
                     </div>
                 </div>
             </div>
 
             <div class="card kpi-card">
                 <div class="kpi-label">💰 มูลค่าพอร์ตปัจจุบัน</div>
-                <div class="kpi-value">$44,472.65</div>
-                <div class="kpi-subtext">≈ ฿1,506,733.49 THB (ต้นทุน $36,498.51)</div>
+                <div class="kpi-value">$43,780.50</div>
+                <div class="kpi-subtext">≈ ฿1,488,099.35 THB (ต้นทุน $35,907.67)</div>
                 
             </div>
 
             <div class="card kpi-card">
                 <div class="kpi-label">📈 กำไร/ขาดทุนสุทธิ (Unrealized)</div>
-                <div class="kpi-value" style="color: var(--emerald);">+$7,974.14 (+21.85%)</div>
-                <div class="kpi-subtext">≈ +฿279,535.07 THB</div>
+                <div class="kpi-value" style="color: var(--emerald);">+$7,872.83 (+21.93%)</div>
+                <div class="kpi-subtext">≈ +฿280,764.97 THB</div>
             </div>
 
             <div class="card kpi-card">
                 <div class="kpi-label">⚡ กำไร/ขาดทุนวันนี้ (1D Change)</div>
-                <div class="kpi-value" style="color: var(--emerald);">+$609.75 (+1.39%)</div>
-                <div class="kpi-subtext">≈ +฿20,658.44 THB</div>
+                <div class="kpi-value" style="color: var(--emerald);">+$618.91 (+1.43%)</div>
+                <div class="kpi-subtext">≈ +฿21,036.90 THB</div>
             </div>
 
             <div class="card kpi-card">
                 <div class="kpi-label">🎯 การกระจายความเสี่ยง</div>
                 <div class="kpi-value" style="font-size: 1.35rem;">กระจุกตัวสูงมาก</div>
-                <div class="kpi-subtext">หุ้นใหญ่สุด (LLY) 83.9% ของพอร์ต (HHI 7120)</div>
+                <div class="kpi-subtext">หุ้นใหญ่สุด (LLY) 85.2% ของพอร์ต (HHI 7347)</div>
             </div>
         </div>
 
         <!-- Layman Summary Hero -->
         <div class="card layman-hero-card">
             <h3 style="font-size: 1.15rem; margin-bottom: 8px;">👶 1. สรุปสถานะพอร์ตภาษาคน สำหรับมือใหม่</h3>
-            <p style="color: var(--text-secondary); margin-bottom: 12px;">พอร์ตมีหุ้น LLY กระจุกตัวสูงถึง 83.9% ของพอร์ต จึงมีความเสี่ยงสูงจากความผันผวนเฉพาะตัวของหุ้น แม้คะแนนพื้นฐานโดยรวมจะดี ควรหาจังหวะกระจายการลงทุนเพื่อลดความเสี่ยง.</p>
+            <p style="color: var(--text-secondary); margin-bottom: 12px;">พอร์ตมีหุ้น LLY กระจุกตัวสูงถึง 85.2% ของพอร์ต จึงมีความเสี่ยงสูงจากความผันผวนเฉพาะตัวของหุ้น แม้คะแนนพื้นฐานโดยรวมจะดี ควรหาจังหวะกระจายการลงทุนเพื่อลดความเสี่ยง.</p>
             <div class="grid-2-cols" style="margin-bottom: 12px; gap: 12px;">
                 <div style="background: rgba(255,255,255,0.03); padding: 12px; border-radius: var(--radius-sm);">
                     ⭐ <strong>หุ้นกำไรสูงสุดในพอร์ต:</strong> [LLY] Eli Lilly and Company (+32.2%)
@@ -1086,10 +1086,10 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="font-weight: 600;">Health Technology</td>
             <td style="width: 45%;">
                 <div class="progress-wrap">
-                    <div class="progress-bar" style="width: 83.91500051909284%; background: var(--rose);"></div>
+                    <div class="progress-bar" style="width: 85.24165590409079%; background: var(--rose);"></div>
                 </div>
             </td>
-            <td style="text-align: right; font-weight: 700;">83.9%</td>
+            <td style="text-align: right; font-weight: 700;">85.2%</td>
             <td><span class="badge badge-warn">⚠️ สัดส่วนสูงมาก</span></td>
         </tr>
         
@@ -1097,10 +1097,10 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="font-weight: 600;">Technology Services</td>
             <td style="width: 45%;">
                 <div class="progress-wrap">
-                    <div class="progress-bar" style="width: 7.36986829699986%; background: var(--blue);"></div>
+                    <div class="progress-bar" style="width: 7.486382333852139%; background: var(--blue);"></div>
                 </div>
             </td>
-            <td style="text-align: right; font-weight: 700;">7.4%</td>
+            <td style="text-align: right; font-weight: 700;">7.5%</td>
             <td><span class="badge badge-neutral">⚪ กระจายตัวดี</span></td>
         </tr>
         
@@ -1108,10 +1108,10 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="font-weight: 600;">Electronic Technology</td>
             <td style="width: 45%;">
                 <div class="progress-wrap">
-                    <div class="progress-bar" style="width: 5.412266676118947%; background: var(--blue);"></div>
+                    <div class="progress-bar" style="width: 4.305436229738334%; background: var(--blue);"></div>
                 </div>
             </td>
-            <td style="text-align: right; font-weight: 700;">5.4%</td>
+            <td style="text-align: right; font-weight: 700;">4.3%</td>
             <td><span class="badge badge-neutral">⚪ กระจายตัวดี</span></td>
         </tr>
         
@@ -1119,21 +1119,10 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="font-weight: 600;">Finance</td>
             <td style="width: 45%;">
                 <div class="progress-wrap">
-                    <div class="progress-bar" style="width: 2.9203561210086884%; background: var(--blue);"></div>
+                    <div class="progress-bar" style="width: 2.966525532318724%; background: var(--blue);"></div>
                 </div>
             </td>
-            <td style="text-align: right; font-weight: 700;">2.9%</td>
-            <td><span class="badge badge-neutral">⚪ กระจายตัวดี</span></td>
-        </tr>
-        
-        <tr>
-            <td style="font-weight: 600;">Miscellaneous</td>
-            <td style="width: 45%;">
-                <div class="progress-wrap">
-                    <div class="progress-bar" style="width: 2.0%; background: var(--blue);"></div>
-                </div>
-            </td>
-            <td style="text-align: right; font-weight: 700;">0.4%</td>
+            <td style="text-align: right; font-weight: 700;">3.0%</td>
             <td><span class="badge badge-neutral">⚪ กระจายตัวดี</span></td>
         </tr>
         
@@ -1172,7 +1161,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">บริษัทยาชีวเวชภัณฑ์ระดับโลก ผู้นำยารักษาเบาหวานและยาลดความอ้วน (Mounjaro/Zepbound)</div>
             </td>
             <td style="white-space: nowrap;">⭐⭐⭐⭐<br><span class='badge badge-emerald' title="Rev Growth +46% 🚀 • Net Income +50% 🚀 • Elite ROE (86%) 🏆 • Attractive PEG 0.86 💎 • Moderate Debt (D/E 1.23) • FCF Cash Cow 💵 • ยืดเหนือ EMA200 (+13.1%) รอย่อ" style='cursor:help;'>เกรด A · 78/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">83.9%</td>
+            <td style="text-align: right; font-weight: 700; white-space: nowrap;">85.2%</td>
             <td style="text-align: right; white-space: nowrap;">$1,021.11</td>
             <td style="text-align: right; font-weight: 600; white-space: nowrap;">$1,349.81</td>
             <td style="text-align: right; white-space: nowrap;">
@@ -1181,7 +1170,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </td>
             <td style="text-align: right; white-space: nowrap;">
                 <div>$37,319.23</div>
-                <div class="text-muted small">≈ ฿1,264,375</div>
+                <div class="text-muted small">≈ ฿1,268,481</div>
             </td>
             <td style="text-align: right; white-space: nowrap;" class="text-emerald">
                 <div class="fw-bold">+32.19%</div>
@@ -1192,7 +1181,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="small text-muted">+16.6%</div>
             </td>
             <td style="text-align: center; white-space: nowrap;">48.1</td>
-            <td><span class="badge badge-rose">🚨 Extreme Concentration (83.9%)</span> </td>
+            <td><span class="badge badge-rose">🚨 Extreme Concentration (85.2%)</span> </td>
         </tr>
         
         <tr>
@@ -1204,7 +1193,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ผู้นำเสิร์ชเอนจิน Google, แพลตฟอร์ม YouTube, Android และคลาวด์ Google Cloud</div>
             </td>
             <td style="white-space: nowrap;">⭐⭐⭐⭐<br><span class='badge badge-emerald' title="Rev Growth +22% 🚀 • Net Income +90% 🚀 • Elite ROE (44%) 🏆 • Attractive PEG 0.17 💎 • Safe Debt (D/E 0.22) 🛡️ • FCF Cash Cow 💵 • ต่ำกว่า EMA200 (-7.0%)" style='cursor:help;'>เกรด A · 73/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">7.4%</td>
+            <td style="text-align: right; font-weight: 700; white-space: nowrap;">7.5%</td>
             <td style="text-align: right; white-space: nowrap;">$341.72</td>
             <td style="text-align: right; font-weight: 600; white-space: nowrap;">$292.91</td>
             <td style="text-align: right; white-space: nowrap;">
@@ -1213,7 +1202,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </td>
             <td style="text-align: right; white-space: nowrap;">
                 <div>$3,277.58</div>
-                <div class="text-muted small">≈ ฿111,044</div>
+                <div class="text-muted small">≈ ฿111,405</div>
             </td>
             <td style="text-align: right; white-space: nowrap;" class="text-rose">
                 <div class="fw-bold">-14.28%</div>
@@ -1236,7 +1225,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ผู้ให้บริการโครงสร้างพื้นฐานเครือข่ายโทรคมนาคม อุปกรณ์ส่งสัญญาณ 5G และไฟเบอร์</div>
             </td>
             <td style="white-space: nowrap;">⭐<br><span class='badge badge-rose' title="Slow Rev Growth +9.7% • ⚠️ Net Income Shrinking (-6.7%) • Low ROE (4.0%) • Safe Debt (D/E 0.16) 🛡️ • FCF Cash Cow 💵 • ⚠️ หลุด EMA200 เกิน 10% (-10.0%) เสี่ยง Drawdown ลึก" style='cursor:help;'>เกรด F · 29/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">3.9%</td>
+            <td style="text-align: right; font-weight: 700; white-space: nowrap;">4.0%</td>
             <td style="text-align: right; white-space: nowrap;">$10.62</td>
             <td style="text-align: right; font-weight: 600; white-space: nowrap;">$8.28</td>
             <td style="text-align: right; white-space: nowrap;">
@@ -1245,7 +1234,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </td>
             <td style="text-align: right; white-space: nowrap;">
                 <div>$1,729.42</div>
-                <div class="text-muted small">≈ ฿58,593</div>
+                <div class="text-muted small">≈ ฿58,783</div>
             </td>
             <td style="text-align: right; white-space: nowrap;" class="text-rose">
                 <div class="fw-bold">-22.04%</div>
@@ -1268,7 +1257,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">หนึ่งในธนาคารพาณิชย์และสถาบันสินเชื่อที่ใหญ่ที่สุดในสหรัฐอเมริกา</div>
             </td>
             <td style="white-space: nowrap;">⭐<br><span class='badge badge-rose' title="⚠️ Neg Rev Trap (-0.6%) • Slow Net Income +8.7% • Low ROE (10.7%) • Attractive PEG 0.78 💎 • FCF Cash Cow 💵 • ⚠️ หลุด EMA200 เกิน 10% (-10.2%) เสี่ยง Drawdown ลึก" style='cursor:help;'>เกรด F · 30/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">2.9%</td>
+            <td style="text-align: right; font-weight: 700; white-space: nowrap;">3.0%</td>
             <td style="text-align: right; white-space: nowrap;">$54.31</td>
             <td style="text-align: right; font-weight: 600; white-space: nowrap;">$47.45</td>
             <td style="text-align: right; white-space: nowrap;">
@@ -1277,7 +1266,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </td>
             <td style="text-align: right; white-space: nowrap;">
                 <div>$1,298.76</div>
-                <div class="text-muted small">≈ ฿44,002</div>
+                <div class="text-muted small">≈ ฿44,145</div>
             </td>
             <td style="text-align: right; white-space: nowrap;" class="text-rose">
                 <div class="fw-bold">-12.63%</div>
@@ -1293,134 +1282,6 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
         
         <tr>
             <td style="white-space: nowrap;">
-                <span class="ticker-pill clickable-ticker" onclick="openChartModal(&quot;MU&quot;, &quot;NASDAQ&quot;, &quot;Micron Technology, Inc.&quot;, &quot;Electronic Technology&quot;, 600.9746, 760.19, 642.87, 776.24, 675.44, 776.24, 1343.92)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">MU 📈</span>
-            </td>
-            <td>
-                <div class="fw-bold">Micron Technology, Inc.</div>
-                <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ผู้ผลิตชิปหน่วยความจำ DRAM และแฟลชเมมโมรี NAND ระดับโลก</div>
-            </td>
-            <td style="white-space: nowrap;">⭐⭐⭐⭐⭐<br><span class='badge badge-emerald' title="Rev Growth +333% 🚀 • Net Income +966% 🚀 • Elite ROE (104%) 🏆 • Attractive PEG 0.01 💎 • Safe Debt (D/E 0.03) 🛡️ • FCF Cash Cow 💵 • Value Zone เหนือ EMA200 (+0.1%) 💎" style='cursor:help;'>เกรด A+ · 100/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">0.4%</td>
-            <td style="text-align: right; white-space: nowrap;">$600.97</td>
-            <td style="text-align: right; font-weight: 600; white-space: nowrap;">$760.19</td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-emerald small fw-bold">รับ $642.87</div>
-                <div class="text-amber small">ต้าน $776.24</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div>$186.84</div>
-                <div class="text-muted small">≈ ฿6,330</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;" class="text-emerald">
-                <div class="fw-bold">+26.49%</div>
-                <div class="small">(+$39.13)</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-rose" style="font-weight: 600;">-1.41%</div>
-                <div class="small text-muted">-6.2% <span title="Value Zone">💎</span></div>
-            </td>
-            <td style="text-align: center; white-space: nowrap;">49.9</td>
-            <td><span class="badge badge-emerald">💎 Value Zone</span> </td>
-        </tr>
-        
-        <tr>
-            <td style="white-space: nowrap;">
-                <span class="ticker-pill clickable-ticker" onclick="openChartModal(&quot;SKHY&quot;, &quot;NASDAQ&quot;, &quot;SK hynix Inc. Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 105.1649, 124.43, 117.71, 132.39, 111.62, 132.39, 249.82)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">SKHY 📈</span>
-            </td>
-            <td>
-                <div class="fw-bold">SK hynix Inc. Sponsored ADR</div>
-                <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ธุรกิจ Semiconductors (กลุ่ม Electronic Technology)</div>
-            </td>
-            <td style="white-space: nowrap;">⭐⭐⭐<br><span class='badge badge-amber' title="Rev Growth +209% 🚀 • Net Income +405% 🚀 • Elite ROE (86%) 🏆 • Attractive PEG 0.02 💎 • Safe Debt (D/E 0.06) 🛡️ • FCF Cash Cow 💵" style='cursor:help;'>เกรด B · 100/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">0.4%</td>
-            <td style="text-align: right; white-space: nowrap;">$105.16</td>
-            <td style="text-align: right; font-weight: 600; white-space: nowrap;">$124.43</td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-emerald small fw-bold">รับ $117.71</div>
-                <div class="text-amber small">ต้าน $132.39</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div>$174.77</div>
-                <div class="text-muted small">≈ ฿5,921</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;" class="text-emerald">
-                <div class="fw-bold">+18.32%</div>
-                <div class="small">(+$27.06)</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-rose" style="font-weight: 600;">-2.40%</div>
-                <div class="small text-muted">-</div>
-            </td>
-            <td style="text-align: center; white-space: nowrap;">46.8</td>
-            <td><span class="badge badge-neutral">Normal</span></td>
-        </tr>
-        
-        <tr>
-            <td style="white-space: nowrap;">
-                <span class="ticker-pill clickable-ticker" onclick="openChartModal(&quot;SOXQ&quot;, &quot;NASDAQ&quot;, &quot;Invesco PHLX Semiconductor ETF&quot;, &quot;Miscellaneous&quot;, 66.6082, 76.71, 67.44, 78.57, 70.86, 78.57, null)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">SOXQ 📈</span>
-            </td>
-            <td>
-                <div class="fw-bold">Invesco PHLX Semiconductor ETF</div>
-                <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ธุรกิจ Investment Trusts/Mutual Funds (กลุ่ม Miscellaneous)</div>
-            </td>
-            <td style="white-space: nowrap;">⭐⭐⭐⭐<br><span class='badge badge-neutral' title="Index ETF (ไม่ประเมินงบรายบริษัท) • ต่ำกว่า EMA200 (-6.2%)" style='cursor:help;'>เกรด ETF</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">0.4%</td>
-            <td style="text-align: right; white-space: nowrap;">$66.61</td>
-            <td style="text-align: right; font-weight: 600; white-space: nowrap;">$76.71</td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-emerald small fw-bold">รับ $67.44</div>
-                <div class="text-amber small">ต้าน $78.57</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div>$170.11</div>
-                <div class="text-muted small">≈ ฿5,763</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;" class="text-emerald">
-                <div class="fw-bold">+15.17%</div>
-                <div class="small">(+$22.40)</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-rose" style="font-weight: 600;">-0.81%</div>
-                <div class="small text-muted">-12.0%</div>
-            </td>
-            <td style="text-align: center; white-space: nowrap;">50.8</td>
-            <td><span class="badge badge-neutral">Normal</span></td>
-        </tr>
-        
-        <tr>
-            <td style="white-space: nowrap;">
-                <span class="ticker-pill clickable-ticker" onclick="openChartModal(&quot;TSM&quot;, &quot;NYSE&quot;, &quot;Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 320.5188, 348.11, 314.53, 376.01, 325.04, 376.01, 556.44)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">TSM 📈</span>
-            </td>
-            <td>
-                <div class="fw-bold">Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR</div>
-                <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ผู้ผลิตและรับจ้างผลิตเซมิคอนดักเตอร์ (Foundry) รายใหญ่ที่สุดในโลก ผูกขาดเทคโนโลยีชิปขั้นสูง 3nm และ 2nm</div>
-            </td>
-            <td style="white-space: nowrap;">⭐⭐⭐⭐<br><span class='badge badge-emerald' title="Rev Growth +35% 🚀 • Net Income +59% 🚀 • Elite ROE (42%) 🏆 • Attractive PEG 0.38 💎 • Safe Debt (D/E 0.15) 🛡️ • FCF Cash Cow 💵 • ต่ำกว่า EMA200 (-9.3%)" style='cursor:help;'>เกรด A · 73/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">0.4%</td>
-            <td style="text-align: right; white-space: nowrap;">$320.52</td>
-            <td style="text-align: right; font-weight: 600; white-space: nowrap;">$348.11</td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-emerald small fw-bold">รับ $314.53</div>
-                <div class="text-amber small">ต้าน $376.01</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div>$160.43</div>
-                <div class="text-muted small">≈ ฿5,435</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;" class="text-emerald">
-                <div class="fw-bold">+8.61%</div>
-                <div class="small">(+$12.72)</div>
-            </td>
-            <td style="text-align: right; white-space: nowrap;">
-                <div class="text-rose" style="font-weight: 600;">-0.50%</div>
-                <div class="small text-muted">-13.4%</div>
-            </td>
-            <td style="text-align: center; white-space: nowrap;">47.2</td>
-            <td><span class="badge badge-neutral">Normal</span></td>
-        </tr>
-        
-        <tr>
-            <td style="white-space: nowrap;">
                 <span class="ticker-pill clickable-ticker" onclick="openChartModal(&quot;ASML&quot;, &quot;NASDAQ&quot;, &quot;ASML Holding NV Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 1276.9938, 1344.54, 1245.29, 1438.66, 1259.33, 1438.66, 2318.94)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">ASML 📈</span>
             </td>
             <td>
@@ -1428,7 +1289,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="text-muted small" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 180px; line-height: 1.3;">ผู้ผลิตเครื่องพิมพ์โฟโตลิโทกราฟี EUV ผูกขาดเทคโนโลยีผลิตชิปขั้นสูงของโลก</div>
             </td>
             <td style="white-space: nowrap;">⭐⭐⭐<br><span class='badge badge-amber' title="Rev Growth +29% 🚀 • Net Income +50% 🚀 • Elite ROE (66%) 🏆 • Attractive PEG 0.65 💎 • Safe Debt (D/E 0.09) 🛡️ • FCF Cash Cow 💵 • ⚠️ หลุด EMA200 เกิน 10% (-10.5%) เสี่ยง Drawdown ลึก" style='cursor:help;'>เกรด B · 60/100</span></td>
-            <td style="text-align: right; font-weight: 700; white-space: nowrap;">0.3%</td>
+            <td style="text-align: right; font-weight: 700; white-space: nowrap;">0.4%</td>
             <td style="text-align: right; white-space: nowrap;">$1,276.99</td>
             <td style="text-align: right; font-weight: 600; white-space: nowrap;">$1,344.54</td>
             <td style="text-align: right; white-space: nowrap;">
@@ -1437,7 +1298,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </td>
             <td style="text-align: right; white-space: nowrap;">
                 <div>$155.52</div>
-                <div class="text-muted small">≈ ฿5,269</div>
+                <div class="text-muted small">≈ ฿5,286</div>
             </td>
             <td style="text-align: right; white-space: nowrap;" class="text-emerald">
                 <div class="fw-bold">+5.29%</div>
@@ -1496,7 +1357,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$1,572.44</strong> <span class='text-emerald small'>(+16.5%)</span></td>
             <td style="text-align: center;">$960 - $1,795</td>
             <td><span class='badge badge-emerald'>Buy 24</span> <span class='badge badge-amber'>Hold 4</span> <span class='badge badge-rose'>Sell 1</span></td>
-            <td><span class='text-muted'>10 Feb 2027 (งบออกใน 48 วัน)</span></td>
+            <td><span class='text-muted'>10 Feb 2027 (งบออกใน 47 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1516,7 +1377,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$385.66</strong> <span class='text-emerald small'>(+31.7%)</span></td>
             <td style="text-align: center;">$300 - $500</td>
             <td><span class='badge badge-emerald'>Buy 58</span> <span class='badge badge-amber'>Hold 10</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>02 Feb 2027 (งบออกใน 40 วัน)</span></td>
+            <td><span class='text-muted'>02 Feb 2027 (งบออกใน 39 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1536,7 +1397,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$12.23</strong> <span class='text-emerald small'>(+47.8%)</span></td>
             <td style="text-align: center;">$7 - $20</td>
             <td><span class='badge badge-emerald'>Buy 21</span> <span class='badge badge-amber'>Hold 5</span> <span class='badge badge-rose'>Sell 2</span></td>
-            <td><span class='text-muted'>28 Jan 2027 (งบออกใน 35 วัน)</span></td>
+            <td><span class='text-muted'>28 Jan 2027 (งบออกใน 34 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1556,87 +1417,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$60.89</strong> <span class='text-emerald small'>(+28.3%)</span></td>
             <td style="text-align: center;">$54 - $71</td>
             <td><span class='badge badge-emerald'>Buy 18</span> <span class='badge badge-amber'>Hold 8</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>15 Jan 2027 (งบออกใน 22 วัน)</span></td>
-        </tr>
-        
-        <tr>
-            <td><a href="https://www.tradingview.com/chart/?symbol=NASDAQ:MU" target="_blank" class="ticker-pill">MU</a></td>
-            <td><div class="fw-bold">Micron Technology, Inc.</div></td>
-            <td><span class='badge badge-emerald'>🟢 ยอดเยี่ยม</span> <span class='text-muted' style='font-size:0.72rem;'>100/100 · ข้อมูล 100%</span></td>
-            <td style="text-align: right; font-weight: 600;">+332.9%</td>
-            <td style="text-align: right; font-weight: 600;">+965.9%</td>
-            <td style="text-align: right; font-weight: 600;"><span class='text-emerald fw-bold'>+104.5% 🏆</span></td>
-            <td style="text-align: right; font-weight: 600;"><span class='text-emerald fw-bold'>0.03 🛡️</span></td>
-            <td style="text-align: right;">
-                <div class="fw-bold">0.01</div>
-                <div class="text-muted small">ถูกมาก (0.01 💎)</div>
-            </td>
-            <td style="text-align: right;">6.9x</td>
-            <td style="text-align: right; font-weight: 600;">$91.0B</td>
-            <td style="text-align: right;"><strong>$1,343.92</strong> <span class='text-emerald small'>(+76.8%)</span></td>
-            <td style="text-align: center;">$760 - $3,000</td>
-            <td><span class='badge badge-emerald'>Buy 44</span> <span class='badge badge-amber'>Hold 4</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>30 Mar 2027 (งบออกใน 96 วัน)</span></td>
-        </tr>
-        
-        <tr>
-            <td><a href="https://www.tradingview.com/chart/?symbol=NASDAQ:SKHY" target="_blank" class="ticker-pill">SKHY</a></td>
-            <td><div class="fw-bold">SK hynix Inc. Sponsored ADR</div></td>
-            <td><span class='badge badge-emerald'>🟢 ยอดเยี่ยม</span> <span class='text-muted' style='font-size:0.72rem;'>100/100 · ข้อมูล 100%</span></td>
-            <td style="text-align: right; font-weight: 600;">+209.3%</td>
-            <td style="text-align: right; font-weight: 600;">+405.3%</td>
-            <td style="text-align: right; font-weight: 600;"><span class='text-emerald fw-bold'>+85.8% 🏆</span></td>
-            <td style="text-align: right; font-weight: 600;"><span class='text-emerald fw-bold'>0.06 🛡️</span></td>
-            <td style="text-align: right;">
-                <div class="fw-bold">0.02</div>
-                <div class="text-muted small">ถูกมาก (0.02 💎)</div>
-            </td>
-            <td style="text-align: right;">6.9x</td>
-            <td style="text-align: right; font-weight: 600;">$83.0B</td>
-            <td style="text-align: right;"><strong>$249.82</strong> <span class='text-emerald small'>(+100.8%)</span></td>
-            <td style="text-align: center;">$175 - $400</td>
-            <td><span class='badge badge-emerald'>Buy 12</span> <span class='badge badge-amber'>Hold 1</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>28 Jan 2027 (งบออกใน 35 วัน)</span></td>
-        </tr>
-        
-        <tr>
-            <td><a href="https://www.tradingview.com/chart/?symbol=NASDAQ:SOXQ" target="_blank" class="ticker-pill">SOXQ</a></td>
-            <td><div class="fw-bold">Invesco PHLX Semiconductor ETF</div></td>
-            <td><span class='badge badge-neutral'>🏛️ กองทุนดัชนี</span></td>
-            <td style="text-align: right; font-weight: 600;">-</td>
-            <td style="text-align: right; font-weight: 600;">-</td>
-            <td style="text-align: right; font-weight: 600;">-</td>
-            <td style="text-align: right; font-weight: 600;">-</td>
-            <td style="text-align: right;">
-                <div class="fw-bold">-</div>
-                <div class="text-muted small">N/A (กองทุน ETF)</div>
-            </td>
-            <td style="text-align: right;">-</td>
-            <td style="text-align: right; font-weight: 600;">-</td>
-            <td style="text-align: right;">-</td>
-            <td style="text-align: center;">-</td>
-            <td>-</td>
-            <td><span class='text-muted'>-</span></td>
-        </tr>
-        
-        <tr>
-            <td><a href="https://www.tradingview.com/chart/?symbol=NYSE:TSM" target="_blank" class="ticker-pill">TSM</a></td>
-            <td><div class="fw-bold">Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR</div></td>
-            <td><span class='badge badge-emerald'>🟢 ยอดเยี่ยม</span> <span class='text-muted' style='font-size:0.72rem;'>100/100 · ข้อมูล 100%</span></td>
-            <td style="text-align: right; font-weight: 600;">+35.2%</td>
-            <td style="text-align: right; font-weight: 600;">+59.3%</td>
-            <td style="text-align: right; font-weight: 600;"><span class='text-emerald fw-bold'>+42.0% 🏆</span></td>
-            <td style="text-align: right; font-weight: 600;"><span class='text-emerald fw-bold'>0.15 🛡️</span></td>
-            <td style="text-align: right;">
-                <div class="fw-bold">0.38</div>
-                <div class="text-muted small">ถูกมาก (0.38 💎)</div>
-            </td>
-            <td style="text-align: right;">22.4x</td>
-            <td style="text-align: right; font-weight: 600;">$49.9B</td>
-            <td style="text-align: right;"><strong>$556.44</strong> <span class='text-emerald small'>(+59.8%)</span></td>
-            <td style="text-align: center;">$440 - $700</td>
-            <td><span class='badge badge-emerald'>Buy 16</span> <span class='badge badge-amber'>Hold 1</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>21 Jan 2027 (งบออกใน 28 วัน)</span></td>
+            <td><span class='text-muted'>15 Jan 2027 (งบออกใน 21 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1656,7 +1437,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$2,318.94</strong> <span class='text-emerald small'>(+72.5%)</span></td>
             <td style="text-align: center;">$1,950 - $2,859</td>
             <td><span class='badge badge-emerald'>Buy 32</span> <span class='badge badge-amber'>Hold 6</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>27 Jan 2027 (งบออกใน 34 วัน)</span></td>
+            <td><span class='text-muted'>27 Jan 2027 (งบออกใน 33 วัน)</span></td>
         </tr>
         
                 </tbody>
@@ -1670,58 +1451,6 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
         <div class="card buy-card" style="border-top: 4px solid var(--gold);">
             <div class="buy-header">
                 <span class="buy-rank" style="color: var(--gold);">🥇 อันดับ 1</span>
-                <span class="ticker-pill">MU</span>
-            </div>
-            <h4 style="margin: 8px 0 4px 0;">Micron Technology, Inc. ⭐⭐⭐⭐⭐</h4>
-            <p class="text-muted small" style="margin-bottom: 12px;">ผู้ผลิตชิปหน่วยความจำ DRAM และแฟลชเมมโมรี NAND ระดับโลก</p>
-            <div class="buy-reason-box">
-                💡 <strong>เหตุผลสำหรับมือใหม่:</strong> ราคาพักตัวลงมาในจุดรับที่มีแต้มต่อสูง (Value Zone 💎) ใกล้เส้น 200 วัน และสถาบันให้เป้าหมายเฉลี่ย $1,343.92.
-            </div>
-            <div class="grid-2-cols" style="margin-top: 14px; font-size: 0.9rem;">
-                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>0.4%</strong></div>
-                <div><span class="text-muted">ราคาตลาด:</span> <strong>$760.19</strong></div>
-            </div>
-            <div class="order-box">
-                <div class="order-row">
-                    <span>โซนตั้งซื้อ (Limit Order):</span>
-                    <strong class="text-emerald">$642.87 - $655.73</strong>
-                </div>
-                <div class="order-row">
-                    <span>จุดตัดขาดทุน (SL):</span>
-                    <strong class="text-rose">$675.44</strong>
-                </div>
-            </div>
-        </div>
-        
-        <div class="card buy-card" style="border-top: 4px solid var(--silver);">
-            <div class="buy-header">
-                <span class="buy-rank" style="color: var(--silver);">🥈 อันดับ 2</span>
-                <span class="ticker-pill">TSM</span>
-            </div>
-            <h4 style="margin: 8px 0 4px 0;">Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR ⭐⭐⭐⭐</h4>
-            <p class="text-muted small" style="margin-bottom: 12px;">ผู้ผลิตและรับจ้างผลิตเซมิคอนดักเตอร์ (Foundry) รายใหญ่ที่สุดในโลก ผูกขาดเทคโนโลยีชิปขั้นสูง 3nm และ 2nm</p>
-            <div class="buy-reason-box">
-                💡 <strong>เหตุผลสำหรับมือใหม่:</strong> หุ้นคุณภาพดี พื้นฐานแกร่ง ราคายังต่ำกว่าเส้น 200 วัน รอยืนกลับเหนือเส้นก่อนเพิ่มน้ำหนัก สถาบันให้เป้าหมายมี Upside +59.8%.
-            </div>
-            <div class="grid-2-cols" style="margin-top: 14px; font-size: 0.9rem;">
-                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>0.4%</strong></div>
-                <div><span class="text-muted">ราคาตลาด:</span> <strong>$348.11</strong></div>
-            </div>
-            <div class="order-box">
-                <div class="order-row">
-                    <span>โซนตั้งซื้อ (Limit Order):</span>
-                    <strong class="text-emerald">$314.53 - $320.82</strong>
-                </div>
-                <div class="order-row">
-                    <span>จุดตัดขาดทุน (SL):</span>
-                    <strong class="text-rose">$325.04</strong>
-                </div>
-            </div>
-        </div>
-        
-        <div class="card buy-card" style="border-top: 4px solid var(--bronze);">
-            <div class="buy-header">
-                <span class="buy-rank" style="color: var(--bronze);">🥉 อันดับ 3</span>
                 <span class="ticker-pill">GOOGL</span>
             </div>
             <h4 style="margin: 8px 0 4px 0;">Alphabet Inc. Class A ⭐⭐⭐⭐</h4>
@@ -1730,7 +1459,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 💡 <strong>เหตุผลสำหรับมือใหม่:</strong> หุ้นคุณภาพดี พื้นฐานแกร่ง ราคายังต่ำกว่าเส้น 200 วัน รอยืนกลับเหนือเส้นก่อนเพิ่มน้ำหนัก สถาบันให้เป้าหมายมี Upside +31.7%.
             </div>
             <div class="grid-2-cols" style="margin-top: 14px; font-size: 0.9rem;">
-                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>7.4%</strong></div>
+                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>7.5%</strong></div>
                 <div><span class="text-muted">ราคาตลาด:</span> <strong>$292.91</strong></div>
             </div>
             <div class="order-box">
@@ -1745,6 +1474,58 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             </div>
         </div>
         
+        <div class="card buy-card" style="border-top: 4px solid var(--silver);">
+            <div class="buy-header">
+                <span class="buy-rank" style="color: var(--silver);">🥈 อันดับ 2</span>
+                <span class="ticker-pill">ASML</span>
+            </div>
+            <h4 style="margin: 8px 0 4px 0;">ASML Holding NV Sponsored ADR ⭐⭐⭐</h4>
+            <p class="text-muted small" style="margin-bottom: 12px;">ผู้ผลิตเครื่องพิมพ์โฟโตลิโทกราฟี EUV ผูกขาดเทคโนโลยีผลิตชิปขั้นสูงของโลก</p>
+            <div class="buy-reason-box">
+                💡 <strong>เหตุผลสำหรับมือใหม่:</strong> หุ้นคุณภาพดี พื้นฐานแกร่ง ราคายังต่ำกว่าเส้น 200 วัน รอยืนกลับเหนือเส้นก่อนเพิ่มน้ำหนัก สถาบันให้เป้าหมายมี Upside +72.5%.
+            </div>
+            <div class="grid-2-cols" style="margin-top: 14px; font-size: 0.9rem;">
+                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>0.4%</strong></div>
+                <div><span class="text-muted">ราคาตลาด:</span> <strong>$1,344.54</strong></div>
+            </div>
+            <div class="order-box">
+                <div class="order-row">
+                    <span>โซนตั้งซื้อ (Limit Order):</span>
+                    <strong class="text-emerald">$1,245.29 - $1,270.20</strong>
+                </div>
+                <div class="order-row">
+                    <span>จุดตัดขาดทุน (SL):</span>
+                    <strong class="text-rose">$1,259.33</strong>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card buy-card" style="border-top: 4px solid var(--bronze);">
+            <div class="buy-header">
+                <span class="buy-rank" style="color: var(--bronze);">🥉 อันดับ 3</span>
+                <span class="ticker-pill">BAC</span>
+            </div>
+            <h4 style="margin: 8px 0 4px 0;">Bank of America Corp ⭐</h4>
+            <p class="text-muted small" style="margin-bottom: 12px;">หนึ่งในธนาคารพาณิชย์และสถาบันสินเชื่อที่ใหญ่ที่สุดในสหรัฐอเมริกา</p>
+            <div class="buy-reason-box">
+                💡 <strong>เหตุผลสำหรับมือใหม่:</strong> หุ้นคุณภาพดี พื้นฐานแกร่ง ราคายังต่ำกว่าเส้น 200 วัน รอยืนกลับเหนือเส้นก่อนเพิ่มน้ำหนัก สถาบันให้เป้าหมายมี Upside +28.3%.
+            </div>
+            <div class="grid-2-cols" style="margin-top: 14px; font-size: 0.9rem;">
+                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>3.0%</strong></div>
+                <div><span class="text-muted">ราคาตลาด:</span> <strong>$47.45</strong></div>
+            </div>
+            <div class="order-box">
+                <div class="order-row">
+                    <span>โซนตั้งซื้อ (Limit Order):</span>
+                    <strong class="text-emerald">$43.90 - $44.78</strong>
+                </div>
+                <div class="order-row">
+                    <span>จุดตัดขาดทุน (SL):</span>
+                    <strong class="text-rose">$45.94</strong>
+                </div>
+            </div>
+        </div>
+        
         </div>
 
         <!-- Forbidden Buys -->
@@ -1754,19 +1535,14 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             
         <div class="forbidden-item">
             <span class="badge badge-rose">❌ ห้ามซื้อ LLY</span>
-            <div><strong>Eli Lilly and Company:</strong> สัดส่วนในพอร์ตสูงเกินเกณฑ์ความปลอดภัยแล้ว (83.9%) ห้ามซื้อเพิ่มเพื่อป้องกันความเสี่ยงกระจุกตัว ให้ถือรันเทรนด์.</div>
-        </div>
-        
-        <div class="forbidden-item">
-            <span class="badge badge-rose">❌ ห้ามซื้อ SKHY</span>
-            <div><strong>SK hynix Inc. Sponsored ADR:</strong> ราคาปรับตัวลดลงรุนแรงในวันนี้ (Plunge Day) ยังไม่มีแท่งเทียนยืนยันการกลับตัว ห้ามตั้งรับมีดที่กำลังหล่น.</div>
+            <div><strong>Eli Lilly and Company:</strong> สัดส่วนในพอร์ตสูงเกินเกณฑ์ความปลอดภัยแล้ว (85.2%) ห้ามซื้อเพิ่มเพื่อป้องกันความเสี่ยงกระจุกตัว ให้ถือรันเทรนด์.</div>
         </div>
         
         </div>
         
 
         <!-- Catalysts & Forward Intelligence -->
-        <div class="section-header">🔭 6. บทวิเคราะห์เจาะลึกวิสัยทัศน์ & ตัวเร่งราคาในอนาคต (Forward Intelligence & Catalysts: 9 ตัว)</div>
+        <div class="section-header">🔭 6. บทวิเคราะห์เจาะลึกวิสัยทัศน์ & ตัวเร่งราคาในอนาคต (Forward Intelligence & Catalysts: 5 ตัว)</div>
         <div style="display: flex; flex-direction: column; gap: 24px;">
             
         <div class="card outlook-card" style="margin-bottom: 24px; border-left: 4px solid var(--emerald);">
@@ -1780,7 +1556,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 </div>
                 <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
                     <span class="badge badge-emerald" style="font-size: 0.95rem; padding: 5px 12px;">+32.19%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 83.9% (⭐⭐⭐)</span>
+                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 85.2% (⭐⭐⭐)</span>
                     <button onclick="openChartModal(&quot;LLY&quot;, &quot;NYSE&quot;, &quot;Eli Lilly and Company&quot;, &quot;Health Technology&quot;, 1021.1077, 1349.81, 1294.03, 1362.35, 1301.25, 1362.35, 1572.44)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
                 </div>
             </div>
@@ -1807,7 +1583,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (48 วัน)</span>
+                <span class="timeline-step-badge">ปฏิทินงบ (47 วัน)</span>
                 <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
@@ -1875,7 +1651,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 48 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
+                    วันงบถัดไปอยู่ห่างอีก 47 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
@@ -1894,7 +1670,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 </div>
                 <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
                     <span class="badge badge-rose" style="font-size: 0.95rem; padding: 5px 12px;">-14.28%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 7.4% (⭐⭐⭐)</span>
+                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 7.5% (⭐⭐⭐)</span>
                     <button onclick="openChartModal(&quot;GOOGL&quot;, &quot;NASDAQ&quot;, &quot;Alphabet Inc. Class A&quot;, &quot;Technology Services&quot;, 341.7162, 292.91, 261.62, 333.9, 279.4, 316.34, 385.66)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
                 </div>
             </div>
@@ -1921,7 +1697,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (40 วัน)</span>
+                <span class="timeline-step-badge">ปฏิทินงบ (39 วัน)</span>
                 <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
@@ -1970,11 +1746,11 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
                 <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
                     <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[Yahoo Finance]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2VWYUpnSUpUYWt2MjhBeGQwZkNrT1JEcktUYnpYdnJTbGtlRk5Rdy12bWZRekZlWnNfQmVnbGc3V1NTaDR3dHI1VUdDYkJ4RElxbDc2OHNzQklBdkxQMVBuUVB5ZGx6cHRLakZuWThxV0hGWmZtV2pveGtwcWNUMWxuTHN3WXVXbTc2QTg5MzB5U0Nna05aNlItUVphTTNpV1RB?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li></ul>
+                    <ul class="cat-list"><li><span class='text-muted'>ยังไม่มีข่าวด้านบวกโดดเด่นในสัปดาห์นี้.</span></li></ul>
                 </div>
                 <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
                     <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
+                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[Barron&#x27;s]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Why Alphabet Stock Is Rallying Off a 52-Week Low Today</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Why Alphabet Stock Is Rallying Off a 52-Week Low Today ↗</a> <span class='text-muted small'>(25 Dec 2026)</span></div></li></ul>
                 </div>
             </div>
 
@@ -1989,7 +1765,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 40 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
+                    วันงบถัดไปอยู่ห่างอีก 39 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
@@ -2008,7 +1784,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 </div>
                 <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
                     <span class="badge badge-rose" style="font-size: 0.95rem; padding: 5px 12px;">-22.04%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 3.9% (⭐⭐⭐)</span>
+                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 4.0% (⭐⭐⭐)</span>
                     <button onclick="openChartModal(&quot;NOK&quot;, &quot;NYSE&quot;, &quot;Nokia Oyj&quot;, &quot;Electronic Technology&quot;, 10.6208, 8.28, 7.32, 10.43, 7.79, 8.94, 12.23)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
                 </div>
             </div>
@@ -2035,7 +1811,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">รอบประกาศงบถัดไป (35 วัน)</span>
+                <span class="timeline-step-badge">รอบประกาศงบถัดไป (34 วัน)</span>
                 <div class="timeline-step-desc">ประกาศผลประกอบการไตรมาส 3: ตัวชี้ขาด Gross Margin และคำสั่งซื้อ Network Infrastructure</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะกลาง (1-3 เดือน)</span>
@@ -2103,7 +1879,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    กำไรสุทธิ YoY -6.7%. วันงบถัดไปอยู่ห่างอีก 35 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ให้ถือรอประเมินตัวเลขจริง หากกราฟยืนเหนือแนวรับเส้น 200 วัน ($10.43) ได้ จึงรอจังหวะ Rebound Exit ปิดความเสี่ยงที่จุดคุ้มทุน $10.62
+                    กำไรสุทธิ YoY -6.7%. วันงบถัดไปอยู่ห่างอีก 34 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ให้ถือรอประเมินตัวเลขจริง หากกราฟยืนเหนือแนวรับเส้น 200 วัน ($10.43) ได้ จึงรอจังหวะ Rebound Exit ปิดความเสี่ยงที่จุดคุ้มทุน $10.62
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> หากงบ Q3 ชะลอตัวลงเกินคาดและราคาหลุดจุดตัดขาดทุน (หลุดแนวรับโครงสร้างหลัก) ต้องพิจารณา Cut Loss เพื่อปกป้องเงินต้นส่วนใหญ่
@@ -2122,7 +1898,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 </div>
                 <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
                     <span class="badge badge-rose" style="font-size: 0.95rem; padding: 5px 12px;">-12.63%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 2.9% (⭐⭐⭐)</span>
+                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 3.0% (⭐⭐⭐)</span>
                     <button onclick="openChartModal(&quot;BAC&quot;, &quot;NYSE&quot;, &quot;Bank of America Corp&quot;, &quot;Finance&quot;, 54.3123, 47.45, 43.9, 48.71, 45.94, 48.71, 60.89)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
                 </div>
             </div>
@@ -2217,466 +1993,10 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 22 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. เนื่องจากราคาซื้อขายต่ำกว่าเป้าหมายต่ำสุดของสถาบัน จึงติดตามจังหวะดีดตัวทางเทคนิคหรือพิจารณาตามแผนแนวรับสำคัญ
+                    วันงบถัดไปอยู่ห่างอีก 21 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. เนื่องจากราคาซื้อขายต่ำกว่าเป้าหมายต่ำสุดของสถาบัน จึงติดตามจังหวะดีดตัวทางเทคนิคหรือพิจารณาตามแผนแนวรับสำคัญ
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> หากราคาปิดหลุดแนวรับ Stop-Loss และมีปัจจัยเสี่ยงเศรษฐกิจถดถอยรุนแรง (Hard Landing) จนหนี้เสียพุ่ง ให้ลดขนาดสถานะลงครึ่งหนึ่ง
-                </div>
-            </div>
-        </div>
-        
-        <div class="card outlook-card" style="margin-bottom: 24px; border-left: 4px solid var(--emerald);">
-            <!-- Header -->
-            <div class="outlook-card-header">
-                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                    <span class="ticker-pill clickable-ticker" style="font-size: 1.15rem; padding: 4px 12px;" onclick="openChartModal(&quot;MU&quot;, &quot;NASDAQ&quot;, &quot;Micron Technology, Inc.&quot;, &quot;Electronic Technology&quot;, 600.9746, 760.19, 642.87, 776.24, 675.44, 776.24, 1343.92)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">MU 📈</span>
-                    <strong style="font-size: 1.25rem;">Micron Technology, Inc.</strong>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem;">Electronic Technology • Semiconductors</span>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem; background: rgba(59, 130, 246, 0.1); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.25);">🟡 Market Leader</span>
-                </div>
-                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-                    <span class="badge badge-emerald" style="font-size: 0.95rem; padding: 5px 12px;">+26.49%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 0.4% (⭐⭐⭐)</span>
-                    <button onclick="openChartModal(&quot;MU&quot;, &quot;NASDAQ&quot;, &quot;Micron Technology, Inc.&quot;, &quot;Electronic Technology&quot;, 600.9746, 760.19, 642.87, 776.24, 675.44, 776.24, 1343.92)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
-                </div>
-            </div>
-
-            <!-- Thesis Banner -->
-            <div class="thesis-banner" style="background: rgba(255, 255, 255, 0.025); border: 1px solid var(--border-color); color: var(--text-secondary);">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; flex-wrap: wrap; gap: 4px;">
-                    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8;">🔭 วิสัยทัศน์และธีมการเติบโตหลักในอนาคต (Growth Thesis):</div>
-                    
-                </div>
-                <div style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.4;">การวิเคราะห์เจาะลึกศักยภาพการเติบโต MU ในกลุ่ม Electronic Technology (Semiconductors)</div>
-            </div>
-
-            <!-- 4 Future Growth Drivers -->
-            <div class="drivers-box">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #38bdf8; margin-bottom: 8px;">📈 4 เครื่องจักรขับเคลื่อนการเติบโตในอนาคต (Future Growth Drivers 1-12 เดือน):</div>
-                <ul class="drivers-list">
-                    <li>การขยายตัวของรายได้ระดับ +332.9% YoY และความสามารถในการทำกำไรสุทธิ +965.9% YoY</li><li>อัตราการประเมินมูลค่า P/E 6.9x และค่า PEG 0.01 เท่า สะท้อนระดับราคาต่อการเติบโต</li><li>ส่วนแบ่งการตลาดและความแข็งแกร่งของตราสินค้าในกลุ่มอุตสาหกรรม Semiconductors</li><li>การเพิ่มประสิทธิภาพการดำเนินงานและการบริหารจัดการต้นทุนเพื่อผลักดันกระแสเงินสดอิสระ</li>
-                </ul>
-            </div>
-
-            <!-- Catalyst Timeline -->
-            <div style="margin-bottom: 18px;">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
-                <div class="timeline-strip">
-                    <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (96 วัน)</span>
-                <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
-                <div class="timeline-step-desc">การปรับบทวิเคราะห์และประมาณการกำไรจากนักวิเคราะห์วอลล์สตรีท</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 6-12 เดือน</span>
-                <div class="timeline-step-desc">การเปิดตัวผลิตภัณฑ์ใหม่และการขยายตลาดสู่กลุ่มเป้าหมายใหม่</div>
-            </div>
-                </div>
-            </div>
-
-            <!-- Wall Street Consensus & Targets -->
-            <div class="wallstreet-box">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-                    <div class="fw-bold" style="font-size: 0.95rem; color: #10b981;">🎯 มุมมองราคาเป้าหมายสถาบันการเงินวอลล์สตรีท (Wall Street Consensus)</div>
-                    <div class="small"><span class='text-emerald fw-bold'>🟢 Buy: 44</span> &nbsp;|&nbsp; <span class='text-amber fw-bold'>🟡 Hold: 4</span> &nbsp;|&nbsp; <span class='text-rose fw-bold'>🔴 Sell: 0</span></div>
-                </div>
-                <div class="ws-targets-grid">
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ต้นทุนของคุณ</div>
-                        <div class="fw-bold text-main" style="font-size: 1.1rem;">$600.97</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ราคาปัจจุบัน</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$760.19</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าต่ำสุด (Low)</div>
-                        <div class="fw-bold text-amber" style="font-size: 1.1rem;">$760.00</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าเฉลี่ย (Average)</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$1,343.92 <span class="small"> (+76.8%)</span></div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าสูงสุด (High)</div>
-                        <div class="fw-bold text-blue" style="font-size: 1.1rem;">$3,000.00</div>
-                    </div>
-                </div>
-                <div class="small" style="color: #cbd5e1; background: rgba(0, 0, 0, 0.2); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--emerald); margin-top: 6px;">
-                    📌 <strong>ข้อสรุปของวอลล์สตรีท:</strong> โบรกเกอร์ 48 แห่ง (Buy 44 / Hold 4 / Sell 0) ราคาเป้าหมายเฉลี่ยสถาบันอยู่ที่ $1,343.92 (Upside +76.8%)
-                </div>
-            </div>
-
-            <!-- Live News & Catalysts Grid -->
-            <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
-                <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
-                    <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[The Globe and Mail]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Here&#x27;s What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMigAJBVV95cUxQR2FTT1BteVY5U2V5VFI4YV9hVG4wNzJhRkxfNEgzUzVXbW9sZGJ5U2dhb0E0SzJldWNHQlYtT3k5WG1PNk03dy11X2Z2Njk0ME5DRVJLdkVIT0lQUUZzdTNHM0d4bHZGSVliTVJ3TEZzX2MyenExLVNBNzlkYUpFX0Z4alVLVEpzMmNxLVFidVZ2OXZFRWNBdkZNMGhRYXdYN2U0Nm1zOEI2Tk92TEJjVGNZd2JoM1VvakJFWlo3UTVZVmJpdV9XajNzTWxNWjlFTUZ1QTRZTjdhUWRvNEVsTzVweGY1VDRnY01UQzM1MEktYVd5OWVvYXdfNFBLOFky?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Here&#x27;s What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027 ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li><li style='margin-bottom: 8px;'><strong class='source-tag'>[GuruFocus]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Micron Stock Rises After Completing $200 Million Wolfspeed Investment</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVliX0x4QU5JU3lIYXhod2RxRlA4bm1ZcVJhU3NRaEp2czhKNDQyeS16ZEtDVlQ5eVQ0VXpuSWFNcW1EaFhwdXN6dmdTY3RTZG5qYjI2U0pRc2VjQUZMenlIT2ZpZmZkT1k5T3V0VE8wZ1c4bXdYbk5Gb3c2d1YtcW5rVktHc3RhMWRZNF9paFg4S25rZ29makhFSk9kMWlScHBpWjU3TVVBeWs?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Micron Stock Rises After Completing $200 Million Wolfspeed Investment ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li><li style='margin-bottom: 8px;'><strong class='source-tag'>[TradingView]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Micron Stock Rises After Completing $200 Million Wolfspeed Investment</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMixwFBVV95cUxPRjlabmk1OERISkxfRTNXUU1iMzJ6UFREY3VZWVdUNmJfWlQzMGh4R3g0blB1T2JhZWhuaUJqN2V1bDlDdmVFSS1ybDExRHRRS3NqdFdPMGdFbElsbnlqRkZzVnczYUVlbEJqWnRjXzJTOUg4RWxWMVVPZy1ZazQ4SXFZS2tlc1RXOGF3RGlwT2VuZHNCbVNrT1BobzhlYzVkNEh4UllveWV5akNkT01lNGtMTGZrWUJ0aHIzRUpDMmRNdDR3X2J3?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Micron Stock Rises After Completing $200 Million Wolfspeed Investment ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li></ul>
-                </div>
-                <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
-                    <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
-                </div>
-            </div>
-
-            <!-- Tailored Strategic Roadmap & Invalidation Risk (Action Card) -->
-            <div class="roadmap-callout" style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 16px 18px; margin-top: 14px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
-                    <div style="font-size: 0.85rem; font-weight: 700; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px;">
-                        <span>🧭</span> แผนกลยุทธ์ฟันธงสำหรับ MU (Action Roadmap):
-                    </div>
-                    <button class="copy-cmd-btn" onclick="copyTradeCommand('python trades.py buy -t MU -s 1 -p 760.19 --pay usd', this)" title="คลิกเพื่อคัดลอกคำสั่ง CLI ไปรันในเทอร์มินัล">
-                        <span>📋</span> คัดลอกคำสั่ง <code class="cmd-code">python trades.py buy -t MU -s 1 -p 760.19 --pay usd</code>
-                    </button>
-                </div>
-                <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 96 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
-                </div>
-                <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
-                    🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
-                </div>
-            </div>
-        </div>
-        
-        <div class="card outlook-card" style="margin-bottom: 24px; border-left: 4px solid var(--emerald);">
-            <!-- Header -->
-            <div class="outlook-card-header">
-                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                    <span class="ticker-pill clickable-ticker" style="font-size: 1.15rem; padding: 4px 12px;" onclick="openChartModal(&quot;SKHY&quot;, &quot;NASDAQ&quot;, &quot;SK hynix Inc. Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 105.1649, 124.43, 117.71, 132.39, 111.62, 132.39, 249.82)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">SKHY 📈</span>
-                    <strong style="font-size: 1.25rem;">SK hynix Inc. Sponsored ADR</strong>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem;">Electronic Technology • Semiconductors</span>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem; background: rgba(59, 130, 246, 0.1); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.25);">🟡 Market Leader</span>
-                </div>
-                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-                    <span class="badge badge-emerald" style="font-size: 0.95rem; padding: 5px 12px;">+18.32%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 0.4% (⭐⭐⭐)</span>
-                    <button onclick="openChartModal(&quot;SKHY&quot;, &quot;NASDAQ&quot;, &quot;SK hynix Inc. Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 105.1649, 124.43, 117.71, 132.39, 111.62, 132.39, 249.82)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
-                </div>
-            </div>
-
-            <!-- Thesis Banner -->
-            <div class="thesis-banner" style="background: rgba(255, 255, 255, 0.025); border: 1px solid var(--border-color); color: var(--text-secondary);">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; flex-wrap: wrap; gap: 4px;">
-                    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8;">🔭 วิสัยทัศน์และธีมการเติบโตหลักในอนาคต (Growth Thesis):</div>
-                    
-                </div>
-                <div style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.4;">การวิเคราะห์เจาะลึกศักยภาพการเติบโต SKHY ในกลุ่ม Electronic Technology (Semiconductors)</div>
-            </div>
-
-            <!-- 4 Future Growth Drivers -->
-            <div class="drivers-box">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #38bdf8; margin-bottom: 8px;">📈 4 เครื่องจักรขับเคลื่อนการเติบโตในอนาคต (Future Growth Drivers 1-12 เดือน):</div>
-                <ul class="drivers-list">
-                    <li>การขยายตัวของรายได้ระดับ +209.3% YoY และความสามารถในการทำกำไรสุทธิ +405.3% YoY</li><li>อัตราการประเมินมูลค่า P/E 6.9x และค่า PEG 0.02 เท่า สะท้อนระดับราคาต่อการเติบโต</li><li>ส่วนแบ่งการตลาดและความแข็งแกร่งของตราสินค้าในกลุ่มอุตสาหกรรม Semiconductors</li><li>การเพิ่มประสิทธิภาพการดำเนินงานและการบริหารจัดการต้นทุนเพื่อผลักดันกระแสเงินสดอิสระ</li>
-                </ul>
-            </div>
-
-            <!-- Catalyst Timeline -->
-            <div style="margin-bottom: 18px;">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
-                <div class="timeline-strip">
-                    <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (35 วัน)</span>
-                <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
-                <div class="timeline-step-desc">การปรับบทวิเคราะห์และประมาณการกำไรจากนักวิเคราะห์วอลล์สตรีท</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 6-12 เดือน</span>
-                <div class="timeline-step-desc">การเปิดตัวผลิตภัณฑ์ใหม่และการขยายตลาดสู่กลุ่มเป้าหมายใหม่</div>
-            </div>
-                </div>
-            </div>
-
-            <!-- Wall Street Consensus & Targets -->
-            <div class="wallstreet-box">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-                    <div class="fw-bold" style="font-size: 0.95rem; color: #10b981;">🎯 มุมมองราคาเป้าหมายสถาบันการเงินวอลล์สตรีท (Wall Street Consensus)</div>
-                    <div class="small"><span class='text-emerald fw-bold'>🟢 Buy: 12</span> &nbsp;|&nbsp; <span class='text-amber fw-bold'>🟡 Hold: 1</span> &nbsp;|&nbsp; <span class='text-rose fw-bold'>🔴 Sell: 0</span></div>
-                </div>
-                <div class="ws-targets-grid">
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ต้นทุนของคุณ</div>
-                        <div class="fw-bold text-main" style="font-size: 1.1rem;">$105.16</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ราคาปัจจุบัน</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$124.43</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าต่ำสุด (Low)</div>
-                        <div class="fw-bold text-amber" style="font-size: 1.1rem;">$175.00</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าเฉลี่ย (Average)</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$249.82 <span class="small"> (+100.8%)</span></div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าสูงสุด (High)</div>
-                        <div class="fw-bold text-blue" style="font-size: 1.1rem;">$400.00</div>
-                    </div>
-                </div>
-                <div class="small" style="color: #cbd5e1; background: rgba(0, 0, 0, 0.2); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--emerald); margin-top: 6px;">
-                    📌 <strong>ข้อสรุปของวอลล์สตรีท:</strong> โบรกเกอร์ 13 แห่ง (Buy 12 / Hold 1 / Sell 0) ราคาเป้าหมายเฉลี่ยสถาบันอยู่ที่ $249.82 (Upside +100.8%)
-                </div>
-            </div>
-
-            <!-- Live News & Catalysts Grid -->
-            <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
-                <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
-                    <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[GuruFocus]</strong> <span style='font-weight: 600; color: #f1f5f9;'>SK hynix (SKHY): A Smart Investment or a Value Trap? An In-Depth Exploration</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMirwFBVV95cUxQSW0tN2tNUzA3M1R0cDFpZjlIdWFjcnNPeHRNZjlwYUFsaVVPZG5abHhiV1U0cHhCdmsxTlN6eko2YTFSWWxQc0xUY0lSd1QxREdIbUM5SV93NnA3OUlvei0yRnAtVkFsT21DTEZZYlNybHAyVWpMSnFOUlhaSUZTSWxCS3Y0M1ZCWS1GaGRyUVdkNHptNVpOdW1MWDJvZk9pLVF3RDhVOWFWX1pzV2RN?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>SK hynix (SKHY): A Smart Investment or a Value Trap? An In-Depth Exploration ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li><li style='margin-bottom: 8px;'><strong class='source-tag'>[TradingView]</strong> <span style='font-weight: 600; color: #f1f5f9;'>SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks&#x27; Profit</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDYwXy14M1o4TDViTmFqM1p6ekNndXQzY0t5ZkxZbE1paXkzeFlfVWtWRHlpYk9sdnZaajB0NDRoMHlDWUpxbmJGM2VRWG5CbzFqeG8xem1ieHBOWEJYU2dpaWFKUm9XeVlGZDctdjUydXNsSk1XdnltM0VPYVhlNXduVm9iaXJRd3luNF9rWV9hOWhzYVAtNlVrWEVQS1BuU3pMLTNwX2FOcVBuQWlLaFQtLVlrNHg2eGFXbWVxaTQ?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks&#x27; Profit ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li></ul>
-                </div>
-                <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
-                    <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
-                </div>
-            </div>
-
-            <!-- Tailored Strategic Roadmap & Invalidation Risk (Action Card) -->
-            <div class="roadmap-callout" style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 16px 18px; margin-top: 14px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
-                    <div style="font-size: 0.85rem; font-weight: 700; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px;">
-                        <span>🧭</span> แผนกลยุทธ์ฟันธงสำหรับ SKHY (Action Roadmap):
-                    </div>
-                    <button class="copy-cmd-btn" onclick="copyTradeCommand('python trades.py buy -t SKHY -s 1 -p 124.43 --pay usd', this)" title="คลิกเพื่อคัดลอกคำสั่ง CLI ไปรันในเทอร์มินัล">
-                        <span>📋</span> คัดลอกคำสั่ง <code class="cmd-code">python trades.py buy -t SKHY -s 1 -p 124.43 --pay usd</code>
-                    </button>
-                </div>
-                <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 35 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
-                </div>
-                <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
-                    🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
-                </div>
-            </div>
-        </div>
-        
-        <div class="card outlook-card" style="margin-bottom: 24px; border-left: 4px solid var(--emerald);">
-            <!-- Header -->
-            <div class="outlook-card-header">
-                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                    <span class="ticker-pill clickable-ticker" style="font-size: 1.15rem; padding: 4px 12px;" onclick="openChartModal(&quot;SOXQ&quot;, &quot;NASDAQ&quot;, &quot;Invesco PHLX Semiconductor ETF&quot;, &quot;Miscellaneous&quot;, 66.6082, 76.71, 67.44, 78.57, 70.86, 78.57, null)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">SOXQ 📈</span>
-                    <strong style="font-size: 1.25rem;">Invesco PHLX Semiconductor ETF</strong>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem;">Miscellaneous • Investment Trusts/Mutual Funds</span>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem; background: rgba(59, 130, 246, 0.1); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.25);">🟡 Market Leader</span>
-                </div>
-                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-                    <span class="badge badge-emerald" style="font-size: 0.95rem; padding: 5px 12px;">+15.17%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 0.4% (⭐⭐⭐)</span>
-                    <button onclick="openChartModal(&quot;SOXQ&quot;, &quot;NASDAQ&quot;, &quot;Invesco PHLX Semiconductor ETF&quot;, &quot;Miscellaneous&quot;, 66.6082, 76.71, 67.44, 78.57, 70.86, 78.57, null)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
-                </div>
-            </div>
-
-            <!-- Thesis Banner -->
-            <div class="thesis-banner" style="background: rgba(255, 255, 255, 0.025); border: 1px solid var(--border-color); color: var(--text-secondary);">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; flex-wrap: wrap; gap: 4px;">
-                    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8;">🔭 วิสัยทัศน์และธีมการเติบโตหลักในอนาคต (Growth Thesis):</div>
-                    
-                </div>
-                <div style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.4;">การวิเคราะห์เจาะลึกศักยภาพการเติบโต SOXQ ในกลุ่ม Miscellaneous (Investment Trusts/Mutual Funds)</div>
-            </div>
-
-            <!-- 4 Future Growth Drivers -->
-            <div class="drivers-box">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #38bdf8; margin-bottom: 8px;">📈 4 เครื่องจักรขับเคลื่อนการเติบโตในอนาคต (Future Growth Drivers 1-12 เดือน):</div>
-                <ul class="drivers-list">
-                    <li>การขยายตัวของรายได้ระดับ - YoY และความสามารถในการทำกำไรสุทธิ - YoY</li><li>อัตราการประเมินมูลค่า P/E - และค่า PEG - สะท้อนระดับราคาต่อการเติบโต</li><li>ส่วนแบ่งการตลาดและความแข็งแกร่งของตราสินค้าในกลุ่มอุตสาหกรรม Investment Trusts/Mutual Funds</li><li>การเพิ่มประสิทธิภาพการดำเนินงานและการบริหารจัดการต้นทุนเพื่อผลักดันกระแสเงินสดอิสระ</li>
-                </ul>
-            </div>
-
-            <!-- Catalyst Timeline -->
-            <div style="margin-bottom: 18px;">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
-                <div class="timeline-strip">
-                    <div class="timeline-step">
-                <span class="timeline-step-badge">รอบผลประกอบการถัดไป</span>
-                <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
-                <div class="timeline-step-desc">การปรับบทวิเคราะห์และประมาณการกำไรจากนักวิเคราะห์วอลล์สตรีท</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 6-12 เดือน</span>
-                <div class="timeline-step-desc">การเปิดตัวผลิตภัณฑ์ใหม่และการขยายตลาดสู่กลุ่มเป้าหมายใหม่</div>
-            </div>
-                </div>
-            </div>
-
-            <!-- Wall Street Consensus & Targets -->
-            <div class="wallstreet-box">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-                    <div class="fw-bold" style="font-size: 0.95rem; color: #10b981;">🎯 มุมมองราคาเป้าหมายสถาบันการเงินวอลล์สตรีท (Wall Street Consensus)</div>
-                    <div class="small"></div>
-                </div>
-                <div class="ws-targets-grid">
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ต้นทุนของคุณ</div>
-                        <div class="fw-bold text-main" style="font-size: 1.1rem;">$66.61</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ราคาปัจจุบัน</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$76.71</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าต่ำสุด (Low)</div>
-                        <div class="fw-bold text-amber" style="font-size: 1.1rem;">-</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าเฉลี่ย (Average)</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">- <span class="small"></span></div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าสูงสุด (High)</div>
-                        <div class="fw-bold text-blue" style="font-size: 1.1rem;">-</div>
-                    </div>
-                </div>
-                <div class="small" style="color: #cbd5e1; background: rgba(0, 0, 0, 0.2); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--emerald); margin-top: 6px;">
-                    📌 <strong>ข้อสรุปของวอลล์สตรีท:</strong> ยังไม่มีการตั้งราคาเป้าหมายจากสถาบัน
-                </div>
-            </div>
-
-            <!-- Live News & Catalysts Grid -->
-            <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
-                <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
-                    <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[Yahoo! Finance Canada]</strong> <span style='font-weight: 600; color: #f1f5f9;'>3 Funds With Semiconductor Exposure As AI Memory Costs Rise</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMiigFBVV95cUxOUm1KVnBySTBabEhzUXlQTWNsdjN3XzFQZi1fVnl4TWxuN25OcFJzV0ppdTVsQkV6WGQ5QTA5VGJ0SzJuT2ZCNG96cnlkLWlWSmM4U29DMFhPNFJrb0dhNmdicmJnang5NTlaLVY5b04zWTd4UnBlTmJqTWFva21JQm5KeFZCLUFaY0E?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>3 Funds With Semiconductor Exposure As AI Memory Costs Rise ↗</a> <span class='text-muted small'>(24 Dec 2026)</span></div></li></ul>
-                </div>
-                <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
-                    <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
-                </div>
-            </div>
-
-            <!-- Tailored Strategic Roadmap & Invalidation Risk (Action Card) -->
-            <div class="roadmap-callout" style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 16px 18px; margin-top: 14px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
-                    <div style="font-size: 0.85rem; font-weight: 700; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px;">
-                        <span>🧭</span> แผนกลยุทธ์ฟันธงสำหรับ SOXQ (Action Roadmap):
-                    </div>
-                    <button class="copy-cmd-btn" onclick="copyTradeCommand('python trades.py buy -t SOXQ -s 1 -p 76.71 --pay usd', this)" title="คลิกเพื่อคัดลอกคำสั่ง CLI ไปรันในเทอร์มินัล">
-                        <span>📋</span> คัดลอกคำสั่ง <code class="cmd-code">python trades.py buy -t SOXQ -s 1 -p 76.71 --pay usd</code>
-                    </button>
-                </div>
-                <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
-                </div>
-                <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
-                    🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
-                </div>
-            </div>
-        </div>
-        
-        <div class="card outlook-card" style="margin-bottom: 24px; border-left: 4px solid var(--emerald);">
-            <!-- Header -->
-            <div class="outlook-card-header">
-                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                    <span class="ticker-pill clickable-ticker" style="font-size: 1.15rem; padding: 4px 12px;" onclick="openChartModal(&quot;TSM&quot;, &quot;NYSE&quot;, &quot;Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 320.5188, 348.11, 314.53, 376.01, 325.04, 376.01, 556.44)" title="คลิกเปิดดูกราฟเทคนิคัลอัจฉริยะ">TSM 📈</span>
-                    <strong style="font-size: 1.25rem;">Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR</strong>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem;">Electronic Technology • Semiconductors</span>
-                    <span class="badge badge-neutral" style="font-size: 0.8rem; background: rgba(59, 130, 246, 0.1); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.25);">🟡 Market Leader</span>
-                </div>
-                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-                    <span class="badge badge-emerald" style="font-size: 0.95rem; padding: 5px 12px;">+8.61%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 0.4% (⭐⭐⭐)</span>
-                    <button onclick="openChartModal(&quot;TSM&quot;, &quot;NYSE&quot;, &quot;Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 320.5188, 348.11, 314.53, 376.01, 325.04, 376.01, 556.44)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
-                </div>
-            </div>
-
-            <!-- Thesis Banner -->
-            <div class="thesis-banner" style="background: rgba(255, 255, 255, 0.025); border: 1px solid var(--border-color); color: var(--text-secondary);">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; flex-wrap: wrap; gap: 4px;">
-                    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8;">🔭 วิสัยทัศน์และธีมการเติบโตหลักในอนาคต (Growth Thesis):</div>
-                    
-                </div>
-                <div style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.4;">การวิเคราะห์เจาะลึกศักยภาพการเติบโต TSM ในกลุ่ม Electronic Technology (Semiconductors)</div>
-            </div>
-
-            <!-- 4 Future Growth Drivers -->
-            <div class="drivers-box">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #38bdf8; margin-bottom: 8px;">📈 4 เครื่องจักรขับเคลื่อนการเติบโตในอนาคต (Future Growth Drivers 1-12 เดือน):</div>
-                <ul class="drivers-list">
-                    <li>การขยายตัวของรายได้ระดับ +35.2% YoY และความสามารถในการทำกำไรสุทธิ +59.3% YoY</li><li>อัตราการประเมินมูลค่า P/E 22.4x และค่า PEG 0.38 เท่า สะท้อนระดับราคาต่อการเติบโต</li><li>ส่วนแบ่งการตลาดและความแข็งแกร่งของตราสินค้าในกลุ่มอุตสาหกรรม Semiconductors</li><li>การเพิ่มประสิทธิภาพการดำเนินงานและการบริหารจัดการต้นทุนเพื่อผลักดันกระแสเงินสดอิสระ</li>
-                </ul>
-            </div>
-
-            <!-- Catalyst Timeline -->
-            <div style="margin-bottom: 18px;">
-                <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
-                <div class="timeline-strip">
-                    <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (28 วัน)</span>
-                <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
-                <div class="timeline-step-desc">การปรับบทวิเคราะห์และประมาณการกำไรจากนักวิเคราะห์วอลล์สตรีท</div>
-            </div><div class="timeline-step">
-                <span class="timeline-step-badge">ระยะ 6-12 เดือน</span>
-                <div class="timeline-step-desc">การเปิดตัวผลิตภัณฑ์ใหม่และการขยายตลาดสู่กลุ่มเป้าหมายใหม่</div>
-            </div>
-                </div>
-            </div>
-
-            <!-- Wall Street Consensus & Targets -->
-            <div class="wallstreet-box">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-                    <div class="fw-bold" style="font-size: 0.95rem; color: #10b981;">🎯 มุมมองราคาเป้าหมายสถาบันการเงินวอลล์สตรีท (Wall Street Consensus)</div>
-                    <div class="small"><span class='text-emerald fw-bold'>🟢 Buy: 16</span> &nbsp;|&nbsp; <span class='text-amber fw-bold'>🟡 Hold: 1</span> &nbsp;|&nbsp; <span class='text-rose fw-bold'>🔴 Sell: 0</span></div>
-                </div>
-                <div class="ws-targets-grid">
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ต้นทุนของคุณ</div>
-                        <div class="fw-bold text-main" style="font-size: 1.1rem;">$320.52</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">ราคาปัจจุบัน</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$348.11</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าต่ำสุด (Low)</div>
-                        <div class="fw-bold text-amber" style="font-size: 1.1rem;">$440.00</div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าเฉลี่ย (Average)</div>
-                        <div class="fw-bold text-emerald" style="font-size: 1.1rem;">$556.44 <span class="small"> (+59.8%)</span></div>
-                    </div>
-                    <div class="ws-target-cell">
-                        <div class="text-muted small">เป้าสูงสุด (High)</div>
-                        <div class="fw-bold text-blue" style="font-size: 1.1rem;">$700.00</div>
-                    </div>
-                </div>
-                <div class="small" style="color: #cbd5e1; background: rgba(0, 0, 0, 0.2); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--emerald); margin-top: 6px;">
-                    📌 <strong>ข้อสรุปของวอลล์สตรีท:</strong> โบรกเกอร์ 17 แห่ง (Buy 16 / Hold 1 / Sell 0) ราคาเป้าหมายเฉลี่ยสถาบันอยู่ที่ $556.44 (Upside +59.8%)
-                </div>
-            </div>
-
-            <!-- Live News & Catalysts Grid -->
-            <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
-                <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
-                    <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li><span class='text-muted'>ยังไม่มีข่าวด้านบวกโดดเด่นในสัปดาห์นี้.</span></li></ul>
-                </div>
-                <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
-                    <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
-                </div>
-            </div>
-
-            <!-- Tailored Strategic Roadmap & Invalidation Risk (Action Card) -->
-            <div class="roadmap-callout" style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 16px 18px; margin-top: 14px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
-                    <div style="font-size: 0.85rem; font-weight: 700; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px;">
-                        <span>🧭</span> แผนกลยุทธ์ฟันธงสำหรับ TSM (Action Roadmap):
-                    </div>
-                    <button class="copy-cmd-btn" onclick="copyTradeCommand('python trades.py buy -t TSM -s 1 -p 348.11 --pay usd', this)" title="คลิกเพื่อคัดลอกคำสั่ง CLI ไปรันในเทอร์มินัล">
-                        <span>📋</span> คัดลอกคำสั่ง <code class="cmd-code">python trades.py buy -t TSM -s 1 -p 348.11 --pay usd</code>
-                    </button>
-                </div>
-                <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 28 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
-                </div>
-                <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
-                    🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
                 </div>
             </div>
         </div>
@@ -2692,7 +2012,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 </div>
                 <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
                     <span class="badge badge-emerald" style="font-size: 0.95rem; padding: 5px 12px;">+5.29%</span>
-                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 0.3% (⭐⭐⭐)</span>
+                    <span class="badge badge-neutral" style="font-size: 0.85rem;">สัดส่วน 0.4% (⭐⭐⭐)</span>
                     <button onclick="openChartModal(&quot;ASML&quot;, &quot;NASDAQ&quot;, &quot;ASML Holding NV Sponsored ADR&quot;, &quot;Electronic Technology&quot;, 1276.9938, 1344.54, 1245.29, 1438.66, 1259.33, 1438.66, 2318.94)" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.35); color: #60a5fa; border-radius: 6px; padding: 5px 12px; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">📈 ดูกราฟสด & แนวรับแนวต้าน</button>
                 </div>
             </div>
@@ -2719,7 +2039,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (34 วัน)</span>
+                <span class="timeline-step-badge">ปฏิทินงบ (33 วัน)</span>
                 <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
@@ -2787,7 +2107,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 34 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
+                    วันงบถัดไปอยู่ห่างอีก 33 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%

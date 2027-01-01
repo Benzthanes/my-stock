@@ -4,7 +4,7 @@
   "account_no": "2081682995",
   "fx_rate": 34.09,
   "fx_source": "live",
-  "updated_at": "2027-01-01 07:32:11",
+  "updated_at": "2027-01-02 02:26:22",
   "net_injected_capital_thb": 1266346.93,
   "gross_deposits_thb": 1385000.0,
   "transfer_out_thb": 50000.0,
@@ -1314,7 +1314,7 @@
         "FCF Cash Cow 💵",
         "Wall St Strong Buy 🌟"
       ],
-      "days_to_earnings": 41,
+      "days_to_earnings": 40,
       "earnings_date": "10 Feb 2027",
       "is_earnings_near": false,
       "key_support": 1285.37,
@@ -1398,158 +1398,13 @@
       },
       "catalysts": {
         "ticker": "LLY",
-        "bullish": [
-          {
-            "title": "Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?",
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2lNbjNCbi1UUEhuekpablZHSURJV3pURTBCS3lBdkh6Qzd6T3AyaDJGQ3A4SHVWbWZvdldDZS1sM19iMU9pMVZsMlVDdldkRnlpdmJnN1JlNGo5cXN4UXc3NkhBNWVxeDRLbkF6dVIxRlh6R0RUOTFlUkxUS3BDNm83U0NNU2xTYXlvSnd0Q21CNGp5ZF9MeTJWNG1EbWJCZnpiT2Rmal9UaVBPUEt3UnFjRml5LXNYeG03SUl2Rm5iM0xKek9RWjV3?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 15:13:44 GMT",
-            "sentiment": "bullish",
-            "title_th": "Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?",
-            "summary_th": "• สำนักข่าว TIKR.com รายงานข่าวเชิงบวกต่อ LLY ในประเด็น 'Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "bearish": [
-          {
-            "title": "Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis",
-            "source": "Traders Union",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEswdDFpckNkUTBlTGtyTHdpMjNWWEtPRm4wWXVPcm0tQkpMeVF4X3FFdTNsWEVOdGtMQmY1N3NtTXpHYmhuQXE3dzVHaDFYTnhaVGxjZkdBcWpobHBQaG0yRzB2VXRNNF9xdy1JUDY3cS04T0Q2TklCeng5S1pjcnlFd1NtTjZlUkJz?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 15:10:47 GMT",
-            "sentiment": "bearish",
-            "title_th": "Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis",
-            "summary_th": "• สำนักข่าว Traders Union รายงานปัจจัยกดดันต่อ LLY ในประเด็น 'Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026",
-            "source": "kalkine.com",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUF9WbVYzZm8yMnFfdklSc2YwekhyZmZ1bVBaRVU2T0hrQjBwcG0yRzUxVGFOblMwQ1EzQ2FWMXRWMTlyUzFqUVdUZ3NwX2p4VkZ6eTdLNFNNQkJ0UktwUWxQSFRzWmZYWUlKTi1GVlN1NC1PazhoTE9uUGNqanI1R3ZBNXFOUUdVbEFLQkNYeXdKWE5pX3FpdWQxOEZfTlZmTUxBLVplVVd1aDlkYVlvc09NWTIySkp2YVZaNVlwMUpOMWU4?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 14:40:00 GMT",
-            "sentiment": "bearish",
-            "title_th": "Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026",
-            "summary_th": "• สำนักข่าว kalkine.com รายงานปัจจัยกดดันต่อ LLY ในประเด็น 'Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "neutral": [
-          {
-            "title": "Is Now The Right Time For Eli Lilly Stock?",
-            "source": "Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamFZQVNkZmk1ZEEyaFB0V1BPNGVBTEZpMWQzUllheFpkUU0ycU5vdWpxbHJKRU8zSXJmeldTak8yLXdYOWdLd2J5VUNiTnFFcE9JU284RUFfOXA3emNmNl9Xblp1bmZTUEN6cGlSZVI2a0hRZnZjRFBEeWNuRk1oZ1RsQVlzUlBqMDRKSjBNRmhDaDg?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 15:50:05 GMT",
-            "sentiment": "neutral",
-            "title_th": "Is Now The Right Time For Eli Lilly Stock?",
-            "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Is Now The Right Time For Eli Lilly Stock?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "all": [
-          {
-            "title": "Is Now The Right Time For Eli Lilly Stock?",
-            "source": "Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamFZQVNkZmk1ZEEyaFB0V1BPNGVBTEZpMWQzUllheFpkUU0ycU5vdWpxbHJKRU8zSXJmeldTak8yLXdYOWdLd2J5VUNiTnFFcE9JU284RUFfOXA3emNmNl9Xblp1bmZTUEN6cGlSZVI2a0hRZnZjRFBEeWNuRk1oZ1RsQVlzUlBqMDRKSjBNRmhDaDg?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 15:50:05 GMT",
-            "sentiment": "neutral",
-            "title_th": "Is Now The Right Time For Eli Lilly Stock?",
-            "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Is Now The Right Time For Eli Lilly Stock?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?",
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2lNbjNCbi1UUEhuekpablZHSURJV3pURTBCS3lBdkh6Qzd6T3AyaDJGQ3A4SHVWbWZvdldDZS1sM19iMU9pMVZsMlVDdldkRnlpdmJnN1JlNGo5cXN4UXc3NkhBNWVxeDRLbkF6dVIxRlh6R0RUOTFlUkxUS3BDNm83U0NNU2xTYXlvSnd0Q21CNGp5ZF9MeTJWNG1EbWJCZnpiT2Rmal9UaVBPUEt3UnFjRml5LXNYeG03SUl2Rm5iM0xKek9RWjV3?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 15:13:44 GMT",
-            "sentiment": "bullish",
-            "title_th": "Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?",
-            "summary_th": "• สำนักข่าว TIKR.com รายงานข่าวเชิงบวกต่อ LLY ในประเด็น 'Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis",
-            "source": "Traders Union",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEswdDFpckNkUTBlTGtyTHdpMjNWWEtPRm4wWXVPcm0tQkpMeVF4X3FFdTNsWEVOdGtMQmY1N3NtTXpHYmhuQXE3dzVHaDFYTnhaVGxjZkdBcWpobHBQaG0yRzB2VXRNNF9xdy1JUDY3cS04T0Q2TklCeng5S1pjcnlFd1NtTjZlUkJz?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 15:10:47 GMT",
-            "sentiment": "bearish",
-            "title_th": "Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis",
-            "summary_th": "• สำนักข่าว Traders Union รายงานปัจจัยกดดันต่อ LLY ในประเด็น 'Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026",
-            "source": "kalkine.com",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUF9WbVYzZm8yMnFfdklSc2YwekhyZmZ1bVBaRVU2T0hrQjBwcG0yRzUxVGFOblMwQ1EzQ2FWMXRWMTlyUzFqUVdUZ3NwX2p4VkZ6eTdLNFNNQkJ0UktwUWxQSFRzWmZYWUlKTi1GVlN1NC1PazhoTE9uUGNqanI1R3ZBNXFOUUdVbEFLQkNYeXdKWE5pX3FpdWQxOEZfTlZmTUxBLVplVVd1aDlkYVlvc09NWTIySkp2YVZaNVlwMUpOMWU4?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 14:40:00 GMT",
-            "sentiment": "bearish",
-            "title_th": "Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026",
-            "summary_th": "• สำนักข่าว kalkine.com รายงานปัจจัยกดดันต่อ LLY ในประเด็น 'Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "fetch_ok": true
+        "bullish": [],
+        "bearish": [],
+        "neutral": [],
+        "all": [],
+        "fetch_ok": false
       },
-      "news": [
-        {
-          "title": "Is Now The Right Time For Eli Lilly Stock?",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamFZQVNkZmk1ZEEyaFB0V1BPNGVBTEZpMWQzUllheFpkUU0ycU5vdWpxbHJKRU8zSXJmeldTak8yLXdYOWdLd2J5VUNiTnFFcE9JU284RUFfOXA3emNmNl9Xblp1bmZTUEN6cGlSZVI2a0hRZnZjRFBEeWNuRk1oZ1RsQVlzUlBqMDRKSjBNRmhDaDg?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 15:50:05 GMT",
-          "sentiment": "neutral",
-          "title_th": "Is Now The Right Time For Eli Lilly Stock?",
-          "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Is Now The Right Time For Eli Lilly Stock?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        },
-        {
-          "title": "Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2lNbjNCbi1UUEhuekpablZHSURJV3pURTBCS3lBdkh6Qzd6T3AyaDJGQ3A4SHVWbWZvdldDZS1sM19iMU9pMVZsMlVDdldkRnlpdmJnN1JlNGo5cXN4UXc3NkhBNWVxeDRLbkF6dVIxRlh6R0RUOTFlUkxUS3BDNm83U0NNU2xTYXlvSnd0Q21CNGp5ZF9MeTJWNG1EbWJCZnpiT2Rmal9UaVBPUEt3UnFjRml5LXNYeG03SUl2Rm5iM0xKek9RWjV3?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 15:13:44 GMT",
-          "sentiment": "bullish",
-          "title_th": "Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?",
-          "summary_th": "• สำนักข่าว TIKR.com รายงานข่าวเชิงบวกต่อ LLY ในประเด็น 'Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-          "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        }
-      ],
+      "news": [],
       "weight_pct": 85.3809518325908,
       "alerts": [
         "🚨 Extreme Concentration (85.4%)"
@@ -1595,7 +1450,7 @@
         "drawdown_root_cause": [],
         "catalyst_timeline": [
           {
-            "period": "ปฏิทินงบ (41 วัน)",
+            "period": "ปฏิทินงบ (40 วัน)",
             "event": "การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต"
           },
           {
@@ -1608,7 +1463,7 @@
           }
         ],
         "wall_street_verdict": "โบรกเกอร์ 29 แห่ง (Buy 24 / Hold 4 / Sell 1) ราคาเป้าหมายเฉลี่ยสถาบันอยู่ที่ $1,572.44 (Upside +18.5%)",
-        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 41 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด",
+        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 40 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด",
         "invalidation_risk": "การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%"
       }
     },
@@ -1748,7 +1603,7 @@
         "FCF Cash Cow 💵",
         "Wall St Strong Buy 🌟"
       ],
-      "days_to_earnings": 33,
+      "days_to_earnings": 32,
       "earnings_date": "02 Feb 2027",
       "is_earnings_near": false,
       "key_support": 263.29,
@@ -1832,157 +1687,13 @@
       },
       "catalysts": {
         "ticker": "GOOGL",
-        "bullish": [
-          {
-            "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "source": "Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJNdV9qc0pGWUpIZnV5OHBjbFNrRzZ5dTRMV1J5Q2NweE9pLWVFeUFBVXM4QmQ0UG50RVlHRDhvVGVaQXpuY3MxWk1DeTlnX2hhVlVVcnFvNlhSTnQ4RkEzZnczMWNzNVhnQkVSX1VHeUFqSlVMUHNLM29yaU5JMw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:36:00 GMT",
-            "sentiment": "bullish",
-            "title_th": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "summary_th": "• สำนักข่าว Nasdaq รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น '3 Tech Giants to Buy in January and Hold for 20 Years'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "source": "The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjE3dmtWbjRQckdveFEwUDJzeDZ6S3pSbnNpQldRU01kWWx4bU1ZQmx5em4ybUhQcE9naFJHVXE4ZTZVNW8wbUd2MGduYVIzV0FaWVJFVWlzQkVWUUFkeGF6MkRKckRpeG9GYTNncVBQRnFFUFNhNkJFc1M4UnU5RDZsV2RCM000NEN4bmh6SEtvVjBkU3BkaS1sTHE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:16:02 GMT",
-            "sentiment": "bullish",
-            "title_th": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "summary_th": "• สำนักข่าว The Motley Fool รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น '3 Tech Giants to Buy in January and Hold for 20 Years'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
+        "bullish": [],
         "bearish": [],
-        "neutral": [
-          {
-            "title": "Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December",
-            "source": "Investing.com Canada",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWTZydGxfcTVEU2V6STk4WDVBRk1HNHV5cGZrRGdlM1JSZVJBOXlyekRUX01TWjBkSFc5c2hKVnZqR2xpVUlQa2hrYWdWc2VHUThEOE5hSnRzM3NqUVRlU2lFX3liSWx6SVlVMW85bmdrUUN0Q3dNLTEzYThaemxEaTgwRERWa2RMWDRFRUpMRWF5MDdqLVAybEZZRU1vaFRvM2NCNTlpUUlaSjdOSVRibVFoaTBPbWxDVDRJZHlZMzZ0d05YUE9B?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:53:12 GMT",
-            "sentiment": "neutral",
-            "title_th": "Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December",
-            "summary_th": "• สำนักข่าว Investing.com Canada รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Alphabet director Frances Arnold sells $22,733 in stock By Investing.com",
-            "source": "Investing.com UK",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdtRUEwdFQ1WUxqdXlkRGRTal9POHhkY01CNGxGUkFFYzFvMGt4MXF0YmdWSXJDUUNkZm45Q3hyQmh6QWQ0RUwwd3VWZDdPZkNPaF96X21YUGNqTDBDdGdXeDgtZEcwV2h0cEFveWk4SjVlRXM2dzV1YWZKWVpTV05ZUk9MN01HOGZTbThHaVBXTzZvQnJ1OTM3NHVlSmVCWHAyYzZ1MFp1VWNRSE1ocXZ4QjA?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:46:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "Alphabet director Frances Arnold sells $22,733 in stock By Investing.com",
-            "summary_th": "• สำนักข่าว Investing.com UK รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Alphabet director Frances Arnold sells $22,733 in stock By Investing.com'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "all": [
-          {
-            "title": "Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December",
-            "source": "Investing.com Canada",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWTZydGxfcTVEU2V6STk4WDVBRk1HNHV5cGZrRGdlM1JSZVJBOXlyekRUX01TWjBkSFc5c2hKVnZqR2xpVUlQa2hrYWdWc2VHUThEOE5hSnRzM3NqUVRlU2lFX3liSWx6SVlVMW85bmdrUUN0Q3dNLTEzYThaemxEaTgwRERWa2RMWDRFRUpMRWF5MDdqLVAybEZZRU1vaFRvM2NCNTlpUUlaSjdOSVRibVFoaTBPbWxDVDRJZHlZMzZ0d05YUE9B?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:53:12 GMT",
-            "sentiment": "neutral",
-            "title_th": "Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December",
-            "summary_th": "• สำนักข่าว Investing.com Canada รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Alphabet director Frances Arnold sells $22,733 in stock By Investing.com",
-            "source": "Investing.com UK",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdtRUEwdFQ1WUxqdXlkRGRTal9POHhkY01CNGxGUkFFYzFvMGt4MXF0YmdWSXJDUUNkZm45Q3hyQmh6QWQ0RUwwd3VWZDdPZkNPaF96X21YUGNqTDBDdGdXeDgtZEcwV2h0cEFveWk4SjVlRXM2dzV1YWZKWVpTV05ZUk9MN01HOGZTbThHaVBXTzZvQnJ1OTM3NHVlSmVCWHAyYzZ1MFp1VWNRSE1ocXZ4QjA?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:46:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "Alphabet director Frances Arnold sells $22,733 in stock By Investing.com",
-            "summary_th": "• สำนักข่าว Investing.com UK รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Alphabet director Frances Arnold sells $22,733 in stock By Investing.com'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "source": "Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJNdV9qc0pGWUpIZnV5OHBjbFNrRzZ5dTRMV1J5Q2NweE9pLWVFeUFBVXM4QmQ0UG50RVlHRDhvVGVaQXpuY3MxWk1DeTlnX2hhVlVVcnFvNlhSTnQ4RkEzZnczMWNzNVhnQkVSX1VHeUFqSlVMUHNLM29yaU5JMw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:36:00 GMT",
-            "sentiment": "bullish",
-            "title_th": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "summary_th": "• สำนักข่าว Nasdaq รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น '3 Tech Giants to Buy in January and Hold for 20 Years'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "source": "The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjE3dmtWbjRQckdveFEwUDJzeDZ6S3pSbnNpQldRU01kWWx4bU1ZQmx5em4ybUhQcE9naFJHVXE4ZTZVNW8wbUd2MGduYVIzV0FaWVJFVWlzQkVWUUFkeGF6MkRKckRpeG9GYTNncVBQRnFFUFNhNkJFc1M4UnU5RDZsV2RCM000NEN4bmh6SEtvVjBkU3BkaS1sTHE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:16:02 GMT",
-            "sentiment": "bullish",
-            "title_th": "3 Tech Giants to Buy in January and Hold for 20 Years",
-            "summary_th": "• สำนักข่าว The Motley Fool รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น '3 Tech Giants to Buy in January and Hold for 20 Years'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
-            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "fetch_ok": true
+        "neutral": [],
+        "all": [],
+        "fetch_ok": false
       },
-      "news": [
-        {
-          "title": "Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December",
-          "source": "Investing.com Canada",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWTZydGxfcTVEU2V6STk4WDVBRk1HNHV5cGZrRGdlM1JSZVJBOXlyekRUX01TWjBkSFc5c2hKVnZqR2xpVUlQa2hrYWdWc2VHUThEOE5hSnRzM3NqUVRlU2lFX3liSWx6SVlVMW85bmdrUUN0Q3dNLTEzYThaemxEaTgwRERWa2RMWDRFRUpMRWF5MDdqLVAybEZZRU1vaFRvM2NCNTlpUUlaSjdOSVRibVFoaTBPbWxDVDRJZHlZMzZ0d05YUE9B?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 22:53:12 GMT",
-          "sentiment": "neutral",
-          "title_th": "Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December",
-          "summary_th": "• สำนักข่าว Investing.com Canada รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Form 4 Alphabet Inc Class A: Frances Arnold (Director) For: 31 December'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        },
-        {
-          "title": "Alphabet director Frances Arnold sells $22,733 in stock By Investing.com",
-          "source": "Investing.com UK",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdtRUEwdFQ1WUxqdXlkRGRTal9POHhkY01CNGxGUkFFYzFvMGt4MXF0YmdWSXJDUUNkZm45Q3hyQmh6QWQ0RUwwd3VWZDdPZkNPaF96X21YUGNqTDBDdGdXeDgtZEcwV2h0cEFveWk4SjVlRXM2dzV1YWZKWVpTV05ZUk9MN01HOGZTbThHaVBXTzZvQnJ1OTM3NHVlSmVCWHAyYzZ1MFp1VWNRSE1ocXZ4QjA?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 22:46:00 GMT",
-          "sentiment": "neutral",
-          "title_th": "Alphabet director Frances Arnold sells $22,733 in stock By Investing.com",
-          "summary_th": "• สำนักข่าว Investing.com UK รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Alphabet director Frances Arnold sells $22,733 in stock By Investing.com'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        }
-      ],
+      "news": [],
       "weight_pct": 7.325369592545209,
       "alerts": [
         "🔻 Drawdown (-17.7%)"
@@ -2032,7 +1743,7 @@
         ],
         "catalyst_timeline": [
           {
-            "period": "ปฏิทินงบ (33 วัน)",
+            "period": "ปฏิทินงบ (32 วัน)",
             "event": "การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต"
           },
           {
@@ -2045,7 +1756,7 @@
           }
         ],
         "wall_street_verdict": "โบรกเกอร์ 67 แห่ง (Buy 57 / Hold 10 / Sell 0) ราคาเป้าหมายเฉลี่ยสถาบันอยู่ที่ $385.57 (Upside +37.1%)",
-        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 33 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด",
+        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 32 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด",
         "invalidation_risk": "การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%"
       }
     },
@@ -2175,7 +1886,7 @@
         "FCF Cash Cow 💵",
         "Wall St Strong Buy 🌟"
       ],
-      "days_to_earnings": 28,
+      "days_to_earnings": 27,
       "earnings_date": "28 Jan 2027",
       "is_earnings_near": false,
       "key_support": 7.36,
@@ -2253,156 +1964,12 @@
       "catalysts": {
         "ticker": "NOK",
         "bullish": [],
-        "bearish": [
-          {
-            "title": "Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?",
-            "source": "MarketBeat",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUk4T1B3NmlEVFItdEdQV1JkWXBGd1MycjktMmhuNGFGUjJSYUZsWnJBT1RwWWxRSWZGN0lQdVdjVko0T1gza1cxQ2FWQWhTNEItNk1wTVMxLW9mNDAxRWVRUEVVekIyeEUxSTI5OWIydXFlSDhONGtkNndEOTRYVktsVl9mMXBZakpTUmlKUlZYNlJjMmxWbVUyYWtpQjFkLUY1Qg?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 23:02:37 GMT",
-            "sentiment": "bearish",
-            "title_th": "Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?",
-            "summary_th": "• สำนักข่าว MarketBeat รายงานปัจจัยกดดันต่อ NOK ในประเด็น 'Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt",
-            "source": "FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRS04VFYzSHhrTjFOWmR3SlJZczE0RHZraTN2c1dSMG9Rb2VJdFN3Vkk5dzNIaWcwRnVsblJrSXNYaGJVQmlEazA1dGZPZ1VhbERTYjhRZVVJekRFbWFlaHNaMUtHUVFpQk5hUw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 09:08:11 GMT",
-            "sentiment": "bearish",
-            "title_th": "Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt",
-            "summary_th": "• สำนักข่าว FourWeekMBA รายงานปัจจัยกดดันต่อ NOK ในประเด็น 'Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "neutral": [
-          {
-            "title": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
-            "source": "Coingecko",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUV2OG0yMXMtbGRaYlk4dnJuYjc5cVZpZDVUNzBqQ2ZxTGJWdVQ3NVlOMGJpS1I2dDAzUUVLbHdzQnZBUXMyb3FsXzI4ZE4yRlVpbVZYYjFWUEVuMmhGdnFYTW01Zl9oTDA2OTY2Qm5aeDFiMHNpZTZiTEN1U2k2dEJMNA?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 11:33:59 GMT",
-            "sentiment": "neutral",
-            "title_th": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
-            "summary_th": "• สำนักข่าว Coingecko รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Nokia Oyj (HLSE:NOKIA) Faces A Valuation Test, Is The 48% Undervalued View Convincing?",
-            "source": "Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0RhaTRHQ1NMUWRqVlN0N2FrUF9kSE5TWXZSa0dNekZRREVLX2JkNHRnN2xQS0JGYkh4RnJPTFlaS1lmUURPSFVrZFd2NjhHZlVPZUVIQmhEOEF1dzJMYk10RUlzMzhDRGFGUXltY0JpOUxqb1lidE9MWXBWZUJhSTFQZF9DZWxRMjBUVHpwUGRkZnJpWE5CLWVFTVM1TklUNWgxN0FxLU5lcjZ2bHJVS19tZkh1YTFVejNqOUNoUDZuV3JXUXdNd9IBzgFBVV95cUxNOHl6U3lNaW1XZWlwX1o4dkNMbE1LQ00ybS1pVERCVklLdnFtUnV3Y2k5TmhwSnA0Y2lPSV84NEROaHdOdXhQMEM5b005dHZCNmtpS3Q3cEdZRXVwVW53VGxlZjhWN3d5TnJ3Rm01RU0zOWUyMTktMGw5M1g1OG41LXJLaThBeGhQUGhKMHRoTzc1NW9aSjZvVUNNcjZ4bW9BaXdhZnhfTER6REVlTkVjcDA4OTJvRFp1aU91RGRWa3A2TF8tcXlfNEZFRklsQQ?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 09:11:06 GMT",
-            "sentiment": "neutral",
-            "title_th": "Nokia Oyj (HLSE:NOKIA) Faces A Valuation Test, Is The 48% Undervalued View Convincing?",
-            "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Oyj (HLSE:NOKIA) Faces A Valuation Test, Is The 48% Undervalued View Convincing?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
-            "ai_analyzed": false
-          }
-        ],
-        "all": [
-          {
-            "title": "Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?",
-            "source": "MarketBeat",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUk4T1B3NmlEVFItdEdQV1JkWXBGd1MycjktMmhuNGFGUjJSYUZsWnJBT1RwWWxRSWZGN0lQdVdjVko0T1gza1cxQ2FWQWhTNEItNk1wTVMxLW9mNDAxRWVRUEVVekIyeEUxSTI5OWIydXFlSDhONGtkNndEOTRYVktsVl9mMXBZakpTUmlKUlZYNlJjMmxWbVUyYWtpQjFkLUY1Qg?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 23:02:37 GMT",
-            "sentiment": "bearish",
-            "title_th": "Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?",
-            "summary_th": "• สำนักข่าว MarketBeat รายงานปัจจัยกดดันต่อ NOK ในประเด็น 'Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
-            "source": "Coingecko",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUV2OG0yMXMtbGRaYlk4dnJuYjc5cVZpZDVUNzBqQ2ZxTGJWdVQ3NVlOMGJpS1I2dDAzUUVLbHdzQnZBUXMyb3FsXzI4ZE4yRlVpbVZYYjFWUEVuMmhGdnFYTW01Zl9oTDA2OTY2Qm5aeDFiMHNpZTZiTEN1U2k2dEJMNA?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 11:33:59 GMT",
-            "sentiment": "neutral",
-            "title_th": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
-            "summary_th": "• สำนักข่าว Coingecko รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Nokia Oyj (HLSE:NOKIA) Faces A Valuation Test, Is The 48% Undervalued View Convincing?",
-            "source": "Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM0RhaTRHQ1NMUWRqVlN0N2FrUF9kSE5TWXZSa0dNekZRREVLX2JkNHRnN2xQS0JGYkh4RnJPTFlaS1lmUURPSFVrZFd2NjhHZlVPZUVIQmhEOEF1dzJMYk10RUlzMzhDRGFGUXltY0JpOUxqb1lidE9MWXBWZUJhSTFQZF9DZWxRMjBUVHpwUGRkZnJpWE5CLWVFTVM1TklUNWgxN0FxLU5lcjZ2bHJVS19tZkh1YTFVejNqOUNoUDZuV3JXUXdNd9IBzgFBVV95cUxNOHl6U3lNaW1XZWlwX1o4dkNMbE1LQ00ybS1pVERCVklLdnFtUnV3Y2k5TmhwSnA0Y2lPSV84NEROaHdOdXhQMEM5b005dHZCNmtpS3Q3cEdZRXVwVW53VGxlZjhWN3d5TnJ3Rm01RU0zOWUyMTktMGw5M1g1OG41LXJLaThBeGhQUGhKMHRoTzc1NW9aSjZvVUNNcjZ4bW9BaXdhZnhfTER6REVlTkVjcDA4OTJvRFp1aU91RGRWa3A2TF8tcXlfNEZFRklsQQ?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 09:11:06 GMT",
-            "sentiment": "neutral",
-            "title_th": "Nokia Oyj (HLSE:NOKIA) Faces A Valuation Test, Is The 48% Undervalued View Convincing?",
-            "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Oyj (HLSE:NOKIA) Faces A Valuation Test, Is The 48% Undervalued View Convincing?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt",
-            "source": "FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRS04VFYzSHhrTjFOWmR3SlJZczE0RHZraTN2c1dSMG9Rb2VJdFN3Vkk5dzNIaWcwRnVsblJrSXNYaGJVQmlEazA1dGZPZ1VhbERTYjhRZVVJekRFbWFlaHNaMUtHUVFpQk5hUw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 09:08:11 GMT",
-            "sentiment": "bearish",
-            "title_th": "Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt",
-            "summary_th": "• สำนักข่าว FourWeekMBA รายงานปัจจัยกดดันต่อ NOK ในประเด็น 'Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-            "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "fetch_ok": true
+        "bearish": [],
+        "neutral": [],
+        "all": [],
+        "fetch_ok": false
       },
-      "news": [
-        {
-          "title": "Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?",
-          "source": "MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUk4T1B3NmlEVFItdEdQV1JkWXBGd1MycjktMmhuNGFGUjJSYUZsWnJBT1RwWWxRSWZGN0lQdVdjVko0T1gza1cxQ2FWQWhTNEItNk1wTVMxLW9mNDAxRWVRUEVVekIyeEUxSTI5OWIydXFlSDhONGtkNndEOTRYVktsVl9mMXBZakpTUmlKUlZYNlJjMmxWbVUyYWtpQjFkLUY1Qg?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 23:02:37 GMT",
-          "sentiment": "bearish",
-          "title_th": "Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?",
-          "summary_th": "• สำนักข่าว MarketBeat รายงานปัจจัยกดดันต่อ NOK ในประเด็น 'Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้ระบุถึงประเด็น การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ที่อาจก่อให้เกิดอุปสรรคชั่วคราวต่อการดำเนินงาน.\n• นัยต่อปัจจัยพื้นฐาน: ตลาดมีความกังวลต่อแรงกดดันด้านต้นทุน การชะลอตัวของคำสั่งซื้อ หรือความเสี่ยงด้านกฎระเบียบที่อาจกระทบต่อผลกำไร.\n• พฤติกรรมเม็ดเงินสถาบัน: มีแนวโน้มที่ผู้จัดการกองทุนจะชะลอการเข้าซื้อเพื่อประเมินสถานการณ์ หรือทยอยขายทำกำไรลดความเสี่ยงบางส่วน.",
-          "impact_th": "🔴 เชิงลบต่อราคาหุ้น (Bearish Risk): อาจสร้างแรงกระเพื่อมเชิงลบในระยะสั้น ส่งผลให้ราคาหุ้นเผชิญแรงขายทำกำไรหรือพักฐานลงมาทดสอบแนวรับล่าง.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: ชะลอการเข้าซื้อก้อนใหญ่ (Wait & See) ควรรอให้แรงขายชะลอตัวและราคาสร้างฐานแนวรับที่มั่นคง พร้อมตั้งระดับ Stop Loss หรือจุด Invalidation ตามกรอบทางเทคนิคอย่างเคร่งครัด.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        },
-        {
-          "title": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
-          "source": "Coingecko",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUV2OG0yMXMtbGRaYlk4dnJuYjc5cVZpZDVUNzBqQ2ZxTGJWdVQ3NVlOMGJpS1I2dDAzUUVLbHdzQnZBUXMyb3FsXzI4ZE4yRlVpbVZYYjFWUEVuMmhGdnFYTW01Zl9oTDA2OTY2Qm5aeDFiMHNpZTZiTEN1U2k2dEJMNA?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 11:33:59 GMT",
-          "sentiment": "neutral",
-          "title_th": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
-          "summary_th": "• สำนักข่าว Coingecko รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        }
-      ],
+      "news": [],
       "weight_pct": 3.9671479605082824,
       "alerts": [
         "🔻 Drawdown (-23.2%)"
@@ -2452,7 +2019,7 @@
         ],
         "catalyst_timeline": [
           {
-            "period": "รอบประกาศงบถัดไป (28 วัน)",
+            "period": "รอบประกาศงบถัดไป (27 วัน)",
             "event": "ประกาศผลประกอบการไตรมาส 3: ตัวชี้ขาด Gross Margin และคำสั่งซื้อ Network Infrastructure"
           },
           {
@@ -2465,7 +2032,7 @@
           }
         ],
         "wall_street_verdict": "โบรกเกอร์ 28 แห่ง (Buy 21 / Hold 5 / Sell 2) เป้าหมายเฉลี่ย $12.23 (Upside +49.9%) โดยเป้าหมายต่ำสุดอยู่ที่ $7.28 และสูงสุดที่ $20.00",
-        "tailored_roadmap": "กำไรสุทธิ YoY -6.7%. วันงบถัดไปอยู่ห่างอีก 28 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ให้ถือรอประเมินตัวเลขจริง หากกราฟยืนเหนือแนวรับเส้น 200 วัน ($10.43) ได้ จึงรอจังหวะ Rebound Exit ปิดความเสี่ยงที่จุดคุ้มทุน $10.62",
+        "tailored_roadmap": "กำไรสุทธิ YoY -6.7%. วันงบถัดไปอยู่ห่างอีก 27 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ให้ถือรอประเมินตัวเลขจริง หากกราฟยืนเหนือแนวรับเส้น 200 วัน ($10.43) ได้ จึงรอจังหวะ Rebound Exit ปิดความเสี่ยงที่จุดคุ้มทุน $10.62",
         "invalidation_risk": "หากงบ Q3 ชะลอตัวลงเกินคาดและราคาหลุดจุดตัดขาดทุน (หลุดแนวรับโครงสร้างหลัก) ต้องพิจารณา Cut Loss เพื่อปกป้องเงินต้นส่วนใหญ่",
         "curated_as_of": "2026-10-17"
       }
@@ -2512,7 +2079,7 @@
           "timing": 0.0
         },
         "coverage": 0.93,
-        "earnings_guard": false,
+        "earnings_guard": true,
         "reasons": [
           "⚠️ Neg Rev Trap (-0.6%)",
           "Slow Net Income +8.7%",
@@ -2587,7 +2154,7 @@
           ]
         }
       },
-      "tier": "⭐ Watchlist",
+      "tier": "⚠️ รอพ้นวันงบ (Earnings Guard)",
       "signal_tags": [
         "⚠️ Neg Rev Trap (-0.6%)",
         "Slow Net Income +8.7%",
@@ -2596,9 +2163,9 @@
         "FCF Cash Cow 💵",
         "Wall St Strong Buy 🌟"
       ],
-      "days_to_earnings": 15,
+      "days_to_earnings": 14,
       "earnings_date": "15 Jan 2027",
-      "is_earnings_near": false,
+      "is_earnings_near": true,
       "key_support": 44.36,
       "support_desc": "ขอบล่าง Bollinger Band",
       "key_resistance": 48.38,
@@ -2675,157 +2242,15 @@
         "ticker": "BAC",
         "bullish": [],
         "bearish": [],
-        "neutral": [
-          {
-            "title": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
-            "source": "Quantisnow",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDBhOUlISG1hQlFBRWdZN010NnpSeFh3emY1VS1RRGlJbGg0ZkdyV3pQMEgzWFpVbHFRTnNBRFZ0WlJZTnFHcHZnSnpaUTFZel9kaF93bVY1WmctWEttTk91LTh6LXQ4ZjVSRTNVcnlwc3dITjJDX3lBenRlbTk0d19OdWpKRVFhc0cwaUFHM2JWa2hT?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:40:25 GMT",
-            "sentiment": "neutral",
-            "title_th": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
-            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
-            "source": "Quantisnow",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXNUaG91SmgwT0xKVDc2SUdEVnA3dDNLM2FKTHJtRDkyOW1ONzhnQmxCczRpMzlRMDE2Y3VIU2trQm9mQzlMekt4UTEzT2hOLVp0ZmJVUlZPc092M1lmeG5kVFA0SHNNRnEwX1hrdzJ6cmVHZFg3bW1IX3JmaVVBVW1WamlCY2FXZjk0X3lsT19Wek9UbDRoXw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 20:45:33 GMT",
-            "sentiment": "neutral",
-            "title_th": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
-            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Bank of America's Preferred Stock, Series L Yield Pushes Past 6.5%",
-            "source": "Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOXQ4V2FYWlJWOG82b3V1bFJHVHFkUEY0UDNZT2pONGU3Z2g4MnJQM0x0Q3phZzZ0X0pYdFlEOU1NVEhlakZqeFZFcTlEY3dQU3R2Mm4xZW83Rmp5VG1zb2tkTFJaanVRcW15NllnRW9XSl9yRzNGNmQ2NFRBMXpVcm1Lem9seTNjRHFCUVRRV2VOUFdaZFE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 20:04:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "Bank of America's Preferred Stock, Series L Yield Pushes Past 6.5%",
-            "summary_th": "• สำนักข่าว Nasdaq รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Bank of America's Preferred Stock, Series L Yield Pushes Past 6.5%'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGtRTVh1U2hBeHdSUDZYQktvMk80RHR0RWFiaHpuSkNxdHdsNnZsOEhYOTJ2Qkw2SlVocGZqZFB6ZlJEZU9mOHJRemJlcThUb1BLVWVGRGlKc3dxbmJvY2szWk9aVThfRUpEU2lGeElBd1pFeG9DRk9hUXRQa2dqR1E3ZFFSSWZkeUUzNjNXTlpmTVE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 18:10:47 GMT",
-            "sentiment": "neutral",
-            "title_th": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
-            "summary_th": "• สำนักข่าว TIKR.com รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น '94% Upside for SK hynix? Bank of America Thinks So, and Here’s How'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "all": [
-          {
-            "title": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
-            "source": "Quantisnow",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDBhOUlISG1hQlFBRWdZN010NnpSeFh3emY1VS1RRGlJbGg0ZkdyV3pQMEgzWFpVbHFRTnNBRFZ0WlJZTnFHcHZnSnpaUTFZel9kaF93bVY1WmctWEttTk91LTh6LXQ4ZjVSRTNVcnlwc3dITjJDX3lBenRlbTk0d19OdWpKRVFhc0cwaUFHM2JWa2hT?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 22:40:25 GMT",
-            "sentiment": "neutral",
-            "title_th": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
-            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
-            "source": "Quantisnow",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXNUaG91SmgwT0xKVDc2SUdEVnA3dDNLM2FKTHJtRDkyOW1ONzhnQmxCczRpMzlRMDE2Y3VIU2trQm9mQzlMekt4UTEzT2hOLVp0ZmJVUlZPc092M1lmeG5kVFA0SHNNRnEwX1hrdzJ6cmVHZFg3bW1IX3JmaVVBVW1WamlCY2FXZjk0X3lsT19Wek9UbDRoXw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 20:45:33 GMT",
-            "sentiment": "neutral",
-            "title_th": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
-            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
-            "ai_analyzed": false
-          },
-          {
-            "title": "Bank of America's Preferred Stock, Series L Yield Pushes Past 6.5%",
-            "source": "Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOXQ4V2FYWlJWOG82b3V1bFJHVHFkUEY0UDNZT2pONGU3Z2g4MnJQM0x0Q3phZzZ0X0pYdFlEOU1NVEhlakZqeFZFcTlEY3dQU3R2Mm4xZW83Rmp5VG1zb2tkTFJaanVRcW15NllnRW9XSl9yRzNGNmQ2NFRBMXpVcm1Lem9seTNjRHFCUVRRV2VOUFdaZFE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 20:04:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "Bank of America's Preferred Stock, Series L Yield Pushes Past 6.5%",
-            "summary_th": "• สำนักข่าว Nasdaq รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Bank of America's Preferred Stock, Series L Yield Pushes Past 6.5%'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGtRTVh1U2hBeHdSUDZYQktvMk80RHR0RWFiaHpuSkNxdHdsNnZsOEhYOTJ2Qkw2SlVocGZqZFB6ZlJEZU9mOHJRemJlcThUb1BLVWVGRGlKc3dxbmJvY2szWk9aVThfRUpEU2lGeElBd1pFeG9DRk9hUXRQa2dqR1E3ZFFSSWZkeUUzNjNXTlpmTVE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 18:10:47 GMT",
-            "sentiment": "neutral",
-            "title_th": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
-            "summary_th": "• สำนักข่าว TIKR.com รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น '94% Upside for SK hynix? Bank of America Thinks So, and Here’s How'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "fetch_ok": true
+        "neutral": [],
+        "all": [],
+        "fetch_ok": false
       },
-      "news": [
-        {
-          "title": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
-          "source": "Quantisnow",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDBhOUlISG1hQlFBRWdZN010NnpSeFh3emY1VS1RRGlJbGg0ZkdyV3pQMEgzWFpVbHFRTnNBRFZ0WlJZTnFHcHZnSnpaUTFZel9kaF93bVY1WmctWEttTk91LTh6LXQ4ZjVSRTNVcnlwc3dITjJDX3lBenRlbTk0d19OdWpKRVFhc0cwaUFHM2JWa2hT?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 22:40:25 GMT",
-          "sentiment": "neutral",
-          "title_th": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
-          "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
-          "ai_analyzed": false
-        },
-        {
-          "title": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
-          "source": "Quantisnow",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXNUaG91SmgwT0xKVDc2SUdEVnA3dDNLM2FKTHJtRDkyOW1ONzhnQmxCczRpMzlRMDE2Y3VIU2trQm9mQzlMekt4UTEzT2hOLVp0ZmJVUlZPc092M1lmeG5kVFA0SHNNRnEwX1hrdzJ6cmVHZFg3bW1IX3JmaVVBVW1WamlCY2FXZjk0X3lsT19Wek9UbDRoXw?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 20:45:33 GMT",
-          "sentiment": "neutral",
-          "title_th": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
-          "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
-          "ai_analyzed": false
-        }
-      ],
+      "news": [],
       "weight_pct": 2.961901598158857,
       "alerts": [
-        "🔻 Drawdown (-14.4%)"
+        "🔻 Drawdown (-14.4%)",
+        "⚠️ Earnings in 14d"
       ],
       "rating": {
         "stars_count": 1,
@@ -2833,7 +2258,7 @@
         "grade": "เกรด F (น่าเป็นห่วง)",
         "summary": "สถานะ ขาดทุน -14.4%, กราฟ ต่ำกว่าเส้น 200 วัน 14.2%.",
         "strength": "Attractive PEG 0.77 💎, FCF Cash Cow 💵, ฉันทามติตลาด Strong Buy",
-        "risk": "ราคาหลุดต่ำกว่าเส้น 200 วัน (-14.2%), ⚠️ Neg Rev Trap (-0.6%), ⚠️ หลุด EMA200 เกิน 10% (-11.7%) เสี่ยง Drawdown ลึก",
+        "risk": "ราคาหลุดต่ำกว่าเส้น 200 วัน (-14.2%), วันประกาศงบใกล้เข้ามา (14 วัน), ⚠️ Neg Rev Trap (-0.6%), ⚠️ หลุด EMA200 เกิน 10% (-11.7%) เสี่ยง Drawdown ลึก",
         "action": "วางแผน Stop-Loss หรือเตรียมโยกเงินทุน (Capital Rotation) เพื่อรักษาเงินต้น.",
         "grade_code": "F",
         "total": 30.0,
@@ -2885,7 +2310,7 @@
           }
         ],
         "wall_street_verdict": "โบรกเกอร์ 26 แห่ง (Buy 18 / Hold 8 / Sell 0) เป้าหมายต่ำสุดของวอลล์สตรีทอยู่ที่ $54.00 ซึ่งต่ำกว่าต้นทุนของคุณ ($54.31) อยู่ $0.31 เป้าหมายเฉลี่ย $60.76 (Upside +30.7%)",
-        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 15 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. เนื่องจากราคาซื้อขายต่ำกว่าเป้าหมายต่ำสุดของสถาบัน จึงติดตามจังหวะดีดตัวทางเทคนิคหรือพิจารณาตามแผนแนวรับสำคัญ",
+        "tailored_roadmap": "มีวันงบออกในอีก 14 วัน จึง 'ห้ามถัวเด็ดขาดก่อนงบออก' เพราะอาจเกิด Gap งบ. เนื่องจากราคาซื้อขายต่ำกว่าเป้าหมายต่ำสุดของสถาบัน จึงติดตามจังหวะดีดตัวทางเทคนิคหรือพิจารณาตามแผนแนวรับสำคัญ",
         "invalidation_risk": "หากราคาปิดหลุดแนวรับ Stop-Loss และมีปัจจัยเสี่ยงเศรษฐกิจถดถอยรุนแรง (Hard Landing) จนหนี้เสียพุ่ง ให้ลดขนาดสถานะลงครึ่งหนึ่ง",
         "curated_as_of": "2026-10-17"
       }
@@ -3025,7 +2450,7 @@
         "FCF Cash Cow 💵",
         "Wall St Strong Buy 🌟"
       ],
-      "days_to_earnings": 27,
+      "days_to_earnings": 26,
       "earnings_date": "27 Jan 2027",
       "is_earnings_near": false,
       "key_support": 1250.84,
@@ -3111,154 +2536,11 @@
         "ticker": "ASML",
         "bullish": [],
         "bearish": [],
-        "neutral": [
-          {
-            "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-            "source": "Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLV85anFCTXR0Nm1heTJyYVdVUWsxOHNLUzJxSlJJbmdobEg2YXZFdjloY3pkZEU4UEs3OFpUYTNzLU9QaTliQmFTdjRZNldOWW82Mzh4TGFFbUlCY2k0U29LQ0VvUkZxNFA1ejdhaEE3UnJwOVYwMXhLZ1dlbndSeVJ3TjBrbVVJa3hoOVo1R2dFLU5wM3dZaGE1TGlOb1VTa2JOYkVYZEZiWksxM2VVMFYtbnkwWVVkMHlhcmNtcjVUT294bE5WNTIyTEFoN2RPVHNlSTZZR21DWTJkOW1lSkpzNUFveXpmR3J2SXdneTNEMWdDZ1E?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 19:44:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-            "summary_th": "• สำนักข่าว Stocktwits รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
-            "ai_analyzed": false
-          },
-          {
-            "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUjJwOVJzMHFaQnJxdmY1MWNCaE1BWlhqOEgzRTFWcW9xTjV1YVU2NGpoUlhoSUQ0ajg4S2Z4VVo0Skl5VWwzYVE4RzJtTDBXZEM5WmVIUXRjbF9wTExFN04zaE9KWXU1Y2ljcHp1ZTVGeERyTzEwZk1kUWZRQjE5TVNRZXMwekpwUmpqbUZSZ0tUQmZ6bUlUR1A3NXNRZlJWOXVoZFNBZXZiYmJtT2xrS1MtZDNMTHgzbE9Hc21yZTE0LUdFVU1iUjdDM2ZNeGFKeEliZnpEeF9wSGlYZ3JReUE2VV96eDFicWE4VndzcGZLOTA1U2pHQUtVVUc0ekRfQlNab3c3dGxEVlRIOEE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 19:12:14 GMT",
-            "sentiment": "neutral",
-            "title_th": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-            "summary_th": "• สำนักข่าว TIKR.com รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "SK hynix's $15 Billion ASML Bet Signals AI Memory Demand Running Past 2028",
-            "source": "BigGo Finance",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XSkQxalAzV01rcWJURUV3S3RTVUduRXpHZlJfMEhodDlWcnFSb1pDcHVnSEhuM1JRcWpKSWhrZl9GVlFCNVRLbFdOWkRZSGxid3RnWmxlUGZ2MXBkTW04Tzc4T2N0Y25UVEpaemtaTi1nV3VOOGc?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 17:35:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "SK hynix's $15 Billion ASML Bet Signals AI Memory Demand Running Past 2028",
-            "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK hynix's $15 Billion ASML Bet Signals AI Memory Demand Running Past 2028'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
-            "ai_analyzed": false
-          },
-          {
-            "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
-            "source": "24/7 Wall St.",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2FETWx5bzNoVkhEV1d6eUpBckxLXzctT0ZYaXA2UDhMSkt5anFJSWxyTkNsZVBycFJ5WEU4ZzlsLWtXTUtlc1FYalFSNGlfTHR4RVptZmcwaTR5UjJQYzVtUkxoMGMwS0JWMkZyZEJDbXdrX3ZiZGlXcndVS2pldzBVM3JRYnZveDdJUUVnb18wc3hVZFc4bTNkNVhYQWpiaVc4Vw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 17:13:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
-            "summary_th": "• สำนักข่าว 24/7 Wall St. รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK Hynix Just Ordered Another $6.9 Billion of ASML Machines'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "all": [
-          {
-            "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-            "source": "Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLV85anFCTXR0Nm1heTJyYVdVUWsxOHNLUzJxSlJJbmdobEg2YXZFdjloY3pkZEU4UEs3OFpUYTNzLU9QaTliQmFTdjRZNldOWW82Mzh4TGFFbUlCY2k0U29LQ0VvUkZxNFA1ejdhaEE3UnJwOVYwMXhLZ1dlbndSeVJ3TjBrbVVJa3hoOVo1R2dFLU5wM3dZaGE1TGlOb1VTa2JOYkVYZEZiWksxM2VVMFYtbnkwWVVkMHlhcmNtcjVUT294bE5WNTIyTEFoN2RPVHNlSTZZR21DWTJkOW1lSkpzNUFveXpmR3J2SXdneTNEMWdDZ1E?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 19:44:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-            "summary_th": "• สำนักข่าว Stocktwits รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
-            "ai_analyzed": false
-          },
-          {
-            "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-            "source": "TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUjJwOVJzMHFaQnJxdmY1MWNCaE1BWlhqOEgzRTFWcW9xTjV1YVU2NGpoUlhoSUQ0ajg4S2Z4VVo0Skl5VWwzYVE4RzJtTDBXZEM5WmVIUXRjbF9wTExFN04zaE9KWXU1Y2ljcHp1ZTVGeERyTzEwZk1kUWZRQjE5TVNRZXMwekpwUmpqbUZSZ0tUQmZ6bUlUR1A3NXNRZlJWOXVoZFNBZXZiYmJtT2xrS1MtZDNMTHgzbE9Hc21yZTE0LUdFVU1iUjdDM2ZNeGFKeEliZnpEeF9wSGlYZ3JReUE2VV96eDFicWE4VndzcGZLOTA1U2pHQUtVVUc0ekRfQlNab3c3dGxEVlRIOEE?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 19:12:14 GMT",
-            "sentiment": "neutral",
-            "title_th": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-            "summary_th": "• สำนักข่าว TIKR.com รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          },
-          {
-            "title": "SK hynix's $15 Billion ASML Bet Signals AI Memory Demand Running Past 2028",
-            "source": "BigGo Finance",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XSkQxalAzV01rcWJURUV3S3RTVUduRXpHZlJfMEhodDlWcnFSb1pDcHVnSEhuM1JRcWpKSWhrZl9GVlFCNVRLbFdOWkRZSGxid3RnWmxlUGZ2MXBkTW04Tzc4T2N0Y25UVEpaemtaTi1nV3VOOGc?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 17:35:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "SK hynix's $15 Billion ASML Bet Signals AI Memory Demand Running Past 2028",
-            "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK hynix's $15 Billion ASML Bet Signals AI Memory Demand Running Past 2028'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
-            "ai_analyzed": false
-          },
-          {
-            "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
-            "source": "24/7 Wall St.",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2FETWx5bzNoVkhEV1d6eUpBckxLXzctT0ZYaXA2UDhMSkt5anFJSWxyTkNsZVBycFJ5WEU4ZzlsLWtXTUtlc1FYalFSNGlfTHR4RVptZmcwaTR5UjJQYzVtUkxoMGMwS0JWMkZyZEJDbXdrX3ZiZGlXcndVS2pldzBVM3JRYnZveDdJUUVnb18wc3hVZFc4bTNkNVhYQWpiaVc4Vw?oc=5",
-            "published": "31 Dec 2026",
-            "raw_date": "Thu, 31 Dec 2026 17:13:00 GMT",
-            "sentiment": "neutral",
-            "title_th": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
-            "summary_th": "• สำนักข่าว 24/7 Wall St. รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK Hynix Just Ordered Another $6.9 Billion of ASML Machines'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-            "ai_analyzed": false
-          }
-        ],
-        "fetch_ok": true
+        "neutral": [],
+        "all": [],
+        "fetch_ok": false
       },
-      "news": [
-        {
-          "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-          "source": "Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLV85anFCTXR0Nm1heTJyYVdVUWsxOHNLUzJxSlJJbmdobEg2YXZFdjloY3pkZEU4UEs3OFpUYTNzLU9QaTliQmFTdjRZNldOWW82Mzh4TGFFbUlCY2k0U29LQ0VvUkZxNFA1ejdhaEE3UnJwOVYwMXhLZ1dlbndSeVJ3TjBrbVVJa3hoOVo1R2dFLU5wM3dZaGE1TGlOb1VTa2JOYkVYZEZiWksxM2VVMFYtbnkwWVVkMHlhcmNtcjVUT294bE5WNTIyTEFoN2RPVHNlSTZZR21DWTJkOW1lSkpzNUFveXpmR3J2SXdneTNEMWdDZ1E?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 19:44:00 GMT",
-          "sentiment": "neutral",
-          "title_th": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-          "summary_th": "• สำนักข่าว Stocktwits รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
-          "ai_analyzed": false
-        },
-        {
-          "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUjJwOVJzMHFaQnJxdmY1MWNCaE1BWlhqOEgzRTFWcW9xTjV1YVU2NGpoUlhoSUQ0ajg4S2Z4VVo0Skl5VWwzYVE4RzJtTDBXZEM5WmVIUXRjbF9wTExFN04zaE9KWXU1Y2ljcHp1ZTVGeERyTzEwZk1kUWZRQjE5TVNRZXMwekpwUmpqbUZSZ0tUQmZ6bUlUR1A3NXNRZlJWOXVoZFNBZXZiYmJtT2xrS1MtZDNMTHgzbE9Hc21yZTE0LUdFVU1iUjdDM2ZNeGFKeEliZnpEeF9wSGlYZ3JReUE2VV96eDFicWE4VndzcGZLOTA1U2pHQUtVVUc0ekRfQlNab3c3dGxEVlRIOEE?oc=5",
-          "published": "31 Dec 2026",
-          "raw_date": "Thu, 31 Dec 2026 19:12:14 GMT",
-          "sentiment": "neutral",
-          "title_th": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-          "summary_th": "• สำนักข่าว TIKR.com รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
-          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
-          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
-          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
-          "ai_analyzed": false
-        }
-      ],
+      "news": [],
       "weight_pct": 0.36462901619684507,
       "alerts": [],
       "rating": {
@@ -3302,7 +2584,7 @@
         "drawdown_root_cause": [],
         "catalyst_timeline": [
           {
-            "period": "ปฏิทินงบ (27 วัน)",
+            "period": "ปฏิทินงบ (26 วัน)",
             "event": "การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต"
           },
           {
@@ -3315,7 +2597,7 @@
           }
         ],
         "wall_street_verdict": "โบรกเกอร์ 38 แห่ง (Buy 32 / Hold 6 / Sell 0) ราคาเป้าหมายเฉลี่ยสถาบันอยู่ที่ $2,318.94 (Upside +71.2%)",
-        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 27 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด",
+        "tailored_roadmap": "วันงบถัดไปอยู่ห่างอีก 26 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด",
         "invalidation_risk": "การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%"
       }
     }
@@ -11033,20 +10315,34 @@
     },
     {
       "time": "2026-12-31",
-      "nav_thb": 1615839.08,
-      "nav_usd": 47399.21,
+      "nav_thb": 1618488.38,
+      "nav_usd": 47476.93,
       "capital_thb": 1266346.93,
       "capital_usd": 37147.17,
-      "stock_thb": 1466391.18,
-      "stock_usd": 43015.29,
+      "stock_thb": 1469040.48,
+      "stock_usd": 43093.0,
       "cash_thb": 149447.9,
       "cash_usd": 4383.92,
-      "profit_thb": 349492.15,
-      "profit_usd": 10252.04,
-      "roi_pct": 27.6
+      "profit_thb": 352141.45,
+      "profit_usd": 10329.76,
+      "roi_pct": 27.81
     },
     {
       "time": "2027-01-01",
+      "nav_thb": 1618488.38,
+      "nav_usd": 47476.93,
+      "capital_thb": 1266346.93,
+      "capital_usd": 37147.17,
+      "stock_thb": 1469040.48,
+      "stock_usd": 43093.0,
+      "cash_thb": 149447.9,
+      "cash_usd": 4383.92,
+      "profit_thb": 352141.45,
+      "profit_usd": 10329.76,
+      "roi_pct": 27.81
+    },
+    {
+      "time": "2027-01-02",
       "nav_thb": 1624089.25,
       "nav_usd": 47641.22,
       "capital_thb": 1266346.93,
@@ -11062,8 +10358,8 @@
   ],
   "wealth_summary": {
     "start_date": "2026-02-02",
-    "end_date": "2027-01-01",
-    "total_days": 334,
+    "end_date": "2027-01-02",
+    "total_days": 335,
     "ath_nav_thb": 1763253.17,
     "ath_date": "2026-11-13",
     "current_nav_thb": 1624089.25,

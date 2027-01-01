@@ -712,7 +712,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
   font-size: 0.78rem;
 }
 </style>
-<nav class="rnav" aria-label="รายงาน"><div class="rnav-top-row"><div class="rnav-links"><a href="portfolio_master.html" class="rnav-link" data-icon="👑">ภาพรวม</a><a href="portfolio_review.html" class="rnav-link active" aria-current="page" data-icon="🩺">สุขภาพพอร์ต</a><a href="portfolio_recovery.html" class="rnav-link" data-icon="🧗">แก้ดอย</a><a href="trades_ledger.html" class="rnav-link" data-icon="📜">รายการซื้อขายทั้งหมด</a><a href="stock_chart.html" class="rnav-link" data-icon="📈">กราฟ</a><a href="watchlist.html" class="rnav-link" data-icon="📋">หุ้นที่สนใจ</a></div></div><div class="rnav-live-bar"><div class="rnav-live-left"><button id="rnav-btn-refresh" class="rnav-refresh-btn" onclick="triggerGlobalRefresh()" title="กดเพื่อดึงราคาตลาดสดทันที"><span id="rnav-refresh-icon" style="display:inline-block; transition:transform 0.6s ease;">🔄</span> <span id="rnav-refresh-text">รีเฟรชราคา</span> <span class="rnav-live-badge">Live</span></button><div class="rnav-int-group" title="อัปเดตราคาหุ้นอัตโนมัติ (5วิ - 60วิ)"><span class="rnav-int-label">⏱️<span class="rnav-int-word"> อัปเดตสด:</span></span><button id="rnav-live-0" class="rnav-int-btn active" onclick="setGlobalLiveInterval(0)">ปิด</button><button id="rnav-live-5" class="rnav-int-btn" onclick="setGlobalLiveInterval(5)">5s</button><button id="rnav-live-15" class="rnav-int-btn" onclick="setGlobalLiveInterval(15)">15s</button><button id="rnav-live-30" class="rnav-int-btn" onclick="setGlobalLiveInterval(30)">30s</button><button id="rnav-live-60" class="rnav-int-btn" onclick="setGlobalLiveInterval(60)">60s</button></div></div><div class="rnav-live-right"><span id="rnav-live-status" class="rnav-status">⚪ อัปเดตด้วยตนเอง</span><span class="rnav-time">อัปเดต: 2027-01-01 07:32</span></div></div></nav>
+<nav class="rnav" aria-label="รายงาน"><div class="rnav-top-row"><div class="rnav-links"><a href="portfolio_master.html" class="rnav-link" data-icon="👑">ภาพรวม</a><a href="portfolio_review.html" class="rnav-link active" aria-current="page" data-icon="🩺">สุขภาพพอร์ต</a><a href="portfolio_recovery.html" class="rnav-link" data-icon="🧗">แก้ดอย</a><a href="trades_ledger.html" class="rnav-link" data-icon="📜">รายการซื้อขายทั้งหมด</a><a href="stock_chart.html" class="rnav-link" data-icon="📈">กราฟ</a><a href="watchlist.html" class="rnav-link" data-icon="📋">หุ้นที่สนใจ</a></div></div><div class="rnav-live-bar"><div class="rnav-live-left"><button id="rnav-btn-refresh" class="rnav-refresh-btn" onclick="triggerGlobalRefresh()" title="กดเพื่อดึงราคาตลาดสดทันที"><span id="rnav-refresh-icon" style="display:inline-block; transition:transform 0.6s ease;">🔄</span> <span id="rnav-refresh-text">รีเฟรชราคา</span> <span class="rnav-live-badge">Live</span></button><div class="rnav-int-group" title="อัปเดตราคาหุ้นอัตโนมัติ (5วิ - 60วิ)"><span class="rnav-int-label">⏱️<span class="rnav-int-word"> อัปเดตสด:</span></span><button id="rnav-live-0" class="rnav-int-btn active" onclick="setGlobalLiveInterval(0)">ปิด</button><button id="rnav-live-5" class="rnav-int-btn" onclick="setGlobalLiveInterval(5)">5s</button><button id="rnav-live-15" class="rnav-int-btn" onclick="setGlobalLiveInterval(15)">15s</button><button id="rnav-live-30" class="rnav-int-btn" onclick="setGlobalLiveInterval(30)">30s</button><button id="rnav-live-60" class="rnav-int-btn" onclick="setGlobalLiveInterval(60)">60s</button></div></div><div class="rnav-live-right"><span id="rnav-live-status" class="rnav-status">⚪ อัปเดตด้วยตนเอง</span><span class="rnav-time">อัปเดต: 2027-01-02 02:27</span></div></div></nav>
 <button id="scroll-to-top" class="scroll-to-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="เลื่อนขึ้นบนสุด" title="เลื่อนขึ้นบนสุด"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
 <script>
 (function() {
@@ -1277,7 +1277,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div class="small text-muted">-14.2%</div>
             </td>
             <td style="text-align: center; white-space: nowrap;">43.9</td>
-            <td><span class="badge badge-rose">🔻 Drawdown (-14.4%)</span> </td>
+            <td><span class="badge badge-rose">🔻 Drawdown (-14.4%)</span> <span class="badge badge-amber">⚠️ งบออกใน 14 วัน</span> </td>
         </tr>
         
         <tr>
@@ -1357,7 +1357,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$1,572.44</strong> <span class='text-emerald small'>(+18.5%)</span></td>
             <td style="text-align: center;">$960 - $1,795</td>
             <td><span class='badge badge-emerald'>Buy 24</span> <span class='badge badge-amber'>Hold 4</span> <span class='badge badge-rose'>Sell 1</span></td>
-            <td><span class='text-muted'>10 Feb 2027 (งบออกใน 41 วัน)</span></td>
+            <td><span class='text-muted'>10 Feb 2027 (งบออกใน 40 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1377,7 +1377,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$385.57</strong> <span class='text-emerald small'>(+37.1%)</span></td>
             <td style="text-align: center;">$300 - $500</td>
             <td><span class='badge badge-emerald'>Buy 57</span> <span class='badge badge-amber'>Hold 10</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>02 Feb 2027 (งบออกใน 33 วัน)</span></td>
+            <td><span class='text-muted'>02 Feb 2027 (งบออกใน 32 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1397,7 +1397,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$12.23</strong> <span class='text-emerald small'>(+49.9%)</span></td>
             <td style="text-align: center;">$7 - $20</td>
             <td><span class='badge badge-emerald'>Buy 21</span> <span class='badge badge-amber'>Hold 5</span> <span class='badge badge-rose'>Sell 2</span></td>
-            <td><span class='text-muted'>28 Jan 2027 (งบออกใน 28 วัน)</span></td>
+            <td><span class='text-muted'>28 Jan 2027 (งบออกใน 27 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1417,7 +1417,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$60.76</strong> <span class='text-emerald small'>(+30.7%)</span></td>
             <td style="text-align: center;">$54 - $71</td>
             <td><span class='badge badge-emerald'>Buy 18</span> <span class='badge badge-amber'>Hold 8</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>15 Jan 2027 (งบออกใน 15 วัน)</span></td>
+            <td><span class='badge badge-rose'>⚠️ 15 Jan 2027 (งบออกใน 14 วัน)</span></td>
         </tr>
         
         <tr>
@@ -1437,7 +1437,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <td style="text-align: right;"><strong>$2,318.94</strong> <span class='text-emerald small'>(+71.2%)</span></td>
             <td style="text-align: center;">$1,950 - $2,859</td>
             <td><span class='badge badge-emerald'>Buy 32</span> <span class='badge badge-amber'>Hold 6</span> <span class='badge badge-rose'>Sell 0</span></td>
-            <td><span class='text-muted'>27 Jan 2027 (งบออกใน 27 วัน)</span></td>
+            <td><span class='text-muted'>27 Jan 2027 (งบออกใน 26 วัน)</span></td>
         </tr>
         
                 </tbody>
@@ -1503,25 +1503,25 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
         <div class="card buy-card" style="border-top: 4px solid var(--bronze);">
             <div class="buy-header">
                 <span class="buy-rank" style="color: var(--bronze);">🥉 อันดับ 3</span>
-                <span class="ticker-pill">BAC</span>
+                <span class="ticker-pill">NOK</span>
             </div>
-            <h4 style="margin: 8px 0 4px 0;">Bank of America Corp ⭐</h4>
-            <p class="text-muted small" style="margin-bottom: 12px;">หนึ่งในธนาคารพาณิชย์และสถาบันสินเชื่อที่ใหญ่ที่สุดในสหรัฐอเมริกา</p>
+            <h4 style="margin: 8px 0 4px 0;">Nokia Oyj ⭐</h4>
+            <p class="text-muted small" style="margin-bottom: 12px;">ผู้ให้บริการโครงสร้างพื้นฐานเครือข่ายโทรคมนาคม อุปกรณ์ส่งสัญญาณ 5G และไฟเบอร์</p>
             <div class="buy-reason-box">
-                💡 <strong>เหตุผลสำหรับมือใหม่:</strong> หุ้นคุณภาพดี พื้นฐานแกร่ง ราคายังต่ำกว่าเส้น 200 วัน รอยืนกลับเหนือเส้นก่อนเพิ่มน้ำหนัก สถาบันให้เป้าหมายมี Upside +30.7%.
+                💡 <strong>เหตุผลสำหรับมือใหม่:</strong> หุ้นคุณภาพดี พื้นฐานแกร่ง ราคายังต่ำกว่าเส้น 200 วัน รอยืนกลับเหนือเส้นก่อนเพิ่มน้ำหนัก สถาบันให้เป้าหมายมี Upside +49.9%.
             </div>
             <div class="grid-2-cols" style="margin-top: 14px; font-size: 0.9rem;">
-                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>3.0%</strong></div>
-                <div><span class="text-muted">ราคาตลาด:</span> <strong>$46.49</strong></div>
+                <div><span class="text-muted">สัดส่วนปัจจุบัน:</span> <strong>4.0%</strong></div>
+                <div><span class="text-muted">ราคาตลาด:</span> <strong>$8.16</strong></div>
             </div>
             <div class="order-box">
                 <div class="order-row">
                     <span>โซนตั้งซื้อ (Limit Order):</span>
-                    <strong class="text-emerald">$44.36 - $45.25</strong>
+                    <strong class="text-emerald">$7.36 - $7.51</strong>
                 </div>
                 <div class="order-row">
                     <span>จุดตัดขาดทุน (SL):</span>
-                    <strong class="text-rose">$45.19</strong>
+                    <strong class="text-rose">$7.74</strong>
                 </div>
             </div>
         </div>
@@ -1536,6 +1536,11 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
         <div class="forbidden-item">
             <span class="badge badge-rose">❌ ห้ามซื้อ LLY</span>
             <div><strong>Eli Lilly and Company:</strong> สัดส่วนในพอร์ตสูงเกินเกณฑ์ความปลอดภัยแล้ว (85.4%) ห้ามซื้อเพิ่มเพื่อป้องกันความเสี่ยงกระจุกตัว ให้ถือรันเทรนด์.</div>
+        </div>
+        
+        <div class="forbidden-item">
+            <span class="badge badge-rose">❌ ห้ามซื้อ BAC</span>
+            <div><strong>Bank of America Corp:</strong> วันประกาศงบการเงินใกล้เข้ามาในอีก 14 วัน (15 Jan 2027) มีความเสี่ยง Gap ผันผวน ห้ามซื้อเพิ่มก่อนวันงบออก.</div>
         </div>
         
         </div>
@@ -1583,7 +1588,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (41 วัน)</span>
+                <span class="timeline-step-badge">ปฏิทินงบ (40 วัน)</span>
                 <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
@@ -1632,11 +1637,11 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
                 <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
                     <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[TIKR.com]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy?</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2lNbjNCbi1UUEhuekpablZHSURJV3pURTBCS3lBdkh6Qzd6T3AyaDJGQ3A4SHVWbWZvdldDZS1sM19iMU9pMVZsMlVDdldkRnlpdmJnN1JlNGo5cXN4UXc3NkhBNWVxeDRLbkF6dVIxRlh6R0RUOTFlUkxUS3BDNm83U0NNU2xTYXlvSnd0Q21CNGp5ZF9MeTJWNG1EbWJCZnpiT2Rmal9UaVBPUEt3UnFjRml5LXNYeG03SUl2Rm5iM0xKek9RWjV3?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Eli Lilly Is at “About 5% of the Total Addressable Market” in Obesity and Diabetes, per Tengler. Time to Buy? ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li></ul>
+                    <ul class="cat-list"><li><span class='text-muted'>ยังไม่มีข่าวด้านบวกโดดเด่นในสัปดาห์นี้.</span></li></ul>
                 </div>
                 <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
                     <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[Traders Union]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEswdDFpckNkUTBlTGtyTHdpMjNWWEtPRm4wWXVPcm0tQkpMeVF4X3FFdTNsWEVOdGtMQmY1N3NtTXpHYmhuQXE3dzVHaDFYTnhaVGxjZkdBcWpobHBQaG0yRzB2VXRNNF9xdy1JUDY3cS04T0Q2TklCeng5S1pjcnlFd1NtTjZlUkJz?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Eli Lilly stock overbought Stochastic RSI signals risk of near-term pullback: weekly analysis ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li><li style='margin-bottom: 8px;'><strong class='source-tag'>[kalkine.com]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMixAFBVV95cUxNUF9WbVYzZm8yMnFfdklSc2YwekhyZmZ1bVBaRVU2T0hrQjBwcG0yRzUxVGFOblMwQ1EzQ2FWMXRWMTlyUzFqUVdUZ3NwX2p4VkZ6eTdLNFNNQkJ0UktwUWxQSFRzWmZYWUlKTi1GVlN1NC1PazhoTE9uUGNqanI1R3ZBNXFOUUdVbEFLQkNYeXdKWE5pX3FpdWQxOEZfTlZmTUxBLVplVVd1aDlkYVlvc09NWTIySkp2YVZaNVlwMUpOMWU4?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Eli Lilly (NYSE:LLY) Stock Edges Lower Premarket as Futures Slip on Final Trading Day of 2026 ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li></ul>
+                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
                 </div>
             </div>
 
@@ -1651,7 +1656,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 41 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
+                    วันงบถัดไปอยู่ห่างอีก 40 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
@@ -1697,7 +1702,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (33 วัน)</span>
+                <span class="timeline-step-badge">ปฏิทินงบ (32 วัน)</span>
                 <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
@@ -1746,7 +1751,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
             <div class="grid-2-cols" style="gap: 14px; margin-bottom: 18px;">
                 <div class="bull-box" style="background: rgba(16, 185, 129, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(16, 185, 129, 0.2);">
                     <div class="cat-label text-emerald fw-bold small" style="margin-bottom: 8px;">🟢 พาดหัวข่าวจริงเชิงบวกและปัจจัยหนุน (Positive News):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[Nasdaq]</strong> <span style='font-weight: 600; color: #f1f5f9;'>3 Tech Giants to Buy in January and Hold for 20 Years</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJNdV9qc0pGWUpIZnV5OHBjbFNrRzZ5dTRMV1J5Q2NweE9pLWVFeUFBVXM4QmQ0UG50RVlHRDhvVGVaQXpuY3MxWk1DeTlnX2hhVlVVcnFvNlhSTnQ4RkEzZnczMWNzNVhnQkVSX1VHeUFqSlVMUHNLM29yaU5JMw?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>3 Tech Giants to Buy in January and Hold for 20 Years ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li><li style='margin-bottom: 8px;'><strong class='source-tag'>[The Motley Fool]</strong> <span style='font-weight: 600; color: #f1f5f9;'>3 Tech Giants to Buy in January and Hold for 20 Years</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjE3dmtWbjRQckdveFEwUDJzeDZ6S3pSbnNpQldRU01kWWx4bU1ZQmx5em4ybUhQcE9naFJHVXE4ZTZVNW8wbUd2MGduYVIzV0FaWVJFVWlzQkVWUUFkeGF6MkRKckRpeG9GYTNncVBQRnFFUFNhNkJFc1M4UnU5RDZsV2RCM000NEN4bmh6SEtvVjBkU3BkaS1sTHE?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>3 Tech Giants to Buy in January and Hold for 20 Years ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li></ul>
+                    <ul class="cat-list"><li><span class='text-muted'>ยังไม่มีข่าวด้านบวกโดดเด่นในสัปดาห์นี้.</span></li></ul>
                 </div>
                 <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
                     <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
@@ -1765,7 +1770,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 33 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
+                    วันงบถัดไปอยู่ห่างอีก 32 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%
@@ -1811,7 +1816,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">รอบประกาศงบถัดไป (28 วัน)</span>
+                <span class="timeline-step-badge">รอบประกาศงบถัดไป (27 วัน)</span>
                 <div class="timeline-step-desc">ประกาศผลประกอบการไตรมาส 3: ตัวชี้ขาด Gross Margin และคำสั่งซื้อ Network Infrastructure</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะกลาง (1-3 เดือน)</span>
@@ -1864,7 +1869,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 </div>
                 <div class="bear-box" style="background: rgba(244, 63, 94, 0.04); padding: 14px; border-radius: var(--radius-sm); border: 1px solid rgba(244, 63, 94, 0.2);">
                     <div class="cat-label text-rose fw-bold small" style="margin-bottom: 8px;">🔴 พาดหัวข่าวจริงที่ต้องระวังและความเสี่ยง (Risk Factors):</div>
-                    <ul class="cat-list"><li style='margin-bottom: 8px;'><strong class='source-tag'>[MarketBeat]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell?</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUk4T1B3NmlEVFItdEdQV1JkWXBGd1MycjktMmhuNGFGUjJSYUZsWnJBT1RwWWxRSWZGN0lQdVdjVko0T1gza1cxQ2FWQWhTNEItNk1wTVMxLW9mNDAxRWVRUEVVekIyeEUxSTI5OWIydXFlSDhONGtkNndEOTRYVktsVl9mMXBZakpTUmlKUlZYNlJjMmxWbVUyYWtpQjFkLUY1Qg?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Nokia (NYSE:NOK) Stock Falls 1.4% - Time to Sell? ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li><li style='margin-bottom: 8px;'><strong class='source-tag'>[FourWeekMBA]</strong> <span style='font-weight: 600; color: #f1f5f9;'>Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt</span> <span class='badge badge-neutral' style='font-size:0.7rem; color:#94a3b8; background:rgba(148,163,184,0.12); border:1px solid rgba(148,163,184,0.25); vertical-align:middle;'>heuristic</span><div class='small' style='color: #94a3b8; margin-top: 2px; padding-left: 2px;'>↳ <a href='https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRS04VFYzSHhrTjFOWmR3SlJZczE0RHZraTN2c1dSMG9Rb2VJdFN3Vkk5dzNIaWcwRnVsblJrSXNYaGJVQmlEazA1dGZPZ1VhbERTYjhRZVVJekRFbWFlaHNaMUtHUVFpQk5hUw?oc=5' target='_blank' rel='noopener noreferrer' class='news-headline-link' title='คลิกเพื่ออ่านข่าวต้นฉบับ'>Nokia Stock (NOK): 95 Cents Cash a Share, 46 Cents Debt ↗</a> <span class='text-muted small'>(31 Dec 2026)</span></div></li></ul>
+                    <ul class="cat-list"><li><span class='text-muted'>ไม่มีข่าวร้ายรุนแรงในระยะสั้น.</span></li></ul>
                 </div>
             </div>
 
@@ -1879,7 +1884,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    กำไรสุทธิ YoY -6.7%. วันงบถัดไปอยู่ห่างอีก 28 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ให้ถือรอประเมินตัวเลขจริง หากกราฟยืนเหนือแนวรับเส้น 200 วัน ($10.43) ได้ จึงรอจังหวะ Rebound Exit ปิดความเสี่ยงที่จุดคุ้มทุน $10.62
+                    กำไรสุทธิ YoY -6.7%. วันงบถัดไปอยู่ห่างอีก 27 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ให้ถือรอประเมินตัวเลขจริง หากกราฟยืนเหนือแนวรับเส้น 200 วัน ($10.43) ได้ จึงรอจังหวะ Rebound Exit ปิดความเสี่ยงที่จุดคุ้มทุน $10.62
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> หากงบ Q3 ชะลอตัวลงเกินคาดและราคาหลุดจุดตัดขาดทุน (หลุดแนวรับโครงสร้างหลัก) ต้องพิจารณา Cut Loss เพื่อปกป้องเงินต้นส่วนใหญ่
@@ -1993,7 +1998,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 15 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. เนื่องจากราคาซื้อขายต่ำกว่าเป้าหมายต่ำสุดของสถาบัน จึงติดตามจังหวะดีดตัวทางเทคนิคหรือพิจารณาตามแผนแนวรับสำคัญ
+                    มีวันงบออกในอีก 14 วัน จึง 'ห้ามถัวเด็ดขาดก่อนงบออก' เพราะอาจเกิด Gap งบ. เนื่องจากราคาซื้อขายต่ำกว่าเป้าหมายต่ำสุดของสถาบัน จึงติดตามจังหวะดีดตัวทางเทคนิคหรือพิจารณาตามแผนแนวรับสำคัญ
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> หากราคาปิดหลุดแนวรับ Stop-Loss และมีปัจจัยเสี่ยงเศรษฐกิจถดถอยรุนแรง (Hard Landing) จนหนี้เสียพุ่ง ให้ลดขนาดสถานะลงครึ่งหนึ่ง
@@ -2039,7 +2044,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                 <div style="font-size: 0.88rem; font-weight: 700; color: #cbd5e1; margin-bottom: 10px;">📅 ปฏิทินตัวเร่งราคาและปัจจัยสำคัญตามช่วงเวลา (Catalyst Timeline):</div>
                 <div class="timeline-strip">
                     <div class="timeline-step">
-                <span class="timeline-step-badge">ปฏิทินงบ (27 วัน)</span>
+                <span class="timeline-step-badge">ปฏิทินงบ (26 วัน)</span>
                 <div class="timeline-step-desc">การแถลงงบการเงินและทิศทางคำสั่งซื้อในอนาคต</div>
             </div><div class="timeline-step">
                 <span class="timeline-step-badge">ระยะ 1-3 เดือน</span>
@@ -2107,7 +2112,7 @@ table td, table th, .kpi-value, .wealth-hud-val, .wealth-hud-sub,
                     </button>
                 </div>
                 <div style="font-size: 0.95rem; color: #ffffff; line-height: 1.55; margin-bottom: 10px;">
-                    วันงบถัดไปอยู่ห่างอีก 27 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
+                    วันงบถัดไปอยู่ห่างอีก 26 วัน ไม่มีความเสี่ยงเรื่องงบตกใจในระยะสั้น. ติดตามกรอบแนวรับแนวต้านสำคัญทางเทคนิค และปฏิบัติตามวินัย Stop-Loss อย่างเคร่งครัด
                 </div>
                 <div style="font-size: 0.85rem; color: #fca5a5; background: rgba(244, 63, 94, 0.08); padding: 8px 12px; border-radius: 6px; border-left: 3px solid var(--rose);">
                     🛑 <strong>สัญญาณเตือนภัย / จุดระวัง (Invalidation Risk):</strong> การปิดหลุดแนวรับโครงสร้างหลัก หรือตัวเลขอัตรากำไรสุทธิชะลอตัวลงเกิน 20%

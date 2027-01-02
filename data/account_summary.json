@@ -4,7 +4,7 @@
   "account_no": "2081682995",
   "fx_rate": 34.09,
   "fx_source": "live",
-  "updated_at": "2027-01-02 02:26:22",
+  "updated_at": "2027-01-02 07:42:28",
   "net_injected_capital_thb": 1266346.93,
   "gross_deposits_thb": 1385000.0,
   "transfer_out_thb": 50000.0,
@@ -1400,11 +1400,154 @@
         "ticker": "LLY",
         "bullish": [],
         "bearish": [],
-        "neutral": [],
-        "all": [],
-        "fetch_ok": false
+        "neutral": [
+          {
+            "title": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+            "source": "BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMLTdxbExqel9mMkhBcmlDeFBocTZRMVdOS0VxMnEwZmxvb2V4bkVoWGpVLVdQaWVJeXdEMUtHanU1T1U4d1M3VTFhcjF1QVlpMnRIbEFZbHpVMVNrTXllY1lZQU5NM2FjT19GMVU5Qnc5OElhU0E?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 17:35:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+            "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFFHbzZYbEdyUFVlem1RUWxBUWROTmNQR29pWGxTdEpZUmJoNUFpeXRtMGdteW4xbl81bTdJWmpuOXJFZ24tQlZyU0hlY01JMHNMM0RiQ1NTRG41LUEyVkVUWG9aUHRHOXQweXgzelBYOEM2WFE0LTI2eU81dUtxOE9mOER1UC1HdHo3aTExeUdHQWtQVkdnUg?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 17:01:02 GMT",
+            "sentiment": "neutral",
+            "title_th": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "source": "24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkc0SEU5TndWZ3NScXNYRkJLVUlqYy1UQjNIM3FfU3JNUktfTkYtZUxpc3FCMnhKY2RDa2Myd1NHVzFmUXBMWjJyMzdSdFFpWGFEYmpxeUtyOXRsR29NN1VNX2FZcERvZkJ6bmpONFN5WnFzbDl4Q08ybG5oT0E2ZnBtMlJ0bkxQVVNHSFZ2NEdKZ2c1NGpuSWVwSngxX3UtQlBTcEVnVUt0NndCNnJ2dEgxY3h1LW1vNllNWUR3?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 17:01:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "summary_th": "• สำนักข่าว 24/7 Wall St. รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "How Johnson & Johnson Stacks Up Against Eli Lilly and Company And Merck",
+            "source": "Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVNDOXgzSmNONnFJVExwbE1JMHpMZ3BuRGpwbTNYVXV6ZjdhX2pHWUVxaXAzNmR1UGFXZENudW5RYi1ub0VyMTVCRG02QUJrbTd0cmlwSU93NTJSaHI2bXdEdml5NnA5bXpDX09yZVZZak04M283dXNhWXRDZ2pRZUpOclh3LTVlekttUnVCaVhxYm5IV09XWlVSbWJJblFmakdEay1IRmtXdHQtSkp2Ukh0eU4?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 15:31:18 GMT",
+            "sentiment": "neutral",
+            "title_th": "How Johnson & Johnson Stacks Up Against Eli Lilly and Company And Merck",
+            "summary_th": "• สำนักข่าว Benzinga รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'How Johnson & Johnson Stacks Up Against Eli Lilly and Company And Merck'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "all": [
+          {
+            "title": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+            "source": "BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMLTdxbExqel9mMkhBcmlDeFBocTZRMVdOS0VxMnEwZmxvb2V4bkVoWGpVLVdQaWVJeXdEMUtHanU1T1U4d1M3VTFhcjF1QVlpMnRIbEFZbHpVMVNrTXllY1lZQU5NM2FjT19GMVU5Qnc5OElhU0E?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 17:35:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+            "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFFHbzZYbEdyUFVlem1RUWxBUWROTmNQR29pWGxTdEpZUmJoNUFpeXRtMGdteW4xbl81bTdJWmpuOXJFZ24tQlZyU0hlY01JMHNMM0RiQ1NTRG41LUEyVkVUWG9aUHRHOXQweXgzelBYOEM2WFE0LTI2eU81dUtxOE9mOER1UC1HdHo3aTExeUdHQWtQVkdnUg?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 17:01:02 GMT",
+            "sentiment": "neutral",
+            "title_th": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "source": "24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkc0SEU5TndWZ3NScXNYRkJLVUlqYy1UQjNIM3FfU3JNUktfTkYtZUxpc3FCMnhKY2RDa2Myd1NHVzFmUXBMWjJyMzdSdFFpWGFEYmpxeUtyOXRsR29NN1VNX2FZcERvZkJ6bmpONFN5WnFzbDl4Q08ybG5oT0E2ZnBtMlJ0bkxQVVNHSFZ2NEdKZ2c1NGpuSWVwSngxX3UtQlBTcEVnVUt0NndCNnJ2dEgxY3h1LW1vNllNWUR3?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 17:01:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+            "summary_th": "• สำนักข่าว 24/7 Wall St. รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "How Johnson & Johnson Stacks Up Against Eli Lilly and Company And Merck",
+            "source": "Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVNDOXgzSmNONnFJVExwbE1JMHpMZ3BuRGpwbTNYVXV6ZjdhX2pHWUVxaXAzNmR1UGFXZENudW5RYi1ub0VyMTVCRG02QUJrbTd0cmlwSU93NTJSaHI2bXdEdml5NnA5bXpDX09yZVZZak04M283dXNhWXRDZ2pRZUpOclh3LTVlekttUnVCaVhxYm5IV09XWlVSbWJJblFmakdEay1IRmtXdHQtSkp2Ukh0eU4?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 15:31:18 GMT",
+            "sentiment": "neutral",
+            "title_th": "How Johnson & Johnson Stacks Up Against Eli Lilly and Company And Merck",
+            "summary_th": "• สำนักข่าว Benzinga รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'How Johnson & Johnson Stacks Up Against Eli Lilly and Company And Merck'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "fetch_ok": true
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+          "source": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMLTdxbExqel9mMkhBcmlDeFBocTZRMVdOS0VxMnEwZmxvb2V4bkVoWGpVLVdQaWVJeXdEMUtHanU1T1U4d1M3VTFhcjF1QVlpMnRIbEFZbHpVMVNrTXllY1lZQU5NM2FjT19GMVU5Qnc5OElhU0E?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 17:35:00 GMT",
+          "sentiment": "neutral",
+          "title_th": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+          "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+          "ai_analyzed": false
+        },
+        {
+          "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFFHbzZYbEdyUFVlem1RUWxBUWROTmNQR29pWGxTdEpZUmJoNUFpeXRtMGdteW4xbl81bTdJWmpuOXJFZ24tQlZyU0hlY01JMHNMM0RiQ1NTRG41LUEyVkVUWG9aUHRHOXQweXgzelBYOEM2WFE0LTI2eU81dUtxOE9mOER1UC1HdHo3aTExeUdHQWtQVkdnUg?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 17:01:02 GMT",
+          "sentiment": "neutral",
+          "title_th": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+          "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ LLY ในประเด็น 'Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+          "ai_analyzed": false
+        }
+      ],
       "weight_pct": 85.3809518325908,
       "alerts": [
         "🚨 Extreme Concentration (85.4%)"
@@ -1687,13 +1830,157 @@
       },
       "catalysts": {
         "ticker": "GOOGL",
-        "bullish": [],
+        "bullish": [
+          {
+            "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "source": "The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUFvNlVzR2RCbzNXM2twREx0S09ZS2JKU1JPZWxRZEZFRmc2T1JfU0N6Yjl5eV9aNTNxdXRFVTVtMWhKbGY4dHY4anJHSzM3ZDdBeTlTYzFPS2xtNWpvaktMSE9QbE1Pc2xxalVkTC00UVNiQTR5R2U5VWIyem5xS2ZkQWZoOG8wSXlqMXp1TEMyaTJ2RGJ1X0ctemNfNkJCNjhSWmNVaUhObXdKZXE1UE1yVHR0ZGRjUHZWd1ktZDhaN0c4U0RKUVd0RF83UWpzVS1qZ0c2QlBaaGhIdW5YNVdYZ2xEcFd2eUF1MVlpb3MwZlVuQzNsZGt6cw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 21:05:50 GMT",
+            "sentiment": "bullish",
+            "title_th": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "summary_th": "• สำนักข่าว The Globe and Mail รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น 'The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การรายงานงบการเงินและตัวเลขกำไรต่อหุ้น (EPS) เทียบกับที่นักวิเคราะห์ Wall Street คาดการณ์ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "รายงานผลประกอบการและตัวเลขทางการเงิน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjVVUGg3N0NRNGcxYmhFY3R6c0tyLXJmMEY3TFhycG12X09SS2wzZjZQaGhOdE8wVVE4YW5pcUVNZm5mTDR3dUN4cDdUdEtQVWNxbXJwTDJuRUhLS2IxVnVaanpLNGxjQ2M1dF9jMVJObE0xYi1IbTE1VFJsYzJMMlFpWElFSG9xNDFzRU9LTVBXLUtiSEpxRWhB?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 20:32:13 GMT",
+            "sentiment": "bullish",
+            "title_th": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น 'The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การรายงานงบการเงินและตัวเลขกำไรต่อหุ้น (EPS) เทียบกับที่นักวิเคราะห์ Wall Street คาดการณ์ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "รายงานผลประกอบการและตัวเลขทางการเงิน",
+            "ai_analyzed": false
+          }
+        ],
         "bearish": [],
-        "neutral": [],
-        "all": [],
-        "fetch_ok": false
+        "neutral": [
+          {
+            "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "source": "The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN2Q0NmtLSGczMW5WNGJMeG9ndkFUMEwtZlNUS01rUm5UMzBsbjhpanpUa3RBOURheFQwWnZWaUFPVlRtbGJPb0pUZmd2MERXNEhIQ1VHanhKWUhCNGdvMkdXTUl4dndNZFB5V0pxTjBVNUpLQVZueU92MVAxNDhsVkxnUFZLdlBYTzJFUDdNUGJrOWpWLTlnNUlXanJjamR5Q3VaeXV6WlFLTGpzV2tuUkpOWGJRMk03Zi1oc3RGSXc4bGF2Vk5vMVBnN2h5NHoxT3RyUTVDbGFuZ0luQm1HTWh3b2QwdzNVenZ4TmdCS3BFbWwycThIQm93?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 19:20:36 GMT",
+            "sentiment": "neutral",
+            "title_th": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "summary_th": "• สำนักข่าว The Globe and Mail รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "source": "Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnBMUjgtbmt5enJsZ2xnY1pTQmdjOVJvVHFJSUdTVEJ2Q3FLQ2dJXzNQbGhLWWVwQmV5NHpCX1hHNUtabEZXWmc4cXhWdUF0WE5lQTVScGJyZGJUbnQtTUE5N1A2V3hvQVNnQmpiZmM4MTZKc1RUZVFXQ0VUWGFjRWFKWmpZMklFQjlfZF83Tm1ndU8ya3Ztazd1Yw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 19:20:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "summary_th": "• สำนักข่าว Nasdaq รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+            "ai_analyzed": false
+          }
+        ],
+        "all": [
+          {
+            "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "source": "The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUFvNlVzR2RCbzNXM2twREx0S09ZS2JKU1JPZWxRZEZFRmc2T1JfU0N6Yjl5eV9aNTNxdXRFVTVtMWhKbGY4dHY4anJHSzM3ZDdBeTlTYzFPS2xtNWpvaktMSE9QbE1Pc2xxalVkTC00UVNiQTR5R2U5VWIyem5xS2ZkQWZoOG8wSXlqMXp1TEMyaTJ2RGJ1X0ctemNfNkJCNjhSWmNVaUhObXdKZXE1UE1yVHR0ZGRjUHZWd1ktZDhaN0c4U0RKUVd0RF83UWpzVS1qZ0c2QlBaaGhIdW5YNVdYZ2xEcFd2eUF1MVlpb3MwZlVuQzNsZGt6cw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 21:05:50 GMT",
+            "sentiment": "bullish",
+            "title_th": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "summary_th": "• สำนักข่าว The Globe and Mail รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น 'The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การรายงานงบการเงินและตัวเลขกำไรต่อหุ้น (EPS) เทียบกับที่นักวิเคราะห์ Wall Street คาดการณ์ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "รายงานผลประกอบการและตัวเลขทางการเงิน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjVVUGg3N0NRNGcxYmhFY3R6c0tyLXJmMEY3TFhycG12X09SS2wzZjZQaGhOdE8wVVE4YW5pcUVNZm5mTDR3dUN4cDdUdEtQVWNxbXJwTDJuRUhLS2IxVnVaanpLNGxjQ2M1dF9jMVJObE0xYi1IbTE1VFJsYzJMMlFpWElFSG9xNDFzRU9LTVBXLUtiSEpxRWhB?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 20:32:13 GMT",
+            "sentiment": "bullish",
+            "title_th": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น 'The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การรายงานงบการเงินและตัวเลขกำไรต่อหุ้น (EPS) เทียบกับที่นักวิเคราะห์ Wall Street คาดการณ์ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "รายงานผลประกอบการและตัวเลขทางการเงิน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "source": "The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN2Q0NmtLSGczMW5WNGJMeG9ndkFUMEwtZlNUS01rUm5UMzBsbjhpanpUa3RBOURheFQwWnZWaUFPVlRtbGJPb0pUZmd2MERXNEhIQ1VHanhKWUhCNGdvMkdXTUl4dndNZFB5V0pxTjBVNUpLQVZueU92MVAxNDhsVkxnUFZLdlBYTzJFUDdNUGJrOWpWLTlnNUlXanJjamR5Q3VaeXV6WlFLTGpzV2tuUkpOWGJRMk03Zi1oc3RGSXc4bGF2Vk5vMVBnN2h5NHoxT3RyUTVDbGFuZ0luQm1HTWh3b2QwdzNVenZ4TmdCS3BFbWwycThIQm93?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 19:20:36 GMT",
+            "sentiment": "neutral",
+            "title_th": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "summary_th": "• สำนักข่าว The Globe and Mail รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "source": "Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnBMUjgtbmt5enJsZ2xnY1pTQmdjOVJvVHFJSUdTVEJ2Q3FLQ2dJXzNQbGhLWWVwQmV5NHpCX1hHNUtabEZXWmc4cXhWdUF0WE5lQTVScGJyZGJUbnQtTUE5N1A2V3hvQVNnQmpiZmM4MTZKc1RUZVFXQ0VUWGFjRWFKWmpZMklFQjlfZF83Tm1ndU8ya3Ztazd1Yw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 19:20:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+            "summary_th": "• สำนักข่าว Nasdaq รายงานสถานการณ์ทั่วไปของ GOOGL ในประเด็น 'Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+            "ai_analyzed": false
+          }
+        ],
+        "fetch_ok": true
       },
-      "news": [],
+      "news": [
+        {
+          "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+          "source": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUFvNlVzR2RCbzNXM2twREx0S09ZS2JKU1JPZWxRZEZFRmc2T1JfU0N6Yjl5eV9aNTNxdXRFVTVtMWhKbGY4dHY4anJHSzM3ZDdBeTlTYzFPS2xtNWpvaktMSE9QbE1Pc2xxalVkTC00UVNiQTR5R2U5VWIyem5xS2ZkQWZoOG8wSXlqMXp1TEMyaTJ2RGJ1X0ctemNfNkJCNjhSWmNVaUhObXdKZXE1UE1yVHR0ZGRjUHZWd1ktZDhaN0c4U0RKUVd0RF83UWpzVS1qZ0c2QlBaaGhIdW5YNVdYZ2xEcFd2eUF1MVlpb3MwZlVuQzNsZGt6cw?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 21:05:50 GMT",
+          "sentiment": "bullish",
+          "title_th": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+          "summary_th": "• สำนักข่าว The Globe and Mail รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น 'The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การรายงานงบการเงินและตัวเลขกำไรต่อหุ้น (EPS) เทียบกับที่นักวิเคราะห์ Wall Street คาดการณ์ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+          "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+          "topic": "รายงานผลประกอบการและตัวเลขทางการเงิน",
+          "ai_analyzed": false
+        },
+        {
+          "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjVVUGg3N0NRNGcxYmhFY3R6c0tyLXJmMEY3TFhycG12X09SS2wzZjZQaGhOdE8wVVE4YW5pcUVNZm5mTDR3dUN4cDdUdEtQVWNxbXJwTDJuRUhLS2IxVnVaanpLNGxjQ2M1dF9jMVJObE0xYi1IbTE1VFJsYzJMMlFpWElFSG9xNDFzRU9LTVBXLUtiSEpxRWhB?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 20:32:13 GMT",
+          "sentiment": "bullish",
+          "title_th": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+          "summary_th": "• สำนักข่าว Yahoo Finance รายงานข่าวเชิงบวกต่อ GOOGL ในประเด็น 'The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การรายงานงบการเงินและตัวเลขกำไรต่อหุ้น (EPS) เทียบกับที่นักวิเคราะห์ Wall Street คาดการณ์ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+          "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+          "topic": "รายงานผลประกอบการและตัวเลขทางการเงิน",
+          "ai_analyzed": false
+        }
+      ],
       "weight_pct": 7.325369592545209,
       "alerts": [
         "🔻 Drawdown (-17.7%)"
@@ -1963,13 +2250,157 @@
       },
       "catalysts": {
         "ticker": "NOK",
-        "bullish": [],
+        "bullish": [
+          {
+            "title": "NOK Stock Rises Overnight: Analyst Calls Nokia AI Optical Dark Horse Trading At 'Conservative Valuation'",
+            "source": "Stocktwits",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdFJQS1pVMWp1SWFUVnRyM1ZwTF9ueVB3YjZRdUNhbFpFWWwwTmdWWjE1NnVlbXJHMHRDUlNpOHJZR2VBR1M3eU1GWW1hbk04cmItZG8ya3FqYldXYWpjZDZlSlR2Q1hXUG10ZVNwQWNod1V0WEZkc2dXb3ZENHVKaGF6WmVzQ3NGRHNfWDFIRW1kRUtkV0ZUamJWTmpkYkN4TU5BbnB5OWM1RzdLWWZ3MTVFLWRTcC1lS3BKWTNVN2lRajgxbksxSFhmelF2UWRnbjhreHBiaEdvc08yTmwwUTBaLW1BRHNRQWxoWVVfQm9mREh5aFhoTw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 06:25:10 GMT",
+            "sentiment": "bullish",
+            "title_th": "NOK Stock Rises Overnight: Analyst Calls Nokia AI Optical Dark Horse Trading At 'Conservative Valuation'",
+            "summary_th": "• สำนักข่าว Stocktwits รายงานข่าวเชิงบวกต่อ NOK ในประเด็น 'NOK Stock Rises Overnight: Analyst Calls Nokia AI Optical Dark Horse Trading At 'Conservative Valuation''.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
+            "ai_analyzed": false
+          }
+        ],
         "bearish": [],
-        "neutral": [],
-        "all": [],
-        "fetch_ok": false
+        "neutral": [
+          {
+            "title": "Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?",
+            "source": "Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN25XeTdXZG1Xa2JXbUJHczBHT2FpYWJsdS1UX0xVRDVVeThUT1NacFlOMkVXUng0b1pOSkZKVnhMSENORUk1R19OOEVJR3ZVaWQ2cUtnSWtKTUh4ZVBuWGZVSnNzcXpyNFlFWjRSTEdWNjF4RUpsXzI5dUdvaGZhbmtZMjFVS200cG5vZHFrbkplNlVwUDNEUGdpblIyR05BcXhlajRnT3lvZDJXenVjU19HZzg1V1FodGI4WWFwX1ExdnI2YTM0WtIBzgFBVV95cUxQbkV0YjBpZGV6RUUxYm94V3Y3NnkxWEZFV2t6Y2pFd1hhMXJSYXNRcV8tdjlMeTdGaGlYTTN4dWdiTkNhem1PT2hlRjdVQ0lzdnBZa05ENXh2WmZyd3N2WkplNGw4S3YtVGh0ZUt0U0xoNTRtZmdqczQ5RlVOSlJ2YmJDWThEMHBzVGQ4VUJISGgyblg1Z1RWakFPMldxMHp3ZERIcm8zUkd4QTZtbS01aENJQ2hFQ25KSFN2SGJia1VzeVlqY3dnTzRJcEE4dw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 23:11:15 GMT",
+            "sentiment": "neutral",
+            "title_th": "Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?",
+            "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60",
+            "source": "FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUlvVU52NnByZmNkT09TZXNtR252eW9pOVBvclpnOHh5MEg3dFpNZWpUWG8wUDQxZm9lZVRna29PNDZsUTVqNHBlRTliR0s2TTNtbFJWNXNaQjVHOEdGOVlqV3lVZ2JRTjZjZzJPeWU0NHVjbEJtM0g5Nk1vNHBsRzFXcw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 11:23:16 GMT",
+            "sentiment": "neutral",
+            "title_th": "Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60",
+            "summary_th": "• สำนักข่าว FourWeekMBA รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
+            "source": "Coingecko",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUV2OG0yMXMtbGRaYlk4dnJuYjc5cVZpZDVUNzBqQ2ZxTGJWdVQ3NVlOMGJpS1I2dDAzUUVLbHdzQnZBUXMyb3FsXzI4ZE4yRlVpbVZYYjFWUEVuMmhGdnFYTW01Zl9oTDA2OTY2Qm5aeDFiMHNpZTZiTEN1U2k2dEJMNA?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 11:33:59 GMT",
+            "sentiment": "neutral",
+            "title_th": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
+            "summary_th": "• สำนักข่าว Coingecko รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "all": [
+          {
+            "title": "Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?",
+            "source": "Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN25XeTdXZG1Xa2JXbUJHczBHT2FpYWJsdS1UX0xVRDVVeThUT1NacFlOMkVXUng0b1pOSkZKVnhMSENORUk1R19OOEVJR3ZVaWQ2cUtnSWtKTUh4ZVBuWGZVSnNzcXpyNFlFWjRSTEdWNjF4RUpsXzI5dUdvaGZhbmtZMjFVS200cG5vZHFrbkplNlVwUDNEUGdpblIyR05BcXhlajRnT3lvZDJXenVjU19HZzg1V1FodGI4WWFwX1ExdnI2YTM0WtIBzgFBVV95cUxQbkV0YjBpZGV6RUUxYm94V3Y3NnkxWEZFV2t6Y2pFd1hhMXJSYXNRcV8tdjlMeTdGaGlYTTN4dWdiTkNhem1PT2hlRjdVQ0lzdnBZa05ENXh2WmZyd3N2WkplNGw4S3YtVGh0ZUt0U0xoNTRtZmdqczQ5RlVOSlJ2YmJDWThEMHBzVGQ4VUJISGgyblg1Z1RWakFPMldxMHp3ZERIcm8zUkd4QTZtbS01aENJQ2hFQ25KSFN2SGJia1VzeVlqY3dnTzRJcEE4dw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 23:11:15 GMT",
+            "sentiment": "neutral",
+            "title_th": "Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?",
+            "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60",
+            "source": "FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUlvVU52NnByZmNkT09TZXNtR252eW9pOVBvclpnOHh5MEg3dFpNZWpUWG8wUDQxZm9lZVRna29PNDZsUTVqNHBlRTliR0s2TTNtbFJWNXNaQjVHOEdGOVlqV3lVZ2JRTjZjZzJPeWU0NHVjbEJtM0g5Nk1vNHBsRzFXcw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 11:23:16 GMT",
+            "sentiment": "neutral",
+            "title_th": "Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60",
+            "summary_th": "• สำนักข่าว FourWeekMBA รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "NOK Stock Rises Overnight: Analyst Calls Nokia AI Optical Dark Horse Trading At 'Conservative Valuation'",
+            "source": "Stocktwits",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdFJQS1pVMWp1SWFUVnRyM1ZwTF9ueVB3YjZRdUNhbFpFWWwwTmdWWjE1NnVlbXJHMHRDUlNpOHJZR2VBR1M3eU1GWW1hbk04cmItZG8ya3FqYldXYWpjZDZlSlR2Q1hXUG10ZVNwQWNod1V0WEZkc2dXb3ZENHVKaGF6WmVzQ3NGRHNfWDFIRW1kRUtkV0ZUamJWTmpkYkN4TU5BbnB5OWM1RzdLWWZ3MTVFLWRTcC1lS3BKWTNVN2lRajgxbksxSFhmelF2UWRnbjhreHBiaEdvc08yTmwwUTBaLW1BRHNRQWxoWVVfQm9mREh5aFhoTw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 06:25:10 GMT",
+            "sentiment": "bullish",
+            "title_th": "NOK Stock Rises Overnight: Analyst Calls Nokia AI Optical Dark Horse Trading At 'Conservative Valuation'",
+            "summary_th": "• สำนักข่าว Stocktwits รายงานข่าวเชิงบวกต่อ NOK ในประเด็น 'NOK Stock Rises Overnight: Analyst Calls Nokia AI Optical Dark Horse Trading At 'Conservative Valuation''.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
+            "source": "Coingecko",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUV2OG0yMXMtbGRaYlk4dnJuYjc5cVZpZDVUNzBqQ2ZxTGJWdVQ3NVlOMGJpS1I2dDAzUUVLbHdzQnZBUXMyb3FsXzI4ZE4yRlVpbVZYYjFWUEVuMmhGdnFYTW01Zl9oTDA2OTY2Qm5aeDFiMHNpZTZiTEN1U2k2dEJMNA?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 11:33:59 GMT",
+            "sentiment": "neutral",
+            "title_th": "Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today",
+            "summary_th": "• สำนักข่าว Coingecko รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia Corporation (Coinbase Tokenized Stock) Price: NOKC/USD Live Price Chart, Market Cap & News Today'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "fetch_ok": true
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN25XeTdXZG1Xa2JXbUJHczBHT2FpYWJsdS1UX0xVRDVVeThUT1NacFlOMkVXUng0b1pOSkZKVnhMSENORUk1R19OOEVJR3ZVaWQ2cUtnSWtKTUh4ZVBuWGZVSnNzcXpyNFlFWjRSTEdWNjF4RUpsXzI5dUdvaGZhbmtZMjFVS200cG5vZHFrbkplNlVwUDNEUGdpblIyR05BcXhlajRnT3lvZDJXenVjU19HZzg1V1FodGI4WWFwX1ExdnI2YTM0WtIBzgFBVV95cUxQbkV0YjBpZGV6RUUxYm94V3Y3NnkxWEZFV2t6Y2pFd1hhMXJSYXNRcV8tdjlMeTdGaGlYTTN4dWdiTkNhem1PT2hlRjdVQ0lzdnBZa05ENXh2WmZyd3N2WkplNGw4S3YtVGh0ZUt0U0xoNTRtZmdqczQ5RlVOSlJ2YmJDWThEMHBzVGQ4VUJISGgyblg1Z1RWakFPMldxMHp3ZERIcm8zUkd4QTZtbS01aENJQ2hFQ25KSFN2SGJia1VzeVlqY3dnTzRJcEE4dw?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 23:11:15 GMT",
+          "sentiment": "neutral",
+          "title_th": "Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?",
+          "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Is Nokia Oyj (HLSE:NOKIA) Priced Right for Its Future Cash Flows?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+          "ai_analyzed": false
+        },
+        {
+          "title": "Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60",
+          "source": "FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUlvVU52NnByZmNkT09TZXNtR252eW9pOVBvclpnOHh5MEg3dFpNZWpUWG8wUDQxZm9lZVRna29PNDZsUTVqNHBlRTliR0s2TTNtbFJWNXNaQjVHOEdGOVlqV3lVZ2JRTjZjZzJPeWU0NHVjbEJtM0g5Nk1vNHBsRzFXcw?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 11:23:16 GMT",
+          "sentiment": "neutral",
+          "title_th": "Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60",
+          "summary_th": "• สำนักข่าว FourWeekMBA รายงานสถานการณ์ทั่วไปของ NOK ในประเด็น 'Nokia (NOK) Bought Infinera at $6.65; in Stock, Now $14.60'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+          "ai_analyzed": false
+        }
+      ],
       "weight_pct": 3.9671479605082824,
       "alerts": [
         "🔻 Drawdown (-23.2%)"
@@ -2242,11 +2673,154 @@
         "ticker": "BAC",
         "bullish": [],
         "bearish": [],
-        "neutral": [],
-        "all": [],
-        "fetch_ok": false
+        "neutral": [
+          {
+            "title": "Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?",
+            "source": "Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdS1RYUIwb2hUdGVHWWZUUnQ0Nnc2dzR0Qzd3dWlhYmVtMVJ0Y2tlUVBWY2RZUHdfeXQ2alA2dXNJazh3SmpobmZNNkNRQlM4dnNmY2dBUURnR3RSUEEzYU91Nk1rOHRtWC1KZkM0dmdOMHJfQzExN01pNmRDSXk2eHRUUHdkWDMyNVQ3UVJDZ0F2TVI3bWxVOXFVQlBYbmRkMzM1bnNTM0dZc241NGVKZEN5Z1RWWGtqLVk1QkJhUklMblViMUxn0gHMAUFVX3lxTE03LWZJV25fXzVtemRkRWdxVk5NUTJVb3FKSVFMdmxsc2lZVWZIYlhkWUxzRDdRNWVZaEY3bWJ4THNNRlNZMmRzRnV2X1M4YWdWVlJJOVlEVEFpOHJGYXpOckdCeHVHcml3UUpKN0lNam41My1MLU11ZWg3VDVzMU42b0JCZGhZeUpvaGhkaUlGMEo2RS15UGNDRm9qNnBRTURvWkFydTlMdmozd1h1VUd6RC14OV9KQVNXcWViVW5SS0tKd0tsYVViWFZQaQ?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 04:22:44 GMT",
+            "sentiment": "neutral",
+            "title_th": "Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?",
+            "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
+            "source": "Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcldqNUxsd0w3Wm5PdTRFT3FyamRzdWswSWxUZk9TQUlocTNTYUd4LUt5SnpNZEJrRXBfa05xYWV2TExSNERQaE1laVBOQkFlZXkxNzVBeHZqV1RkZnVKLVM4VWltaXF5WW5jV1lrcFdtOW9iM1hTaVZEZ3JiNjVXRm9TenlJazl0UXRDUm4xRS1mWnBFdnk5U1pB?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 22:40:15 GMT",
+            "sentiment": "neutral",
+            "title_th": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
+            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
+            "source": "Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkVzZ2t3a2hycGxlN1pOa1RHc2ZxMzlKZjlTLS0wbE9hZE5kOXpsWjFkbEY5VTVqcHQ0a3lDOElJM3NBaGFDblhSUkNKMUduclpmSEFtamN2aUlXN2RiWnM2eFlGVm9zeDhWWmIya3ctVVhYRVR0Sjh5OU1iMzBCblQ2QW41NlgwZy1rSkZYcVRia3d3U0lhZFFveDc3QQ?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 20:45:15 GMT",
+            "sentiment": "neutral",
+            "title_th": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
+            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2tHNGdwQy0xRF8zTnpickh5YjlSUHluTVp0cm50S3h2d01pNk9iQ3VWeWhKU2J3UENKbkpISHBzZmNIRDdFdHI4WjQ2Y3hFNUlzd1RWR3YxakxWcl85Rkd0NTZrekgtMzJQUTdJOVJwOG5jS1JQTFcxdUh0UnVXb0VWaHdKcFAxZlk1cHdmRDBNZw?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 17:51:16 GMT",
+            "sentiment": "neutral",
+            "title_th": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น '94% Upside for SK hynix? Bank of America Thinks So, and Here’s How'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "all": [
+          {
+            "title": "Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?",
+            "source": "Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdS1RYUIwb2hUdGVHWWZUUnQ0Nnc2dzR0Qzd3dWlhYmVtMVJ0Y2tlUVBWY2RZUHdfeXQ2alA2dXNJazh3SmpobmZNNkNRQlM4dnNmY2dBUURnR3RSUEEzYU91Nk1rOHRtWC1KZkM0dmdOMHJfQzExN01pNmRDSXk2eHRUUHdkWDMyNVQ3UVJDZ0F2TVI3bWxVOXFVQlBYbmRkMzM1bnNTM0dZc241NGVKZEN5Z1RWWGtqLVk1QkJhUklMblViMUxn0gHMAUFVX3lxTE03LWZJV25fXzVtemRkRWdxVk5NUTJVb3FKSVFMdmxsc2lZVWZIYlhkWUxzRDdRNWVZaEY3bWJ4THNNRlNZMmRzRnV2X1M4YWdWVlJJOVlEVEFpOHJGYXpOckdCeHVHcml3UUpKN0lNam41My1MLU11ZWg3VDVzMU42b0JCZGhZeUpvaGhkaUlGMEo2RS15UGNDRm9qNnBRTURvWkFydTlMdmozd1h1VUd6RC14OV9KQVNXcWViVW5SS0tKd0tsYVViWFZQaQ?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 04:22:44 GMT",
+            "sentiment": "neutral",
+            "title_th": "Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?",
+            "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
+            "source": "Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcldqNUxsd0w3Wm5PdTRFT3FyamRzdWswSWxUZk9TQUlocTNTYUd4LUt5SnpNZEJrRXBfa05xYWV2TExSNERQaE1laVBOQkFlZXkxNzVBeHZqV1RkZnVKLVM4VWltaXF5WW5jV1lrcFdtOW9iM1hTaVZEZ3JiNjVXRm9TenlJazl0UXRDUm4xRS1mWnBFdnk5U1pB?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 22:40:15 GMT",
+            "sentiment": "neutral",
+            "title_th": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
+            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
+            "source": "Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkVzZ2t3a2hycGxlN1pOa1RHc2ZxMzlKZjlTLS0wbE9hZE5kOXpsWjFkbEY5VTVqcHQ0a3lDOElJM3NBaGFDblhSUkNKMUduclpmSEFtamN2aUlXN2RiWnM2eFlGVm9zeDhWWmIya3ctVVhYRVR0Sjh5OU1iMzBCblQ2QW41NlgwZy1rSkZYcVRia3d3U0lhZFFveDc3QQ?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 20:45:15 GMT",
+            "sentiment": "neutral",
+            "title_th": "Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84",
+            "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Neuberger Municipal Fund (NBH) 10% owner Bank Of America Corp /de/ bought 5,000 shares for $44.2K at $8.84'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
+            "ai_analyzed": false
+          },
+          {
+            "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2tHNGdwQy0xRF8zTnpickh5YjlSUHluTVp0cm50S3h2d01pNk9iQ3VWeWhKU2J3UENKbkpISHBzZmNIRDdFdHI4WjQ2Y3hFNUlzd1RWR3YxakxWcl85Rkd0NTZrekgtMzJQUTdJOVJwOG5jS1JQTFcxdUh0UnVXb0VWaHdKcFAxZlk1cHdmRDBNZw?oc=5",
+            "published": "31 Dec 2026",
+            "raw_date": "Thu, 31 Dec 2026 17:51:16 GMT",
+            "sentiment": "neutral",
+            "title_th": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น '94% Upside for SK hynix? Bank of America Thinks So, and Here’s How'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "fetch_ok": true
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdS1RYUIwb2hUdGVHWWZUUnQ0Nnc2dzR0Qzd3dWlhYmVtMVJ0Y2tlUVBWY2RZUHdfeXQ2alA2dXNJazh3SmpobmZNNkNRQlM4dnNmY2dBUURnR3RSUEEzYU91Nk1rOHRtWC1KZkM0dmdOMHJfQzExN01pNmRDSXk2eHRUUHdkWDMyNVQ3UVJDZ0F2TVI3bWxVOXFVQlBYbmRkMzM1bnNTM0dZc241NGVKZEN5Z1RWWGtqLVk1QkJhUklMblViMUxn0gHMAUFVX3lxTE03LWZJV25fXzVtemRkRWdxVk5NUTJVb3FKSVFMdmxsc2lZVWZIYlhkWUxzRDdRNWVZaEY3bWJ4THNNRlNZMmRzRnV2X1M4YWdWVlJJOVlEVEFpOHJGYXpOckdCeHVHcml3UUpKN0lNam41My1MLU11ZWg3VDVzMU42b0JCZGhZeUpvaGhkaUlGMEo2RS15UGNDRm9qNnBRTURvWkFydTlMdmozd1h1VUd6RC14OV9KQVNXcWViVW5SS0tKd0tsYVViWFZQaQ?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 04:22:44 GMT",
+          "sentiment": "neutral",
+          "title_th": "Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?",
+          "summary_th": "• สำนักข่าว Simply Wall St รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Can Bank of America (BAC) Stay Below Fair Value As Spending Rises?'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การเปรียบเทียบราคาตลาดกับมูลค่าพื้นฐานที่แท้จริง (Intrinsic Value) ของบริษัท ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "การประเมินมูลค่าหุ้น (Stock Valuation & Fair Value)",
+          "ai_analyzed": false
+        },
+        {
+          "title": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
+          "source": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcldqNUxsd0w3Wm5PdTRFT3FyamRzdWswSWxUZk9TQUlocTNTYUd4LUt5SnpNZEJrRXBfa05xYWV2TExSNERQaE1laVBOQkFlZXkxNzVBeHZqV1RkZnVKLVM4VWltaXF5WW5jV1lrcFdtOW9iM1hTaVZEZ3JiNjVXRm9TenlJazl0UXRDUm4xRS1mWnBFdnk5U1pB?oc=5",
+          "published": "31 Dec 2026",
+          "raw_date": "Thu, 31 Dec 2026 22:40:15 GMT",
+          "sentiment": "neutral",
+          "title_th": "Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42",
+          "summary_th": "• สำนักข่าว Quantisnow รายงานสถานการณ์ทั่วไปของ BAC ในประเด็น 'Pimco Municipal Income Fund II (PML) 10% owner Bank Of America Corp /de/ bought 2 shares for $12.84 at $6.42'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การไหลเข้าออกของเม็ดเงินกองทุนดัชนี Passive และการปรับสมดุลพอร์ตของสถาบัน ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "กระแสเงินทุนดัชนีและการลงทุนสถาบัน",
+          "ai_analyzed": false
+        }
+      ],
       "weight_pct": 2.961901598158857,
       "alerts": [
         "🔻 Drawdown (-14.4%)",
@@ -2534,13 +3108,157 @@
       },
       "catalysts": {
         "ticker": "ASML",
-        "bullish": [],
+        "bullish": [
+          {
+            "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVd5Q182aUtONXpuQmZubUJSR1BmRlROa0QtRzFHS1R3U282WEFCOThiRWlnYUc2OVFHbUVIRWJqbHhoTkt5Rm81XzlqN2lDdXV4Y3Z6WFJGYWp6Sy1DSkxmUzBJZU02NHpYNjMwekszR2k4eUFjTWlBV1VwRTlvOWxNZ1VOVjNmSXNoSmVaYk5xV1dxYzc5ZVNTQzE?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 15:35:54 GMT",
+            "sentiment": "bullish",
+            "title_th": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานข่าวเชิงบวกต่อ ASML ในประเด็น 'Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+            "ai_analyzed": false
+          }
+        ],
         "bearish": [],
-        "neutral": [],
-        "all": [],
-        "fetch_ok": false
+        "neutral": [
+          {
+            "title": "Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV",
+            "source": "BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNmhXRjU5X05YSkpIYURuU0xSR05zYjYxSjJpMW5tZzRZQ2V4WHFhRjFUdDFaLUVRbFAxZV9qaHNKcEU2UWFiYmUxeGQydGkwQ0pqTElEczVWa1hHZlc3Sm5CWmhXaVFqNWtZUGZCVWEtZUR1MUE?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 22:05:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV",
+            "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+            "source": "Yahoo Tech",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3VGNlV1V2ZLWF9JenRYdWRhWGtFS05BNG5OWktzTzVzWDItU1h0MzhxVmJJa1lOZ0Y5bE5remZWVXhKNlpQeXdZeWl5b0dMQjJfUGp4YXJrUnRWWEtwa3I3aE9nbFVBc3R6SE9qRmV2MEJRUjNGSTJ3Wkg5UUwwUFNXZVljRDZjc19MTg?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 21:20:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+            "summary_th": "• สำนักข่าว Yahoo Tech รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'Huawei looks to swerve ASML tool restrictions with its own patented EUV technology'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "ASML Stock Price Prediction 2027-2028 | ASML Forecast",
+            "source": "24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXA5ZXFlTTZrSDJuenpzRUpNaGxuSDhGTjJadGQxaDl1OGhKeFhTVHo3emxYeVJQUTJHT3BlSzRrX2FxU0M2Q2xSQlI3cUExV1lNZHhudjZSZ0VuSnNCTnJCOG5hQm1YeEFIUTdXdnFTelJnU2YwdWNEd2FNcFo2cC1PUm9qY055ei1PZ3p5TUxfdw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 16:04:57 GMT",
+            "sentiment": "neutral",
+            "title_th": "ASML Stock Price Prediction 2027-2028 | ASML Forecast",
+            "summary_th": "• สำนักข่าว 24/7 Wall St. รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'ASML Stock Price Prediction 2027-2028 | ASML Forecast'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          }
+        ],
+        "all": [
+          {
+            "title": "Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV",
+            "source": "BigGo Finance",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNmhXRjU5X05YSkpIYURuU0xSR05zYjYxSjJpMW5tZzRZQ2V4WHFhRjFUdDFaLUVRbFAxZV9qaHNKcEU2UWFiYmUxeGQydGkwQ0pqTElEczVWa1hHZlc3Sm5CWmhXaVFqNWtZUGZCVWEtZUR1MUE?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 22:05:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV",
+            "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+            "source": "Yahoo Tech",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3VGNlV1V2ZLWF9JenRYdWRhWGtFS05BNG5OWktzTzVzWDItU1h0MzhxVmJJa1lOZ0Y5bE5remZWVXhKNlpQeXdZeWl5b0dMQjJfUGp4YXJrUnRWWEtwa3I3aE9nbFVBc3R6SE9qRmV2MEJRUjNGSTJ3Wkg5UUwwUFNXZVljRDZjc19MTg?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 21:20:00 GMT",
+            "sentiment": "neutral",
+            "title_th": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+            "summary_th": "• สำนักข่าว Yahoo Tech รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'Huawei looks to swerve ASML tool restrictions with its own patented EUV technology'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "ASML Stock Price Prediction 2027-2028 | ASML Forecast",
+            "source": "24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXA5ZXFlTTZrSDJuenpzRUpNaGxuSDhGTjJadGQxaDl1OGhKeFhTVHo3emxYeVJQUTJHT3BlSzRrX2FxU0M2Q2xSQlI3cUExV1lNZHhudjZSZ0VuSnNCTnJCOG5hQm1YeEFIUTdXdnFTelJnU2YwdWNEd2FNcFo2cC1PUm9qY055ei1PZ3p5TUxfdw?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 16:04:57 GMT",
+            "sentiment": "neutral",
+            "title_th": "ASML Stock Price Prediction 2027-2028 | ASML Forecast",
+            "summary_th": "• สำนักข่าว 24/7 Wall St. รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'ASML Stock Price Prediction 2027-2028 | ASML Forecast'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+            "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+            "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+            "ai_analyzed": false
+          },
+          {
+            "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVd5Q182aUtONXpuQmZubUJSR1BmRlROa0QtRzFHS1R3U282WEFCOThiRWlnYUc2OVFHbUVIRWJqbHhoTkt5Rm81XzlqN2lDdXV4Y3Z6WFJGYWp6Sy1DSkxmUzBJZU02NHpYNjMwekszR2k4eUFjTWlBV1VwRTlvOWxNZ1VOVjNmSXNoSmVaYk5xV1dxYzc5ZVNTQzE?oc=5",
+            "published": "01 Jan 2027",
+            "raw_date": "Fri, 01 Jan 2027 15:35:54 GMT",
+            "sentiment": "bullish",
+            "title_th": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+            "summary_th": "• สำนักข่าว Yahoo Finance รายงานข่าวเชิงบวกต่อ ASML ในประเด็น 'Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML'.\n• บริบทและเนื้อหาสำคัญ: ข่าวนี้เกี่ยวข้องกับ คลื่นการลงทุนโครงสร้างพื้นฐานระบบประมวลผล AI และชิปประมวลผลยุคใหม่ ซึ่งสะท้อนโมเมนตัมธุรกิจที่ขยายตัวได้ดีกว่าค่าเฉลี่ยอุตสาหกรรม.\n• นัยต่อปัจจัยพื้นฐาน: สนับสนุนการเติบโตของรายได้ (Top-line Growth) และช่วยรักษาอัตรากำไรขั้นต้นให้อยู่ในระดับสูง.\n• พฤติกรรมเม็ดเงินสถาบัน: เพิ่มความน่าสนใจให้แก่กองทุนสถาบันในการพิจารณาเพิ่มน้ำหนักการลงทุน (Accumulation) ในช่วงที่ราคาพักตัว.",
+            "impact_th": "🟢 เชิงบวกต่อราคาหุ้น (Bullish Catalyst): ข่าวนี้เป็นปัจจัยขับเคลื่อนเชิงจิตวิทยาและปัจจัยพื้นฐาน ช่วยหนุนโมเมนตัมราคาให้มีโอกาสทดสอบแนวต้านถัดไป และลดโอกาสการปรับฐานลึกในระยะสั้น.",
+            "action_th": "💡 แผนกลยุทธ์การเทรด: หากราคาหุ้นย่อตัวลงมาทดสอบแนวรับสำคัญ เช่น เส้นค่าเฉลี่ย EMA 21/50 หรือแนวรับ Fibo 61.8% ถือเป็นจังหวะทยอยสะสม (DCA) ไม่แนะนำให้ไล่ราคาเมื่อแท่งเทียนอยู่ห่างจากแนวรับเกิน 1.5 ATR.",
+            "topic": "เทคโนโลยี AI และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์",
+            "ai_analyzed": false
+          }
+        ],
+        "fetch_ok": true
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV",
+          "source": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNmhXRjU5X05YSkpIYURuU0xSR05zYjYxSjJpMW5tZzRZQ2V4WHFhRjFUdDFaLUVRbFAxZV9qaHNKcEU2UWFiYmUxeGQydGkwQ0pqTElEczVWa1hHZlc3Sm5CWmhXaVFqNWtZUGZCVWEtZUR1MUE?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 22:05:00 GMT",
+          "sentiment": "neutral",
+          "title_th": "Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV",
+          "summary_th": "• สำนักข่าว BigGo Finance รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'Samsung, Imec, ASML Print Curved Metal Wiring at 18nm Pitch With High-NA EUV'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+          "ai_analyzed": false
+        },
+        {
+          "title": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+          "source": "Yahoo Tech",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3VGNlV1V2ZLWF9JenRYdWRhWGtFS05BNG5OWktzTzVzWDItU1h0MzhxVmJJa1lOZ0Y5bE5remZWVXhKNlpQeXdZeWl5b0dMQjJfUGp4YXJrUnRWWEtwa3I3aE9nbFVBc3R6SE9qRmV2MEJRUjNGSTJ3Wkg5UUwwUFNXZVljRDZjc19MTg?oc=5",
+          "published": "01 Jan 2027",
+          "raw_date": "Fri, 01 Jan 2027 21:20:00 GMT",
+          "sentiment": "neutral",
+          "title_th": "Huawei looks to swerve ASML tool restrictions with its own patented EUV technology",
+          "summary_th": "• สำนักข่าว Yahoo Tech รายงานสถานการณ์ทั่วไปของ ASML ในประเด็น 'Huawei looks to swerve ASML tool restrictions with its own patented EUV technology'.\n• บริบทและเนื้อหาสำคัญ: ติดตามพัฒนาการในหมวด การดำเนินงานตามแผนยุทธศาสตร์และการแข่งขันในอุตสาหกรรม ซึ่งเป็นการดำเนินงานตามแผนธุรกิจปกติ.\n• นัยต่อปัจจัยพื้นฐาน: โครงสร้างพื้นฐานของธุรกิจยังคงดำเนินไปอย่างมีเสถียรภาพ ไม่พบการเปลี่ยนแปลงเชิงโครงสร้างที่มีนัยสำคัญ.\n• พฤติกรรมเม็ดเงินสถาบัน: ปริมาณการซื้อขายยังคงเคลื่อนไหวตามสภาวะตลาดโดยรวม.",
+          "impact_th": "⚪ เป็นกลาง (Neutral Stance): ไม่ได้สร้างแรงกระตุ้นรุนแรงต่อทิศทางราคา ทิศทางยังคงเคลื่อนไหวตามกรอบเทคนิคและเส้นแนวโน้มเดิม.",
+          "action_th": "💡 แผนกลยุทธ์การเทรด: อ้างอิงสัญญาณเทคนิคจากเส้นค่าเฉลี่ย EMA และระดับ Pivot Points ในการตัดสินใจลงทุนตามรอบปกติ.",
+          "topic": "ผลการดำเนินงานและทิศทางธุรกิจ",
+          "ai_analyzed": false
+        }
+      ],
       "weight_pct": 0.36462901619684507,
       "alerts": [],
       "rating": {
